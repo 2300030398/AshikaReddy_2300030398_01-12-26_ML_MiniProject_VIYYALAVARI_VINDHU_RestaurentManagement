@@ -1,150 +1,773 @@
+
 {% load static %}
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Viyyala Vari Vindhu | Royal South Indian Dining</title>
+
     <meta name="description" content="Experience the royal taste of tradition at Viyyala Vari Vindhu. Discover authentic South Indian cuisine with a modern dining experience.">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+    <style>
+        /* =========================================
+           GLOBAL
+        ========================================= */
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* =========================================
+           HERO BACKGROUND
+        ========================================= */
+
+        .hero {
+            position: relative !important;
+            width: 100% !important;
+            height: 100vh !important;
+            min-height: 700px !important;
+            overflow: hidden !important;
+            background: #05291d !important;
+        }
+
+        .hero-background {
+            position: absolute !important;
+            inset: 0 !important;
+
+            background-image: url("{% static 'images/viyyalavari-vindhu-hero.png' %}") !important;
+            background-size: cover !important;
+            background-position: center center !important;
+            background-repeat: no-repeat !important;
+
+            transform: none !important;
+            z-index: 0 !important;
+        }
+
+        .hero-overlay {
+            position: absolute !important;
+            inset: 0 !important;
+
+            background: linear-gradient(
+                to bottom,
+                rgba(0, 15, 8, 0.03),
+                rgba(0, 15, 8, 0.02) 65%,
+                rgba(0, 15, 8, 0.48)
+            ) !important;
+
+            z-index: 1 !important;
+            pointer-events: none;
+        }
+
+        /* Background image already contains the branding */
+
+        .hero .hero-content .hero-label,
+        .hero .hero-content h1,
+        .hero .hero-content > p {
+            display: none !important;
+        }
+
+        /* =========================================
+           HERO BUTTON POSITION
+        ========================================= */
+
+        .hero .hero-content {
+            position: absolute !important;
+
+            left: 50% !important;
+            bottom: 8% !important;
+
+            transform: translateX(-50%) !important;
+
+            width: 95% !important;
+            max-width: 1000px !important;
+
+            text-align: center !important;
+            z-index: 5 !important;
+        }
+
+        .hero .hero-buttons {
+            display: flex !important;
+
+            justify-content: center !important;
+            align-items: center !important;
+
+            flex-direction: row !important;
+            flex-wrap: wrap !important;
+
+            gap: 25px !important;
+            width: 100% !important;
+        }
+
+        /* =========================================
+           LARGE HERO BUTTONS
+        ========================================= */
+
+        .hero .hero-buttons .btn {
+            width: 310px !important;
+            min-width: 280px !important;
+            min-height: 72px !important;
+
+            padding: 20px 28px !important;
+
+            display: inline-flex !important;
+            justify-content: center !important;
+            align-items: center !important;
+
+            font-family: 'DM Sans', sans-serif !important;
+            font-size: 17px !important;
+            font-weight: 700 !important;
+
+            letter-spacing: 0.7px !important;
+            line-height: 1.4 !important;
+
+            text-align: center !important;
+            text-decoration: none !important;
+
+            border-radius: 6px !important;
+
+            transition: all 0.3s ease !important;
+
+            box-shadow: 0 8px 25px rgba(0,0,0,0.40) !important;
+        }
+
+        /* Gold primary button */
+
+        .hero .hero-buttons .btn-gold {
+            background: linear-gradient(
+                135deg,
+                #ffe8a6,
+                #c99b42,
+                #f5d889
+            ) !important;
+
+            color: #123020 !important;
+            border: 2px solid #f6d88d !important;
+        }
+
+        .hero .hero-buttons .btn-gold:hover {
+            background: linear-gradient(
+                135deg,
+                #fff0bd,
+                #e3b957
+            ) !important;
+
+            color: #092719 !important;
+            transform: translateY(-5px) !important;
+
+            box-shadow: 0 12px 30px rgba(218,175,80,0.45) !important;
+        }
+
+        /* Green outlined secondary button */
+
+        .hero .hero-buttons .btn-outline {
+            background: rgba(0,35,22,0.96) !important;
+
+            color: #ffe5a0 !important;
+            border: 2px solid #e4bd65 !important;
+        }
+
+        .hero .hero-buttons .btn-outline:hover {
+            background: #d5ad56 !important;
+            color: #10291d !important;
+
+            transform: translateY(-5px) !important;
+        }
+
+        /* =========================================
+           NAVBAR LOGIN BUTTON
+        ========================================= */
+
+        .navbar .nav-links .login-btn {
+            min-width: 125px !important;
+            min-height: 46px !important;
+
+            padding: 12px 22px !important;
+
+            display: inline-flex !important;
+            justify-content: center !important;
+            align-items: center !important;
+
+            font-family: 'DM Sans', sans-serif !important;
+            font-size: 15px !important;
+            font-weight: 700 !important;
+
+            background: linear-gradient(
+                135deg,
+                #f7dfa0,
+                #c69a42
+            ) !important;
+
+            color: #173021 !important;
+            border: 1px solid #e8c879 !important;
+
+            border-radius: 4px !important;
+
+            transition: all 0.3s ease !important;
+        }
+
+        .navbar .nav-links .login-btn:hover {
+            transform: translateY(-2px);
+
+            box-shadow: 0 5px 15px rgba(218,175,80,0.35);
+        }
+
+        /* =========================================
+           SCROLL INDICATOR
+        ========================================= */
+
+        .hero .scroll-indicator {
+            position: absolute;
+            z-index: 5;
+        }
+
+        /* =========================================
+           MOBILE RESPONSIVE
+        ========================================= */
+
+        @media (max-width: 768px) {
+
+            .hero {
+                height: 100svh !important;
+                min-height: 680px !important;
+            }
+
+            .hero-background {
+                background-position: center center !important;
+            }
+
+            .hero .hero-content {
+                bottom: 9% !important;
+                width: 94% !important;
+            }
+
+            .hero .hero-buttons {
+                flex-direction: column !important;
+                gap: 15px !important;
+            }
+
+            .hero .hero-buttons .btn {
+                width: min(90%, 350px) !important;
+                min-width: 0 !important;
+                min-height: 62px !important;
+
+                padding: 16px 20px !important;
+                font-size: 15px !important;
+            }
+
+            .navbar .nav-links .login-btn {
+                min-width: 130px !important;
+                min-height: 46px !important;
+                margin-top: 10px;
+            }
+
+            .hero .scroll-indicator {
+                display: none !important;
+            }
+        }
+
+        @media (max-width: 400px) {
+
+            .hero {
+                min-height: 650px !important;
+            }
+
+            .hero .hero-content {
+                bottom: 7% !important;
+            }
+
+            .hero .hero-buttons .btn {
+                min-height: 56px !important;
+                font-size: 14px !important;
+            }
+        }
+
+
+
+/* NAVBAR LOGIN BUTTON ONLY */
+
+.navbar .nav-container .nav-links a.login-btn {
+    display: inline-flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+
+    width: 150px !important;
+    min-width: 150px !important;
+    height: 55px !important;
+
+    padding: 14px 25px !important;
+
+    font-size: 19px !important;
+    font-weight: 800 !important;
+    letter-spacing: 1px !important;
+
+    background: linear-gradient(
+        135deg,
+        #ffe8a6,
+        #c99b42
+    ) !important;
+
+    color: #173021 !important;
+    border: 2px solid #f5d889 !important;
+    border-radius: 6px !important;
+
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3) !important;
+}
+
+.navbar .nav-container .nav-links a.login-btn:hover {
+    transform: translateY(-3px) !important;
+    box-shadow: 0 7px 20px rgba(218,175,80,0.4) !important;
+}
+
+
+
+   
+
+
+
+    </style>
 </head>
+
 <body>
+
+<!-- =========================================
+     NAVIGATION BAR
+========================================= -->
+
 <header class="navbar" id="navbar">
+
     <div class="nav-container">
+
         <a href="#home" class="logo">
             <span class="logo-symbol">✦</span>
-            <span class="logo-text">VIYYALAVARI<small>VINDHU</small></span>
+
+            <span class="logo-text">
+                VIYYALAVARI
+                <small>VINDHU</small>
+            </span>
         </a>
-        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
-            <span></span><span></span><span></span>
+
+        <button
+            class="menu-toggle"
+            id="menuToggle"
+            aria-label="Toggle navigation"
+            aria-expanded="false"
+        >
+            <span></span>
+            <span></span>
+            <span></span>
         </button>
+
         <nav class="nav-links" id="navLinks">
+
             <a href="#home" class="nav-link active">Home</a>
+
             <a href="#about" class="nav-link">About</a>
+
             <a href="#contact" class="nav-link">Contact</a>
-            <a href="/login/" class="login-btn">Login <span>↗</span></a>
+
+            <a href="/login/" class="login-btn">
+                Login <span>↗</span>
+            </a>
+
         </nav>
+
     </div>
+
 </header>
 
+
+<!-- =========================================
+     MAIN HERO SECTION
+========================================= -->
+
 <section class="hero" id="home">
+
     <div class="hero-background"></div>
+
     <div class="hero-overlay"></div>
-    <div class="hero-decoration decoration-one">✦</div>
-    <div class="hero-decoration decoration-two">❋</div>
+
     <div class="hero-content">
-        <div class="hero-label"><span></span>AUTHENTIC SOUTH INDIAN CUISINE<span></span></div>
-        <h1>Experience the<br><span>Royal Taste</span><br>of Tradition</h1>
-        <p>Where timeless South Indian recipes meet royal hospitality. Every meal tells a story, every flavour creates a memory.</p>
+
+        <div class="hero-label">
+            <span></span>
+            AUTHENTIC SOUTH INDIAN CUISINE
+            <span></span>
+        </div>
+
+        <h1>
+            A Royal Dining Experience
+            <br>
+            <span>Made Special for You</span>
+        </h1>
+
+        <p>
+            Savour authentic Andhra flavours, enjoy royal hospitality
+            and become a valued member of our loyalty family.
+        </p>
+
         <div class="hero-buttons">
-            <a href="/login/" class="btn btn-gold">Begin Your Dining Experience <span>↗</span></a>
-            <a href="#about" class="btn btn-outline">Discover Our Story</a>
+
+            <a href="/login/" class="btn btn-gold">
+                Begin Your Dining Experience <span>↗</span>
+            </a>
+
+            <a href="#about" class="btn btn-outline">
+                Discover Our Story
+            </a>
+
         </div>
-        <div class="hero-bottom">
-            <div class="hero-stat"><strong>100%</strong><span>Authentic Taste</span></div>
-            <div class="hero-divider"></div>
-            <div class="hero-stat"><strong>Fresh</strong><span>Every Single Day</span></div>
-            <div class="hero-divider"></div>
-            <div class="hero-stat"><strong>Royal</strong><span>Dining Experience</span></div>
-        </div>
+
     </div>
-    <a href="#about" class="scroll-indicator"><span>SCROLL TO EXPLORE</span><div class="scroll-line"></div></a>
+
+    <a href="#about" class="scroll-indicator">
+        <span>SCROLL TO EXPLORE</span>
+        <div class="scroll-line"></div>
+    </a>
+
 </section>
+
+
+<!-- =========================================
+     INTRO SECTION
+========================================= -->
 
 <section class="intro-section">
+
     <div class="intro-ornament">✦</div>
+
     <p class="section-label">A CELEBRATION OF HERITAGE</p>
-    <h2>More Than a Meal,<br><span>A Tradition Served With Love.</span></h2>
-    <p class="intro-description">Inspired by the richness of Andhra cuisine, Viyyala Vari Vindhu brings together authentic recipes, aromatic spices and the warmth of traditional hospitality.</p>
+
+    <h2>
+        More Than a Meal,
+        <br>
+        <span>A Tradition Served With Love.</span>
+    </h2>
+
+    <p class="intro-description">
+        Inspired by the richness of Andhra cuisine, Viyyala Vari Vindhu
+        brings together authentic recipes, aromatic spices and the warmth
+        of traditional hospitality.
+    </p>
+
 </section>
+
+
+<!-- =========================================
+     ABOUT SECTION
+========================================= -->
 
 <section class="about-section section-padding" id="about">
+
     <div class="about-container">
+
         <div class="about-images reveal">
+
             <div class="about-main-image"></div>
+
             <div class="about-small-image"></div>
-            <div class="about-experience"><span>✦</span><strong>Tradition</strong><small>In Every Bite</small></div>
+
+            <div class="about-experience">
+                <span>✦</span>
+                <strong>Tradition</strong>
+                <small>In Every Bite</small>
+            </div>
+
         </div>
+
         <div class="about-content reveal">
+
             <p class="section-label">OUR STORY</p>
-            <h2>Rooted in Tradition.<br><span>Crafted With Passion.</span></h2>
-            <p>Welcome to Viyyala Vari Vindhu, where food is not just prepared but celebrated. Our culinary philosophy is inspired by the traditional flavours of Andhra Pradesh and the richness of South Indian hospitality.</p>
-            <p>From carefully selected ingredients to the perfect blend of spices, every dish reflects our commitment to freshness, authenticity and unforgettable taste.</p>
-            <a href="#contact" class="text-link">Experience Our Hospitality <span>→</span></a>
+
+            <h2>
+                Rooted in Tradition.
+                <br>
+                <span>Crafted With Passion.</span>
+            </h2>
+
+            <p>
+                Welcome to Viyyala Vari Vindhu, where food is not just
+                prepared but celebrated. Our culinary philosophy is
+                inspired by the traditional flavours of Andhra Pradesh
+                and the richness of South Indian hospitality.
+            </p>
+
+            <p>
+                From carefully selected ingredients to the perfect blend
+                of spices, every dish reflects our commitment to freshness,
+                authenticity and unforgettable taste.
+            </p>
+
+            <a href="#contact" class="text-link">
+                Experience Our Hospitality <span>→</span>
+            </a>
+
         </div>
+
     </div>
+
 </section>
+
+
+<!-- =========================================
+     SPECIAL SECTION
+========================================= -->
 
 <section class="special-section">
+
     <div class="special-image"></div>
+
     <div class="special-overlay"></div>
+
     <div class="special-content reveal">
+
         <p class="section-label">THE ART OF AUTHENTIC COOKING</p>
-        <h2>A Feast Fit<br><span>For Royalty.</span></h2>
-        <p>Experience the irresistible richness of traditional Andhra flavours, where every spice has a purpose and every recipe carries a legacy.</p>
-        <a href="/login/" class="btn btn-gold">Explore Our Restaurant <span>↗</span></a>
+
+        <h2>
+            A Feast Fit
+            <br>
+            <span>For Royalty.</span>
+        </h2>
+
+        <p>
+            Experience the irresistible richness of traditional Andhra
+            flavours, where every spice has a purpose and every recipe
+            carries a legacy.
+        </p>
+
+        <a href="/login/" class="btn btn-gold">
+            Explore Our Restaurant <span>↗</span>
+        </a>
+
     </div>
+
 </section>
+
+
+<!-- =========================================
+     FEATURES SECTION
+========================================= -->
 
 <section class="features-section section-padding">
+
     <div class="section-heading reveal">
+
         <p class="section-label">THE VIYYALA VARI PROMISE</p>
+
         <h2>Why Dine <span>With Us?</span></h2>
+
         <p>We believe great dining begins with great values.</p>
+
     </div>
+
     <div class="features-grid">
-        <div class="feature-card reveal"><div class="feature-icon">✦</div><h3>Authentic Recipes</h3><p>Traditional South Indian recipes prepared with authentic flavours and culinary passion.</p></div>
-        <div class="feature-card reveal"><div class="feature-icon">❋</div><h3>Fresh Ingredients</h3><p>Carefully selected ingredients to ensure freshness, quality and delicious taste.</p></div>
-        <div class="feature-card reveal"><div class="feature-icon">♛</div><h3>Royal Hospitality</h3><p>A welcoming dining atmosphere where every guest is treated with warmth and respect.</p></div>
-        <div class="feature-card reveal"><div class="feature-icon">◈</div><h3>Smart Experience</h3><p>A modern restaurant experience powered by intelligent management and technology.</p></div>
+
+        <div class="feature-card reveal">
+
+            <div class="feature-icon">✦</div>
+
+            <h3>Authentic Recipes</h3>
+
+            <p>
+                Traditional South Indian recipes prepared with authentic
+                flavours and culinary passion.
+            </p>
+
+        </div>
+
+        <div class="feature-card reveal">
+
+            <div class="feature-icon">❋</div>
+
+            <h3>Fresh Ingredients</h3>
+
+            <p>
+                Carefully selected ingredients to ensure freshness,
+                quality and delicious taste.
+            </p>
+
+        </div>
+
+        <div class="feature-card reveal">
+
+            <div class="feature-icon">♛</div>
+
+            <h3>Royal Hospitality</h3>
+
+            <p>
+                A welcoming dining atmosphere where every guest is
+                treated with warmth and respect.
+            </p>
+
+        </div>
+
+        <div class="feature-card reveal">
+
+            <div class="feature-icon">◈</div>
+
+            <h3>Smart Experience</h3>
+
+            <p>
+                A modern restaurant experience powered by intelligent
+                management and technology.
+            </p>
+
+        </div>
+
     </div>
+
 </section>
+
+
+<!-- =========================================
+     CONTACT SECTION
+========================================= -->
 
 <section class="contact-section section-padding" id="contact">
+
     <div class="contact-container">
+
         <div class="contact-content reveal">
+
             <p class="section-label">YOUR TABLE AWAITS</p>
-            <h2>Come Hungry.<br><span>Leave With Memories.</span></h2>
-            <p>Join us for a memorable dining experience. Discover authentic flavours and experience the warmth of traditional hospitality.</p>
+
+            <h2>
+                Come Hungry.
+                <br>
+                <span>Leave With Memories.</span>
+            </h2>
+
+            <p>
+                Join us for a memorable dining experience. Discover
+                authentic flavours and experience the warmth of
+                traditional hospitality.
+            </p>
+
             <div class="contact-info">
-                <div><span class="contact-icon">⌖</span><p><strong>Visit Us</strong><small>Visit Viyyala Vari Vindhu</small></p></div>
-                <div><span class="contact-icon">✉</span><p><strong>Email Us</strong><small>info@viyy alavarivindhu.com</small></p></div>
+
+                <div>
+
+                    <span class="contact-icon">⌖</span>
+
+                    <p>
+                        <strong>Visit Us</strong>
+                        <small>Visit Viyyala Vari Vindhu</small>
+                    </p>
+
+                </div>
+
             </div>
-            <a href="mailto:info@viyy alavarivindhu.com" class="btn btn-gold">Get In Touch <span>↗</span></a>
+
+            <a href="/login/" class="btn btn-gold">
+                Begin Your Experience <span>↗</span>
+            </a>
+
         </div>
+
         <div class="contact-image reveal">
-            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1000&q=85" alt="Elegant restaurant dining interior">
+
+            <img
+                src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1000&q=85"
+                alt="Elegant restaurant dining interior"
+            >
+
         </div>
+
     </div>
+
 </section>
 
+
+<!-- =========================================
+     FOOTER
+========================================= -->
+
 <footer class="footer">
+
     <div class="footer-main">
+
         <div class="footer-brand">
-            <a href="#home" class="logo"><span class="logo-symbol">✦</span><span class="logo-text">VIYYALAVARI<small>VINDHU</small></span></a>
-            <p>Celebrating the timeless heritage of South Indian cuisine with royal flavours and heartfelt hospitality.</p>
+
+            <a href="#home" class="logo">
+
+                <span class="logo-symbol">✦</span>
+
+                <span class="logo-text">
+                    VIYYALAVARI
+                    <small>VINDHU</small>
+                </span>
+
+            </a>
+
+            <p>
+                Celebrating the timeless heritage of South Indian cuisine
+                with royal flavours and heartfelt hospitality.
+            </p>
+
         </div>
+
         <div class="footer-links">
+
             <h4>Explore</h4>
+
             <a href="#home">Home</a>
             <a href="#about">Our Story</a>
             <a href="#contact">Contact</a>
+
         </div>
+
         <div class="footer-links">
+
             <h4>Quick Access</h4>
+
             <a href="/login/">Login</a>
             <a href="#contact">Get In Touch</a>
+
         </div>
+
     </div>
+
     <div class="footer-bottom">
+
         <p>© 2026 Viyyala Vari Vindhu. All Rights Reserved.</p>
+
         <p>Crafted with <span>♥</span> for the love of food.</p>
+
     </div>
+
 </footer>
-<button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+
+<!-- =========================================
+     BACK TO TOP
+========================================= -->
+
+<button
+    class="back-to-top"
+    id="backToTop"
+    aria-label="Back to top"
+>
+    ↑
+</button>
+
+
+<!-- =========================================
+     JAVASCRIPT
+========================================= -->
+
 <script src="{% static 'js/script.js' %}"></script>
+
 </body>
 </html>
