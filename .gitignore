@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Django generated files
+staticfiles/
+media/*
+!media/food_items/
+media/food_items/*
+!media/food_items/*.jpg
+!media/food_items/*.jpeg
+!media/food_items/*.png
+!media/food_items/*.webp
+*.log
+
+# Databases and backups
+*.sqlite3
+*.dump
+*.backup
+*.sql
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

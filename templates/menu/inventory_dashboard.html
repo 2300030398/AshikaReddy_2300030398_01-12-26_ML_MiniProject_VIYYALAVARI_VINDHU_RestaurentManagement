@@ -1,0 +1,227 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventory Management | VIYYALAVARI VINDHU</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            padding: 30px;
+            font-family: Arial, sans-serif;
+            background: #f5f3eb;
+            color: #26352e;
+        }
+        .container { max-width: 1150px; margin: auto; }
+        header {
+            background: #123d30;
+            color: #f5e8bd;
+            padding: 28px;
+            border-radius: 16px;
+            margin-bottom: 25px;
+        }
+        header h1 { margin: 0 0 8px; }
+        a { color: #b18b3d; text-decoration: none; font-weight: bold; }
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 15px;
+            margin-bottom: 22px;
+        }
+        .card, .panel {
+            background: white;
+            border-radius: 13px;
+            padding: 20px;
+            box-shadow: 0 4px 15px #0000000d;
+        }
+        .number { font-size: 28px; font-weight: bold; color: #176044; }
+        .panel { margin-bottom: 22px; }
+        h2 { color: #174b38; margin-top: 0; }
+        .form-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+            gap: 13px;
+            align-items: end;
+        }
+        label { display: block; font-weight: bold; margin-bottom: 7px; }
+        input {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #d5d9d2;
+            border-radius: 8px;
+        }
+        button {
+            padding: 12px 18px;
+            border: 0;
+            border-radius: 8px;
+            background: #176044;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        button:hover { background: #0e3e2d; }
+        .danger { background: #a33b35; }
+        .danger:hover { background: #7d2925; }
+        table { width: 100%; border-collapse: collapse; }
+        th, td {
+            padding: 13px 10px;
+            border-bottom: 1px solid #e8e9e5;
+            text-align: left;
+        }
+        th { background: #edf3ed; color: #174b38; }
+        .low { color: #b52d27; font-weight: bold; }
+        .normal { color: #176044; font-weight: bold; }
+        .message {
+            background: #fff5d9;
+            border: 1px solid #ead49b;
+            padding: 12px;
+            border-radius: 8px;
+            margin-bottom: 12px;
+        }
+        .actions { display: flex; gap: 8px; flex-wrap: wrap; }
+        @media(max-width:650px) {
+            body { padding: 14px; }
+            .table-wrap { overflow-x: auto; }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <header>
+        <h1>Inventory Management</h1>
+        <p>VIYYALAVARI VINDHU · Ingredient stock and availability</p>
+        <a href="{% url 'manager_dashboard' %}">← Back to Manager Dashboard</a>
+    </header>
+
+    {% if messages %}
+        {% for message in messages %}
+            <div class="message">{{ message }}</div>
+        {% endfor %}
+    {% endif %}
+
+    <section class="stats">
+        <div class="card">
+            <div>Total Ingredients</div>
+            <div class="number">{{ total_items }}</div>
+        </div>
+        <div class="card">
+            <div>Low Stock Ingredients</div>
+            <div class="number">{{ low_stock_items.count }}</div>
+        </div>
+    </section>
+
+    <section class="panel">
+        <h2>Add / Update Ingredient</h2>
+        <form method="POST" id="inventoryForm">
+            {% csrf_token %}
+            <input type="hidden" name="item_id" id="item_id">
+            <div class="form-grid">
+                <div>
+                    <label for="name">Ingredient Name</label>
+                    <input type="text" name="name" id="name" required maxlength="150"
+                           placeholder="e.g. Rice">
+                </div>
+                <div>
+                    <label for="quantity">Available Quantity</label>
+                    <input type="number" name="quantity" id="quantity"
+                           min="0" step="0.01" required placeholder="e.g. 25">
+                </div>
+                <div>
+                    <label for="unit">Unit</label>
+                    <input type="text" name="unit" id="unit" required
+                           maxlength="30" value="kg" placeholder="kg, litre, pieces">
+                </div>
+                <div>
+                    <label for="reorder_level">Reorder Level</label>
+                    <input type="number" name="reorder_level" id="reorder_level"
+                           min="0" step="0.01" required value="5">
+                </div>
+                <div>
+                    <button type="submit">Save Ingredient</button>
+                </div>
+            </div>
+        </form>
+    </section>
+
+    <section class="panel">
+        <h2>Ingredient Stock</h2>
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Ingredient</th>
+                        <th>Quantity</th>
+                        <th>Unit</th>
+                        <th>Reorder Level</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                {% for item in items %}
+                    <tr>
+                        <td>{{ item.name }}</td>
+                        <td>{{ item.quantity }}</td>
+                        <td>{{ item.unit }}</td>
+                        <td>{{ item.reorder_level }}</td>
+                        <td>
+                            {% if item.is_low_stock %}
+                                <span class="low">Low Stock</span>
+                            {% else %}
+                                <span class="normal">Available</span>
+                            {% endif %}
+                        </td>
+                        <td>
+                            <div class="actions">
+                                <button type="button"
+                                    onclick="editItem('{{ item.id }}', '{{ item.name|escapejs }}', '{{ item.quantity }}', '{{ item.unit|escapejs }}', '{{ item.reorder_level }}')">
+                                    Edit
+                                </button>
+                                <form method="POST"
+                                      action="{% url 'delete_inventory_item' item.id %}"
+                                      onsubmit="return confirm('Delete this ingredient?');">
+                                    {% csrf_token %}
+                                    <button class="danger" type="submit">Delete</button>
+                                </form>
+                            </div>
+                        </td>
+                    </tr>
+                {% empty %}
+                    <tr>
+                        <td colspan="6">No ingredients added yet. Add your first ingredient above.</td>
+                    </tr>
+                {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <section class="panel">
+    <h2>Recipe Management</h2>
+    <p>Connect menu dishes with their actual ingredient quantities.</p>
+    <p>Saved recipes will be used for ingredient demand estimation.</p>
+
+    <a href="{% url 'recipe_management' %}"
+       style="display:inline-block;margin-top:15px;padding:13px 22px;
+       background:#176044;color:white;border-radius:8px;
+       text-decoration:none;font-weight:bold;">
+        Manage Recipes →
+    </a>
+</section>
+</div>
+
+<script>
+function editItem(id, name, quantity, unit, reorder) {
+    document.getElementById("item_id").value = id;
+    document.getElementById("name").value = name;
+    document.getElementById("quantity").value = quantity;
+    document.getElementById("unit").value = unit;
+    document.getElementById("reorder_level").value = reorder;
+    document.getElementById("inventoryForm").scrollIntoView({behavior: "smooth"});
+}
+</script>
+</body>
+</html>

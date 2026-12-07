@@ -1,0 +1,342 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Food Menu | VIYYALAVARI VINDHU</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{box-sizing:border-box}
+
+body{
+    margin:0;
+    background:#f7f5ef;
+    color:#202820;
+    font-family:Poppins,sans-serif;
+}
+
+header{
+    background:#123d2d;
+    color:#fff8e8;
+    padding:22px 6%;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:15px;
+    flex-wrap:wrap;
+}
+
+header h1{
+    font-family:'Cormorant Garamond',serif;
+    font-size:34px;
+    margin:0;
+    color:#e5c477;
+}
+
+header a{
+    color:#fff8e8;
+    text-decoration:none;
+    border:1px solid #d9b968;
+    padding:10px 18px;
+    border-radius:25px;
+}
+
+.intro{
+    text-align:center;
+    padding:38px 15px 20px;
+}
+
+.intro h2{
+    font-family:'Cormorant Garamond',serif;
+    font-size:42px;
+    color:#174b36;
+    margin:0 0 8px;
+}
+
+.intro p{color:#777;margin:0}
+
+.filters{
+    max-width:1150px;
+    margin:20px auto 30px;
+    padding:18px;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:12px;
+}
+
+.filters input,.filters select{
+    padding:12px 15px;
+    border:1px solid #d9d4c7;
+    border-radius:9px;
+    background:white;
+    font-family:inherit;
+    min-width:170px;
+}
+
+button,.cart-link{
+    background:#174b36;
+    color:white;
+    border:0;
+    padding:12px 19px;
+    border-radius:9px;
+    cursor:pointer;
+    font-family:inherit;
+    font-weight:600;
+    text-decoration:none;
+}
+
+button:hover,.cart-link:hover{background:#b58a35}
+
+.messages{
+    max-width:1100px;
+    margin:0 auto 15px;
+    padding:0 15px;
+}
+
+.message{
+    background:#e4f4e8;
+    color:#174b36;
+    padding:12px 16px;
+    border-radius:8px;
+    margin-bottom:8px;
+}
+
+.menu-grid{
+    max-width:1250px;
+    margin:auto;
+    padding:0 22px 55px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(235px,1fr));
+    gap:25px;
+}
+
+.food-card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 22px rgba(30,40,25,.09);
+    transition:transform .25s,box-shadow .25s;
+}
+
+.food-card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 10px 28px rgba(30,40,25,.15);
+}
+
+.food-card img{
+    display:block;
+    width:100%;
+    height:195px;
+    object-fit:cover;
+    background:#e8e3d7;
+}
+
+/* Elegant fallback when a dish photo is unavailable */
+.food-placeholder{
+    width:100%;
+    height:195px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    gap:8px;
+    background:linear-gradient(135deg,#123d2d,#205c43,#d1ad61);
+    color:#fff8e8;
+    text-align:center;
+    padding:15px;
+}
+
+.food-placeholder span{font-size:42px}
+
+.food-placeholder strong{
+    font-family:'Cormorant Garamond',serif;
+    font-size:23px;
+}
+
+.food-placeholder small{
+    font-size:11px;
+    color:#f3e4bd;
+}
+
+.food-info{padding:17px}
+
+.category{
+    color:#a27a2d;
+    font-size:12px;
+    font-weight:700;
+    text-transform:uppercase;
+    letter-spacing:.8px;
+}
+
+.food-info h3{
+    margin:7px 0;
+    color:#174b36;
+    font-size:18px;
+}
+
+.food-info p{
+    color:#777;
+    font-size:13px;
+    min-height:40px;
+    line-height:1.6;
+}
+
+.food-type{
+    font-size:11px;
+    color:#666;
+    margin-top:7px;
+}
+
+.food-bottom{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:8px;
+    margin-top:15px;
+}
+
+.price{
+    color:#174b36;
+    font-weight:700;
+    font-size:18px;
+}
+
+.empty{
+    grid-column:1/-1;
+    text-align:center;
+    padding:45px 10px;
+    color:#777;
+}
+
+@media(max-width:600px){
+    .intro h2{font-size:32px}
+    header h1{font-size:27px}
+    .filters{margin:10px 12px 20px}
+    .filters input,.filters select,.filters button{width:100%}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>VIYYALAVARI VINDHU</h1>
+    <a href="{% url 'cart' %}">🛒 Cart ({{ cart_quantity|default:0 }})</a>
+</header>
+
+<section class="intro">
+    <h2>Our Delicious Menu</h2>
+    <p>Fresh flavours, traditional recipes and unforgettable taste.</p>
+</section>
+
+<form method="GET" class="filters">
+
+    <input
+        type="text"
+        name="q"
+        placeholder="Search your favourite dish..."
+        value="{{ search_query|default:'' }}"
+    >
+
+    <select name="category">
+        <option value="">All Categories</option>
+        {% for category in categories %}
+        <option value="{{ category.name }}" {% if selected_category == category.name %}selected{% endif %}>
+            {{ category.name }}
+        </option>
+        {% endfor %}
+    </select>
+
+    <select name="type">
+        <option value="">Veg & Non-Veg</option>
+        <option value="veg" {% if food_type == "veg" %}selected{% endif %}>Vegetarian</option>
+        <option value="nonveg" {% if food_type == "nonveg" %}selected{% endif %}>Non-Vegetarian</option>
+    </select>
+
+    <button type="submit">Search Menu</button>
+    <a class="cart-link" href="{% url 'menu' %}">Clear</a>
+
+</form>
+
+<div class="messages">
+    {% if messages %}
+        {% for message in messages %}
+        <div class="message">{{ message }}</div>
+        {% endfor %}
+    {% endif %}
+</div>
+
+<main class="menu-grid">
+
+{% for dish in dishes %}
+
+<article class="food-card">
+
+    {% if dish.image %}
+        <img
+            src="{{ dish.image.url }}"
+            alt="{{ dish.name }}"
+            loading="lazy"
+            onerror="this.onerror=null;this.style.display='none';this.nextElementSibling.style.display='flex';"
+        >
+        <div class="food-placeholder" style="display:none;">
+            <span>🍽️</span>
+            <strong>{{ dish.name }}</strong>
+            <small>Photo coming soon</small>
+        </div>
+    {% else %}
+        <div class="food-placeholder">
+            <span>🍽️</span>
+            <strong>{{ dish.name }}</strong>
+            <small>Photo coming soon</small>
+        </div>
+    {% endif %}
+
+    <div class="food-info">
+
+        <span class="category">{{ dish.category.name }}</span>
+
+        <h3>{{ dish.name }}</h3>
+
+        <p>{{ dish.description }}</p>
+
+        <div class="food-type">
+            {% if dish.is_vegetarian %}
+                🟢 Vegetarian
+            {% else %}
+                🔴 Non-Vegetarian
+            {% endif %}
+        </div>
+
+        <div class="food-bottom">
+
+            <span class="price">₹{{ dish.price }}</span>
+
+            <form method="POST" action="{% url 'add_to_cart' dish.id %}">
+                {% csrf_token %}
+                <button type="submit">Add to Cart</button>
+            </form>
+
+        </div>
+
+    </div>
+
+</article>
+
+{% empty %}
+
+<div class="empty">
+    <h3>No dishes found</h3>
+    <p>Try another category or search term.</p>
+</div>
+
+{% endfor %}
+
+</main>
+
+</body>
+</html>

@@ -1,0 +1,154 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Assistant | VIYYALAVARI VINDHU</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{min-height:100vh;font-family:Poppins,sans-serif;background:linear-gradient(135deg,#f8f3e8,#e6e0ce);color:#173b2b}
+header{padding:22px 6%;background:linear-gradient(110deg,#061d16,#10402e);color:#f2dfa4;border-bottom:2px solid #d8b765;box-shadow:0 8px 25px #0002}
+header h1{font-family:'Cormorant Garamond',serif;font-size:29px;letter-spacing:1px}
+header p{font-size:11px;color:#e4d5a8;margin-top:4px}
+.container{max-width:1050px;margin:35px auto;padding:15px}
+.heading{text-align:center;margin-bottom:25px}
+.heading h2{font-family:'Cormorant Garamond',serif;font-size:38px;color:#092b20}
+.heading p{color:#777;font-size:13px}
+.chat-card{background:#fffdf8;border:1px solid #ddca96;border-radius:20px;overflow:hidden;box-shadow:0 15px 40px #193b2a18;animation:appear .7s ease}
+@keyframes appear{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+.chat-header{padding:18px 22px;background:linear-gradient(110deg,#092b20,#15553c);color:#f2dfa4;display:flex;align-items:center;gap:13px}
+.bot-icon{width:45px;height:45px;border:1px solid #d8b765;border-radius:50%;display:grid;place-items:center;font-size:24px}
+.chat-header h3{font-size:15px}
+.chat-header small{display:block;color:#d6c99f;font-size:10px;margin-top:4px}
+.status{margin-left:auto;font-size:10px;color:#a9e5b3}
+.chat-body{min-height:250px;max-height:430px;overflow-y:auto;padding:22px;background:#faf8f0}
+.welcome{background:#edf3e9;border:1px solid #d4dfc8;border-radius:14px;padding:16px;margin-bottom:18px;font-size:12px;line-height:1.8}
+.chat-message{max-width:85%;padding:13px 16px;border-radius:14px;margin:12px 0;font-size:12px;line-height:1.8;animation:appear .3s ease;overflow-wrap:anywhere}
+.user-message{margin-left:auto;background:#124b36;color:white;border-bottom-right-radius:3px}
+.bot-message{margin-right:auto;background:#f1e8d2;color:#173b2b;border-bottom-left-radius:3px}
+.chat-form{display:flex;gap:10px;padding:18px;border-top:1px solid #eee3c8;background:white}
+.chat-form input{flex:1;min-width:0;padding:14px;border:1px solid #d8c99f;border-radius:10px;outline:none;font-family:Poppins,sans-serif;font-size:12px}
+.chat-form input:focus{border-color:#124b36;box-shadow:0 0 0 3px #124b3615}
+.send-btn,.add-btn{padding:12px 18px;background:linear-gradient(120deg,#124b36,#092b20);color:white;border:none;border-radius:9px;cursor:pointer;font-weight:600;transition:.3s;font-family:Poppins,sans-serif}
+.send-btn:hover,.add-btn:hover{transform:translateY(-2px);box-shadow:0 5px 15px #124b3655}
+.suggestions{padding:18px;border-top:1px solid #eee3c8}
+.suggestions h3{font-family:'Cormorant Garamond',serif;font-size:23px;color:#092b20;margin-bottom:12px}
+.suggestion-chips{display:flex;flex-wrap:wrap;gap:9px}
+.chip{padding:8px 13px;background:#f5efde;border:1px solid #ddca96;border-radius:20px;color:#745a28;font-size:10px;cursor:pointer}
+.food-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:17px;margin-top:20px}
+.food-card{background:#fffdf8;border:1px solid #ddca96;border-radius:15px;padding:17px;transition:.3s;box-shadow:0 5px 15px #193b2a0c}
+.food-card:hover{transform:translateY(-5px);box-shadow:0 10px 25px #193b2a20}
+.food-card img{width:100%;height:145px;object-fit:cover;border-radius:10px;margin-bottom:12px;background:#eee}
+.food-card h4{color:#124b36;font-family:'Cormorant Garamond',serif;font-size:22px;margin-bottom:6px}
+.food-card p{color:#777;font-size:11px;line-height:1.7}
+.food-price{color:#9a762c!important;font-weight:700;font-size:15px!important;margin:10px 0}
+.food-tag{display:inline-block;margin:4px 4px 10px 0;padding:5px 9px;background:#e9f2e7;color:#28643b;border-radius:15px;font-size:9px}
+.add-form{margin-top:10px}
+.add-btn{width:100%;font-size:11px}
+.actions{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-top:20px}
+.action-link{display:inline-block;text-decoration:none;padding:11px 18px;background:#124b36;color:white;border-radius:8px;font-size:11px}
+.clear-btn{border:1px solid #a77b59;color:#8b4e35;background:transparent;padding:10px 15px;border-radius:8px;cursor:pointer;font-family:Poppins,sans-serif;font-size:11px}
+.empty{text-align:center;padding:25px;color:#777;font-size:12px}
+@media(max-width:600px){.container{margin:20px auto}.heading h2{font-size:31px}.chat-body{padding:14px}.chat-form{padding:12px}.send-btn{padding:10px 14px}.chat-message{max-width:95%}}
+</style>
+</head>
+<body>
+<header>
+<h1>♛ VIYYALAVARI VINDHU</h1>
+<p>YOUR PERSONAL ROYAL FOOD ASSISTANT</p>
+</header>
+
+<main class="container">
+<div class="heading">
+<h2>Royal Smart Assistant</h2>
+<p>Tell us what you love. Discover your perfect meal.</p>
+</div>
+
+<section class="chat-card">
+<div class="chat-header">
+<div class="bot-icon">🤖</div>
+<div><h3>Vindhu Food Assistant</h3><small>Menu-based recommendation assistant</small></div>
+<div class="status">● Available</div>
+</div>
+
+<div class="chat-body" id="chatBody">
+<div class="welcome">👑 <strong>Welcome to VIYYALAVARI VINDHU!</strong><br>I can help you discover dishes from our available menu. Tell me your food preference or budget.</div>
+{% for chat in chat_history %}
+<div class="chat-message {% if chat.role == 'user' %}user-message{% else %}bot-message{% endif %}">
+{% if chat.role != 'user' %}🤖 {% endif %}{{ chat.message }}
+</div>
+{% endfor %}
+</div>
+
+<form method="POST" class="chat-form">
+{% csrf_token %}
+<input type="text" name="message" placeholder="Example: Suggest veg food under 250" maxlength="300" required autocomplete="off">
+<button type="submit" class="send-btn">Send ➤</button>
+</form>
+
+<div class="suggestions">
+<h3>Try asking me</h3>
+<div class="suggestion-chips">
+<span class="chip">Suggest vegetarian food</span>
+<span class="chip">Food under ₹250</span>
+<span class="chip">Suggest biryani</span>
+<span class="chip">Show chicken dishes</span>
+</div>
+</div>
+</section>
+
+<div class="actions">
+<a href="{% url 'dashboard' %}" class="action-link">← Back to Dashboard</a>
+<form method="POST" action="{% url 'clear_assistant_chat' %}">
+{% csrf_token %}
+<button type="submit" class="clear-btn">Clear Chat</button>
+</form>
+<a href="{% url 'cart' %}" class="action-link">🛒 View Cart</a>
+</div>
+
+{% if recommended_items %}
+<section style="margin-top:35px">
+<div class="heading">
+<h2>Our Royal Recommendations</h2>
+<p>Available dishes matching your request</p>
+</div>
+<div class="food-grid">
+{% for item in recommended_items %}
+<div class="food-card">
+{% if item.image %}
+<img src="{{ item.image.url }}" alt="{{ item.name }}">
+{% endif %}
+<h4>{{ item.name }}</h4>
+<p>{{ item.description|default:"Freshly prepared for you."|truncatewords:20 }}</p>
+<span class="food-tag">{{ item.category.name }}</span>
+<span class="food-tag">{% if item.is_vegetarian %}Vegetarian{% else %}Non-Vegetarian{% endif %}</span>
+<p class="food-price">₹{{ item.price }}</p>
+<form method="POST" action="{% url 'add_to_cart' item.id %}" class="add-form">
+{% csrf_token %}
+<button type="submit" class="add-btn">🛒 Add to Cart</button>
+</form>
+</div>
+{% endfor %}
+</div>
+</section>
+{% endif %}
+</main>
+
+<script>
+document.addEventListener("DOMContentLoaded",function(){
+const chatBody=document.getElementById("chatBody");
+if(chatBody)chatBody.scrollTop=chatBody.scrollHeight;
+const chips=document.querySelectorAll(".chip");
+const input=document.querySelector('input[name="message"]');
+chips.forEach(function(chip){
+chip.addEventListener("click",function(){
+input.value=chip.textContent.trim();
+input.focus();
+});
+});
+});
+</script>
+</body>
+</html>

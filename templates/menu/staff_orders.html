@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kitchen Dashboard | VIYYALAVARI VINDHU</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 25px;
+            background: #f4f0e7;
+            color: #173f2d;
+            font-family: Arial, sans-serif;
+        }
+        .container { max-width: 1100px; margin: auto; }
+        h1 { color: #174832; }
+        .order {
+            background: white;
+            padding: 22px;
+            margin: 18px 0;
+            border-radius: 14px;
+            box-shadow: 0 5px 18px #0001;
+            border-left: 5px solid #b28a35;
+        }
+        .code { color: #a17b25; font-weight: bold; }
+        .status { font-weight: bold; color: #9b6d16; }
+        select, button {
+            padding: 11px;
+            border-radius: 7px;
+            border: 1px solid #ccc;
+            margin-top: 8px;
+        }
+        select { min-width: 190px; }
+        button {
+            background: #174832;
+            color: white;
+            cursor: pointer;
+            border: none;
+        }
+        button:hover { background: #a17b25; }
+        .empty {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+        }
+        a { color: #174832; }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1>🍽️ Kitchen Dashboard</h1>
+    <p>Manage customer orders and food preparation.</p>
+    <a href="{% url 'dashboard' %}">← Back to Dashboard</a>
+
+    {% for order in orders %}
+    <div class="order">
+        <h2 class="code">Order {{ order.order_code }}</h2>
+        <p>Customer: {{ order.customer.username }}</p>
+        <p>Time: {{ order.created_at|date:"d M Y, h:i A" }}</p>
+        <p>Total: ₹{{ order.total_amount }}</p>
+        <p class="status">Current Status: {{ order.get_status_display }}</p>
+
+        <h3>Food Items</h3>
+        {% for item in order.items.all %}
+            <p>{{ item.item_name }} × {{ item.quantity }}</p>
+        {% endfor %}
+
+        <form method="POST" action="{% url 'update_order_status' order.id %}">
+            {% csrf_token %}
+            <label><strong>Update Order Status:</strong></label><br>
+            <select name="status" required>
+                <option value="">Select status</option>
+                <option value="CONFIRMED">Confirmed</option>
+                <option value="PREPARING">Cooking</option>
+                <option value="READY">Ready to Serve</option>
+                <option value="SERVED">Served</option>
+                <option value="COMPLETED">Completed</option>
+            </select>
+            <button type="submit">Update Status</button>
+        </form>
+    </div>
+    {% empty %}
+    <div class="empty">
+        <h3>No active orders right now.</h3>
+        <p>New customer orders will appear here.</p>
+    </div>
+    {% endfor %}
+</div>
+</body>
+</html>

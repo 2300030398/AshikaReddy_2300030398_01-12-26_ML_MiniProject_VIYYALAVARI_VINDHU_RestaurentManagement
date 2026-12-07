@@ -1,0 +1,1081 @@
+﻿date,ingredient,quantity_used,unit,data_source
+2026-06-10,Rice,2.0,kg,synthetic_demo
+2026-06-10,Chicken,0.6,kg,synthetic_demo
+2026-06-10,Vegetables,0.72,kg,synthetic_demo
+2026-06-10,Paneer,0.0,kg,synthetic_demo
+2026-06-10,Wheat Flour,0.08,kg,synthetic_demo
+2026-06-10,Milk,0.3,litre,synthetic_demo
+2026-06-11,Rice,0.6,kg,synthetic_demo
+2026-06-11,Chicken,0.45,kg,synthetic_demo
+2026-06-11,Vegetables,0.0,kg,synthetic_demo
+2026-06-11,Paneer,0.9,kg,synthetic_demo
+2026-06-11,Wheat Flour,0.08,kg,synthetic_demo
+2026-06-11,Milk,1.7,litre,synthetic_demo
+2026-06-12,Rice,1.4,kg,synthetic_demo
+2026-06-12,Chicken,0.45,kg,synthetic_demo
+2026-06-12,Vegetables,0.48,kg,synthetic_demo
+2026-06-12,Paneer,0.1,kg,synthetic_demo
+2026-06-12,Wheat Flour,0.48,kg,synthetic_demo
+2026-06-12,Milk,0.6,litre,synthetic_demo
+2026-06-13,Rice,0.6,kg,synthetic_demo
+2026-06-13,Chicken,0.3,kg,synthetic_demo
+2026-06-13,Vegetables,0.12,kg,synthetic_demo
+2026-06-13,Paneer,0.0,kg,synthetic_demo
+2026-06-13,Wheat Flour,0.16,kg,synthetic_demo
+2026-06-13,Milk,0.3,litre,synthetic_demo
+2026-06-14,Rice,1.0,kg,synthetic_demo
+2026-06-14,Chicken,0.45,kg,synthetic_demo
+2026-06-14,Vegetables,0.24,kg,synthetic_demo
+2026-06-14,Paneer,0.4,kg,synthetic_demo
+2026-06-14,Wheat Flour,0.0,kg,synthetic_demo
+2026-06-14,Milk,1.1,litre,synthetic_demo
+2026-06-15,Rice,0.0,kg,synthetic_demo
+2026-06-15,Chicken,0.0,kg,synthetic_demo
+2026-06-15,Vegetables,0.0,kg,synthetic_demo
+2026-06-15,Paneer,0.0,kg,synthetic_demo
+2026-06-15,Wheat Flour,0.72,kg,synthetic_demo
+2026-06-15,Milk,0.0,litre,synthetic_demo
+2026-06-16,Rice,2.4,kg,synthetic_demo
+2026-06-16,Chicken,1.2,kg,synthetic_demo
+2026-06-16,Vegetables,0.48,kg,synthetic_demo
+2026-06-16,Paneer,0.6,kg,synthetic_demo
+2026-06-16,Wheat Flour,0.16,kg,synthetic_demo
+2026-06-16,Milk,1.2,litre,synthetic_demo
+2026-06-17,Rice,0.8,kg,synthetic_demo
+2026-06-17,Chicken,0.15,kg,synthetic_demo
+2026-06-17,Vegetables,0.36,kg,synthetic_demo
+2026-06-17,Paneer,0.2,kg,synthetic_demo
+2026-06-17,Wheat Flour,0.0,kg,synthetic_demo
+2026-06-17,Milk,0.5,litre,synthetic_demo
+2026-06-18,Rice,3.0,kg,synthetic_demo
+2026-06-18,Chicken,0.9,kg,synthetic_demo
+2026-06-18,Vegetables,1.08,kg,synthetic_demo
+2026-06-18,Paneer,0.1,kg,synthetic_demo
+2026-06-18,Wheat Flour,0.4,kg,synthetic_demo
+2026-06-18,Milk,0.4,litre,synthetic_demo
+2026-06-19,Rice,1.4,kg,synthetic_demo
+2026-06-19,Chicken,0.75,kg,synthetic_demo
+2026-06-19,Vegetables,0.24,kg,synthetic_demo
+2026-06-19,Paneer,0.8,kg,synthetic_demo
+2026-06-19,Wheat Flour,0.0,kg,synthetic_demo
+2026-06-19,Milk,0.9,litre,synthetic_demo
+2026-06-20,Rice,2.0,kg,synthetic_demo
+2026-06-20,Chicken,1.35,kg,synthetic_demo
+2026-06-20,Vegetables,0.12,kg,synthetic_demo
+2026-06-20,Paneer,0.5,kg,synthetic_demo
+2026-06-20,Wheat Flour,0.24,kg,synthetic_demo
+2026-06-20,Milk,0.8,litre,synthetic_demo
+2026-06-21,Rice,2.6,kg,synthetic_demo
+2026-06-21,Chicken,0.9,kg,synthetic_demo
+2026-06-21,Vegetables,0.84,kg,synthetic_demo
+2026-06-21,Paneer,1.0,kg,synthetic_demo
+2026-06-21,Wheat Flour,0.96,kg,synthetic_demo
+2026-06-21,Milk,1.4,litre,synthetic_demo
+2026-06-22,Rice,1.6,kg,synthetic_demo
+2026-06-22,Chicken,0.0,kg,synthetic_demo
+2026-06-22,Vegetables,0.96,kg,synthetic_demo
+2026-06-22,Paneer,0.6,kg,synthetic_demo
+2026-06-22,Wheat Flour,0.16,kg,synthetic_demo
+2026-06-22,Milk,1.0,litre,synthetic_demo
+2026-06-23,Rice,1.4,kg,synthetic_demo
+2026-06-23,Chicken,0.0,kg,synthetic_demo
+2026-06-23,Vegetables,0.84,kg,synthetic_demo
+2026-06-23,Paneer,0.7,kg,synthetic_demo
+2026-06-23,Wheat Flour,0.8,kg,synthetic_demo
+2026-06-23,Milk,1.0,litre,synthetic_demo
+2026-06-24,Rice,1.6,kg,synthetic_demo
+2026-06-24,Chicken,0.3,kg,synthetic_demo
+2026-06-24,Vegetables,0.72,kg,synthetic_demo
+2026-06-24,Paneer,0.1,kg,synthetic_demo
+2026-06-24,Wheat Flour,0.0,kg,synthetic_demo
+2026-06-24,Milk,0.3,litre,synthetic_demo
+2026-06-25,Rice,1.6,kg,synthetic_demo
+2026-06-25,Chicken,0.75,kg,synthetic_demo
+2026-06-25,Vegetables,0.36,kg,synthetic_demo
+2026-06-25,Paneer,0.2,kg,synthetic_demo
+2026-06-25,Wheat Flour,0.16,kg,synthetic_demo
+2026-06-25,Milk,0.3,litre,synthetic_demo
+2026-06-26,Rice,1.6,kg,synthetic_demo
+2026-06-26,Chicken,0.0,kg,synthetic_demo
+2026-06-26,Vegetables,0.96,kg,synthetic_demo
+2026-06-26,Paneer,0.8,kg,synthetic_demo
+2026-06-26,Wheat Flour,0.48,kg,synthetic_demo
+2026-06-26,Milk,0.9,litre,synthetic_demo
+2026-06-27,Rice,3.6,kg,synthetic_demo
+2026-06-27,Chicken,1.65,kg,synthetic_demo
+2026-06-27,Vegetables,0.84,kg,synthetic_demo
+2026-06-27,Paneer,0.4,kg,synthetic_demo
+2026-06-27,Wheat Flour,0.16,kg,synthetic_demo
+2026-06-27,Milk,0.6,litre,synthetic_demo
+2026-06-28,Rice,0.0,kg,synthetic_demo
+2026-06-28,Chicken,0.0,kg,synthetic_demo
+2026-06-28,Vegetables,0.0,kg,synthetic_demo
+2026-06-28,Paneer,0.2,kg,synthetic_demo
+2026-06-28,Wheat Flour,0.64,kg,synthetic_demo
+2026-06-28,Milk,0.3,litre,synthetic_demo
+2026-06-29,Rice,0.2,kg,synthetic_demo
+2026-06-29,Chicken,0.15,kg,synthetic_demo
+2026-06-29,Vegetables,0.0,kg,synthetic_demo
+2026-06-29,Paneer,0.1,kg,synthetic_demo
+2026-06-29,Wheat Flour,0.08,kg,synthetic_demo
+2026-06-29,Milk,1.3,litre,synthetic_demo
+2026-06-30,Rice,2.8,kg,synthetic_demo
+2026-06-30,Chicken,0.9,kg,synthetic_demo
+2026-06-30,Vegetables,0.96,kg,synthetic_demo
+2026-06-30,Paneer,0.0,kg,synthetic_demo
+2026-06-30,Wheat Flour,0.48,kg,synthetic_demo
+2026-06-30,Milk,0.2,litre,synthetic_demo
+2026-07-01,Rice,0.8,kg,synthetic_demo
+2026-07-01,Chicken,0.45,kg,synthetic_demo
+2026-07-01,Vegetables,0.12,kg,synthetic_demo
+2026-07-01,Paneer,0.9,kg,synthetic_demo
+2026-07-01,Wheat Flour,0.4,kg,synthetic_demo
+2026-07-01,Milk,1.3,litre,synthetic_demo
+2026-07-02,Rice,1.2,kg,synthetic_demo
+2026-07-02,Chicken,0.9,kg,synthetic_demo
+2026-07-02,Vegetables,0.0,kg,synthetic_demo
+2026-07-02,Paneer,0.6,kg,synthetic_demo
+2026-07-02,Wheat Flour,0.16,kg,synthetic_demo
+2026-07-02,Milk,1.0,litre,synthetic_demo
+2026-07-03,Rice,2.8,kg,synthetic_demo
+2026-07-03,Chicken,0.75,kg,synthetic_demo
+2026-07-03,Vegetables,1.08,kg,synthetic_demo
+2026-07-03,Paneer,0.5,kg,synthetic_demo
+2026-07-03,Wheat Flour,0.16,kg,synthetic_demo
+2026-07-03,Milk,1.1,litre,synthetic_demo
+2026-07-04,Rice,1.8,kg,synthetic_demo
+2026-07-04,Chicken,0.45,kg,synthetic_demo
+2026-07-04,Vegetables,0.72,kg,synthetic_demo
+2026-07-04,Paneer,0.0,kg,synthetic_demo
+2026-07-04,Wheat Flour,0.48,kg,synthetic_demo
+2026-07-04,Milk,0.4,litre,synthetic_demo
+2026-07-05,Rice,2.6,kg,synthetic_demo
+2026-07-05,Chicken,1.05,kg,synthetic_demo
+2026-07-05,Vegetables,0.72,kg,synthetic_demo
+2026-07-05,Paneer,0.4,kg,synthetic_demo
+2026-07-05,Wheat Flour,0.56,kg,synthetic_demo
+2026-07-05,Milk,0.7,litre,synthetic_demo
+2026-07-06,Rice,1.2,kg,synthetic_demo
+2026-07-06,Chicken,0.6,kg,synthetic_demo
+2026-07-06,Vegetables,0.24,kg,synthetic_demo
+2026-07-06,Paneer,0.0,kg,synthetic_demo
+2026-07-06,Wheat Flour,0.0,kg,synthetic_demo
+2026-07-06,Milk,0.0,litre,synthetic_demo
+2026-07-07,Rice,1.6,kg,synthetic_demo
+2026-07-07,Chicken,0.9,kg,synthetic_demo
+2026-07-07,Vegetables,0.24,kg,synthetic_demo
+2026-07-07,Paneer,0.0,kg,synthetic_demo
+2026-07-07,Wheat Flour,0.48,kg,synthetic_demo
+2026-07-07,Milk,0.6,litre,synthetic_demo
+2026-07-08,Rice,2.6,kg,synthetic_demo
+2026-07-08,Chicken,0.75,kg,synthetic_demo
+2026-07-08,Vegetables,0.96,kg,synthetic_demo
+2026-07-08,Paneer,0.5,kg,synthetic_demo
+2026-07-08,Wheat Flour,0.0,kg,synthetic_demo
+2026-07-08,Milk,0.6,litre,synthetic_demo
+2026-07-09,Rice,2.8,kg,synthetic_demo
+2026-07-09,Chicken,1.35,kg,synthetic_demo
+2026-07-09,Vegetables,0.6,kg,synthetic_demo
+2026-07-09,Paneer,0.7,kg,synthetic_demo
+2026-07-09,Wheat Flour,0.16,kg,synthetic_demo
+2026-07-09,Milk,1.1,litre,synthetic_demo
+2026-07-10,Rice,0.6,kg,synthetic_demo
+2026-07-10,Chicken,0.45,kg,synthetic_demo
+2026-07-10,Vegetables,0.0,kg,synthetic_demo
+2026-07-10,Paneer,0.3,kg,synthetic_demo
+2026-07-10,Wheat Flour,0.4,kg,synthetic_demo
+2026-07-10,Milk,0.6,litre,synthetic_demo
+2026-07-11,Rice,2.2,kg,synthetic_demo
+2026-07-11,Chicken,0.3,kg,synthetic_demo
+2026-07-11,Vegetables,1.08,kg,synthetic_demo
+2026-07-11,Paneer,0.8,kg,synthetic_demo
+2026-07-11,Wheat Flour,0.8,kg,synthetic_demo
+2026-07-11,Milk,1.0,litre,synthetic_demo
+2026-07-12,Rice,0.0,kg,synthetic_demo
+2026-07-12,Chicken,0.0,kg,synthetic_demo
+2026-07-12,Vegetables,0.0,kg,synthetic_demo
+2026-07-12,Paneer,0.3,kg,synthetic_demo
+2026-07-12,Wheat Flour,0.08,kg,synthetic_demo
+2026-07-12,Milk,0.6,litre,synthetic_demo
+2026-07-13,Rice,1.4,kg,synthetic_demo
+2026-07-13,Chicken,0.75,kg,synthetic_demo
+2026-07-13,Vegetables,0.24,kg,synthetic_demo
+2026-07-13,Paneer,0.2,kg,synthetic_demo
+2026-07-13,Wheat Flour,0.0,kg,synthetic_demo
+2026-07-13,Milk,0.6,litre,synthetic_demo
+2026-07-14,Rice,0.8,kg,synthetic_demo
+2026-07-14,Chicken,0.15,kg,synthetic_demo
+2026-07-14,Vegetables,0.36,kg,synthetic_demo
+2026-07-14,Paneer,0.4,kg,synthetic_demo
+2026-07-14,Wheat Flour,0.16,kg,synthetic_demo
+2026-07-14,Milk,0.5,litre,synthetic_demo
+2026-07-15,Rice,0.6,kg,synthetic_demo
+2026-07-15,Chicken,0.45,kg,synthetic_demo
+2026-07-15,Vegetables,0.0,kg,synthetic_demo
+2026-07-15,Paneer,0.0,kg,synthetic_demo
+2026-07-15,Wheat Flour,0.0,kg,synthetic_demo
+2026-07-15,Milk,0.1,litre,synthetic_demo
+2026-07-16,Rice,1.6,kg,synthetic_demo
+2026-07-16,Chicken,0.9,kg,synthetic_demo
+2026-07-16,Vegetables,0.24,kg,synthetic_demo
+2026-07-16,Paneer,0.3,kg,synthetic_demo
+2026-07-16,Wheat Flour,0.64,kg,synthetic_demo
+2026-07-16,Milk,0.5,litre,synthetic_demo
+2026-07-17,Rice,0.4,kg,synthetic_demo
+2026-07-17,Chicken,0.15,kg,synthetic_demo
+2026-07-17,Vegetables,0.12,kg,synthetic_demo
+2026-07-17,Paneer,0.4,kg,synthetic_demo
+2026-07-17,Wheat Flour,0.08,kg,synthetic_demo
+2026-07-17,Milk,0.4,litre,synthetic_demo
+2026-07-18,Rice,2.8,kg,synthetic_demo
+2026-07-18,Chicken,0.9,kg,synthetic_demo
+2026-07-18,Vegetables,0.96,kg,synthetic_demo
+2026-07-18,Paneer,0.8,kg,synthetic_demo
+2026-07-18,Wheat Flour,0.72,kg,synthetic_demo
+2026-07-18,Milk,0.8,litre,synthetic_demo
+2026-07-19,Rice,0.8,kg,synthetic_demo
+2026-07-19,Chicken,0.6,kg,synthetic_demo
+2026-07-19,Vegetables,0.0,kg,synthetic_demo
+2026-07-19,Paneer,0.7,kg,synthetic_demo
+2026-07-19,Wheat Flour,0.24,kg,synthetic_demo
+2026-07-19,Milk,0.7,litre,synthetic_demo
+2026-07-20,Rice,2.2,kg,synthetic_demo
+2026-07-20,Chicken,0.6,kg,synthetic_demo
+2026-07-20,Vegetables,0.84,kg,synthetic_demo
+2026-07-20,Paneer,0.4,kg,synthetic_demo
+2026-07-20,Wheat Flour,0.16,kg,synthetic_demo
+2026-07-20,Milk,0.4,litre,synthetic_demo
+2026-07-21,Rice,0.6,kg,synthetic_demo
+2026-07-21,Chicken,0.45,kg,synthetic_demo
+2026-07-21,Vegetables,0.0,kg,synthetic_demo
+2026-07-21,Paneer,0.3,kg,synthetic_demo
+2026-07-21,Wheat Flour,0.24,kg,synthetic_demo
+2026-07-21,Milk,0.5,litre,synthetic_demo
+2026-07-22,Rice,1.0,kg,synthetic_demo
+2026-07-22,Chicken,0.45,kg,synthetic_demo
+2026-07-22,Vegetables,0.24,kg,synthetic_demo
+2026-07-22,Paneer,0.6,kg,synthetic_demo
+2026-07-22,Wheat Flour,0.16,kg,synthetic_demo
+2026-07-22,Milk,1.3,litre,synthetic_demo
+2026-07-23,Rice,1.0,kg,synthetic_demo
+2026-07-23,Chicken,0.75,kg,synthetic_demo
+2026-07-23,Vegetables,0.0,kg,synthetic_demo
+2026-07-23,Paneer,0.3,kg,synthetic_demo
+2026-07-23,Wheat Flour,0.72,kg,synthetic_demo
+2026-07-23,Milk,0.6,litre,synthetic_demo
+2026-07-24,Rice,2.8,kg,synthetic_demo
+2026-07-24,Chicken,0.3,kg,synthetic_demo
+2026-07-24,Vegetables,1.44,kg,synthetic_demo
+2026-07-24,Paneer,0.2,kg,synthetic_demo
+2026-07-24,Wheat Flour,0.48,kg,synthetic_demo
+2026-07-24,Milk,0.4,litre,synthetic_demo
+2026-07-25,Rice,0.4,kg,synthetic_demo
+2026-07-25,Chicken,0.15,kg,synthetic_demo
+2026-07-25,Vegetables,0.12,kg,synthetic_demo
+2026-07-25,Paneer,0.1,kg,synthetic_demo
+2026-07-25,Wheat Flour,0.72,kg,synthetic_demo
+2026-07-25,Milk,0.2,litre,synthetic_demo
+2026-07-26,Rice,1.4,kg,synthetic_demo
+2026-07-26,Chicken,0.3,kg,synthetic_demo
+2026-07-26,Vegetables,0.6,kg,synthetic_demo
+2026-07-26,Paneer,0.5,kg,synthetic_demo
+2026-07-26,Wheat Flour,0.0,kg,synthetic_demo
+2026-07-26,Milk,0.5,litre,synthetic_demo
+2026-07-27,Rice,1.0,kg,synthetic_demo
+2026-07-27,Chicken,0.75,kg,synthetic_demo
+2026-07-27,Vegetables,0.0,kg,synthetic_demo
+2026-07-27,Paneer,0.3,kg,synthetic_demo
+2026-07-27,Wheat Flour,0.48,kg,synthetic_demo
+2026-07-27,Milk,0.7,litre,synthetic_demo
+2026-07-28,Rice,1.2,kg,synthetic_demo
+2026-07-28,Chicken,0.0,kg,synthetic_demo
+2026-07-28,Vegetables,0.72,kg,synthetic_demo
+2026-07-28,Paneer,0.3,kg,synthetic_demo
+2026-07-28,Wheat Flour,0.48,kg,synthetic_demo
+2026-07-28,Milk,0.4,litre,synthetic_demo
+2026-07-29,Rice,0.8,kg,synthetic_demo
+2026-07-29,Chicken,0.0,kg,synthetic_demo
+2026-07-29,Vegetables,0.48,kg,synthetic_demo
+2026-07-29,Paneer,0.0,kg,synthetic_demo
+2026-07-29,Wheat Flour,0.24,kg,synthetic_demo
+2026-07-29,Milk,0.3,litre,synthetic_demo
+2026-07-30,Rice,0.4,kg,synthetic_demo
+2026-07-30,Chicken,0.3,kg,synthetic_demo
+2026-07-30,Vegetables,0.0,kg,synthetic_demo
+2026-07-30,Paneer,0.0,kg,synthetic_demo
+2026-07-30,Wheat Flour,0.16,kg,synthetic_demo
+2026-07-30,Milk,0.1,litre,synthetic_demo
+2026-07-31,Rice,0.6,kg,synthetic_demo
+2026-07-31,Chicken,0.45,kg,synthetic_demo
+2026-07-31,Vegetables,0.0,kg,synthetic_demo
+2026-07-31,Paneer,0.7,kg,synthetic_demo
+2026-07-31,Wheat Flour,0.64,kg,synthetic_demo
+2026-07-31,Milk,0.8,litre,synthetic_demo
+2026-08-01,Rice,1.0,kg,synthetic_demo
+2026-08-01,Chicken,0.45,kg,synthetic_demo
+2026-08-01,Vegetables,0.24,kg,synthetic_demo
+2026-08-01,Paneer,0.6,kg,synthetic_demo
+2026-08-01,Wheat Flour,0.32,kg,synthetic_demo
+2026-08-01,Milk,1.2,litre,synthetic_demo
+2026-08-02,Rice,1.4,kg,synthetic_demo
+2026-08-02,Chicken,0.45,kg,synthetic_demo
+2026-08-02,Vegetables,0.48,kg,synthetic_demo
+2026-08-02,Paneer,0.3,kg,synthetic_demo
+2026-08-02,Wheat Flour,0.16,kg,synthetic_demo
+2026-08-02,Milk,0.3,litre,synthetic_demo
+2026-08-03,Rice,0.2,kg,synthetic_demo
+2026-08-03,Chicken,0.0,kg,synthetic_demo
+2026-08-03,Vegetables,0.12,kg,synthetic_demo
+2026-08-03,Paneer,0.2,kg,synthetic_demo
+2026-08-03,Wheat Flour,0.0,kg,synthetic_demo
+2026-08-03,Milk,0.2,litre,synthetic_demo
+2026-08-04,Rice,0.4,kg,synthetic_demo
+2026-08-04,Chicken,0.0,kg,synthetic_demo
+2026-08-04,Vegetables,0.24,kg,synthetic_demo
+2026-08-04,Paneer,0.3,kg,synthetic_demo
+2026-08-04,Wheat Flour,0.8,kg,synthetic_demo
+2026-08-04,Milk,1.3,litre,synthetic_demo
+2026-08-05,Rice,2.4,kg,synthetic_demo
+2026-08-05,Chicken,0.6,kg,synthetic_demo
+2026-08-05,Vegetables,0.96,kg,synthetic_demo
+2026-08-05,Paneer,0.2,kg,synthetic_demo
+2026-08-05,Wheat Flour,0.32,kg,synthetic_demo
+2026-08-05,Milk,0.8,litre,synthetic_demo
+2026-08-06,Rice,0.0,kg,synthetic_demo
+2026-08-06,Chicken,0.0,kg,synthetic_demo
+2026-08-06,Vegetables,0.0,kg,synthetic_demo
+2026-08-06,Paneer,0.2,kg,synthetic_demo
+2026-08-06,Wheat Flour,0.24,kg,synthetic_demo
+2026-08-06,Milk,0.2,litre,synthetic_demo
+2026-08-07,Rice,1.2,kg,synthetic_demo
+2026-08-07,Chicken,0.9,kg,synthetic_demo
+2026-08-07,Vegetables,0.0,kg,synthetic_demo
+2026-08-07,Paneer,0.0,kg,synthetic_demo
+2026-08-07,Wheat Flour,0.24,kg,synthetic_demo
+2026-08-07,Milk,0.0,litre,synthetic_demo
+2026-08-08,Rice,0.6,kg,synthetic_demo
+2026-08-08,Chicken,0.45,kg,synthetic_demo
+2026-08-08,Vegetables,0.0,kg,synthetic_demo
+2026-08-08,Paneer,0.2,kg,synthetic_demo
+2026-08-08,Wheat Flour,0.0,kg,synthetic_demo
+2026-08-08,Milk,0.4,litre,synthetic_demo
+2026-08-09,Rice,1.4,kg,synthetic_demo
+2026-08-09,Chicken,0.0,kg,synthetic_demo
+2026-08-09,Vegetables,0.84,kg,synthetic_demo
+2026-08-09,Paneer,0.4,kg,synthetic_demo
+2026-08-09,Wheat Flour,0.56,kg,synthetic_demo
+2026-08-09,Milk,0.8,litre,synthetic_demo
+2026-08-10,Rice,0.2,kg,synthetic_demo
+2026-08-10,Chicken,0.15,kg,synthetic_demo
+2026-08-10,Vegetables,0.0,kg,synthetic_demo
+2026-08-10,Paneer,0.4,kg,synthetic_demo
+2026-08-10,Wheat Flour,0.32,kg,synthetic_demo
+2026-08-10,Milk,0.5,litre,synthetic_demo
+2026-08-11,Rice,0.6,kg,synthetic_demo
+2026-08-11,Chicken,0.3,kg,synthetic_demo
+2026-08-11,Vegetables,0.12,kg,synthetic_demo
+2026-08-11,Paneer,0.4,kg,synthetic_demo
+2026-08-11,Wheat Flour,0.24,kg,synthetic_demo
+2026-08-11,Milk,1.3,litre,synthetic_demo
+2026-08-12,Rice,0.0,kg,synthetic_demo
+2026-08-12,Chicken,0.0,kg,synthetic_demo
+2026-08-12,Vegetables,0.0,kg,synthetic_demo
+2026-08-12,Paneer,0.0,kg,synthetic_demo
+2026-08-12,Wheat Flour,0.24,kg,synthetic_demo
+2026-08-12,Milk,1.1,litre,synthetic_demo
+2026-08-13,Rice,2.2,kg,synthetic_demo
+2026-08-13,Chicken,0.75,kg,synthetic_demo
+2026-08-13,Vegetables,0.72,kg,synthetic_demo
+2026-08-13,Paneer,0.1,kg,synthetic_demo
+2026-08-13,Wheat Flour,0.24,kg,synthetic_demo
+2026-08-13,Milk,0.4,litre,synthetic_demo
+2026-08-14,Rice,1.2,kg,synthetic_demo
+2026-08-14,Chicken,0.3,kg,synthetic_demo
+2026-08-14,Vegetables,0.48,kg,synthetic_demo
+2026-08-14,Paneer,0.1,kg,synthetic_demo
+2026-08-14,Wheat Flour,0.16,kg,synthetic_demo
+2026-08-14,Milk,0.3,litre,synthetic_demo
+2026-08-15,Rice,1.4,kg,synthetic_demo
+2026-08-15,Chicken,0.6,kg,synthetic_demo
+2026-08-15,Vegetables,0.36,kg,synthetic_demo
+2026-08-15,Paneer,0.0,kg,synthetic_demo
+2026-08-15,Wheat Flour,0.24,kg,synthetic_demo
+2026-08-15,Milk,0.2,litre,synthetic_demo
+2026-08-16,Rice,0.8,kg,synthetic_demo
+2026-08-16,Chicken,0.6,kg,synthetic_demo
+2026-08-16,Vegetables,0.0,kg,synthetic_demo
+2026-08-16,Paneer,0.2,kg,synthetic_demo
+2026-08-16,Wheat Flour,0.08,kg,synthetic_demo
+2026-08-16,Milk,0.4,litre,synthetic_demo
+2026-08-17,Rice,1.0,kg,synthetic_demo
+2026-08-17,Chicken,0.15,kg,synthetic_demo
+2026-08-17,Vegetables,0.48,kg,synthetic_demo
+2026-08-17,Paneer,0.3,kg,synthetic_demo
+2026-08-17,Wheat Flour,0.0,kg,synthetic_demo
+2026-08-17,Milk,0.5,litre,synthetic_demo
+2026-08-18,Rice,1.0,kg,synthetic_demo
+2026-08-18,Chicken,0.15,kg,synthetic_demo
+2026-08-18,Vegetables,0.48,kg,synthetic_demo
+2026-08-18,Paneer,0.0,kg,synthetic_demo
+2026-08-18,Wheat Flour,0.48,kg,synthetic_demo
+2026-08-18,Milk,0.7,litre,synthetic_demo
+2026-08-19,Rice,1.2,kg,synthetic_demo
+2026-08-19,Chicken,0.3,kg,synthetic_demo
+2026-08-19,Vegetables,0.48,kg,synthetic_demo
+2026-08-19,Paneer,0.3,kg,synthetic_demo
+2026-08-19,Wheat Flour,0.0,kg,synthetic_demo
+2026-08-19,Milk,0.5,litre,synthetic_demo
+2026-08-20,Rice,1.2,kg,synthetic_demo
+2026-08-20,Chicken,0.6,kg,synthetic_demo
+2026-08-20,Vegetables,0.24,kg,synthetic_demo
+2026-08-20,Paneer,0.5,kg,synthetic_demo
+2026-08-20,Wheat Flour,0.24,kg,synthetic_demo
+2026-08-20,Milk,1.0,litre,synthetic_demo
+2026-08-21,Rice,0.8,kg,synthetic_demo
+2026-08-21,Chicken,0.0,kg,synthetic_demo
+2026-08-21,Vegetables,0.48,kg,synthetic_demo
+2026-08-21,Paneer,0.4,kg,synthetic_demo
+2026-08-21,Wheat Flour,0.24,kg,synthetic_demo
+2026-08-21,Milk,0.7,litre,synthetic_demo
+2026-08-22,Rice,2.2,kg,synthetic_demo
+2026-08-22,Chicken,1.05,kg,synthetic_demo
+2026-08-22,Vegetables,0.48,kg,synthetic_demo
+2026-08-22,Paneer,0.5,kg,synthetic_demo
+2026-08-22,Wheat Flour,0.4,kg,synthetic_demo
+2026-08-22,Milk,0.7,litre,synthetic_demo
+2026-08-23,Rice,2.0,kg,synthetic_demo
+2026-08-23,Chicken,0.45,kg,synthetic_demo
+2026-08-23,Vegetables,0.84,kg,synthetic_demo
+2026-08-23,Paneer,0.2,kg,synthetic_demo
+2026-08-23,Wheat Flour,0.0,kg,synthetic_demo
+2026-08-23,Milk,0.4,litre,synthetic_demo
+2026-08-24,Rice,1.6,kg,synthetic_demo
+2026-08-24,Chicken,0.45,kg,synthetic_demo
+2026-08-24,Vegetables,0.6,kg,synthetic_demo
+2026-08-24,Paneer,0.1,kg,synthetic_demo
+2026-08-24,Wheat Flour,0.48,kg,synthetic_demo
+2026-08-24,Milk,0.1,litre,synthetic_demo
+2026-08-25,Rice,0.8,kg,synthetic_demo
+2026-08-25,Chicken,0.3,kg,synthetic_demo
+2026-08-25,Vegetables,0.24,kg,synthetic_demo
+2026-08-25,Paneer,0.4,kg,synthetic_demo
+2026-08-25,Wheat Flour,0.16,kg,synthetic_demo
+2026-08-25,Milk,0.9,litre,synthetic_demo
+2026-08-26,Rice,1.0,kg,synthetic_demo
+2026-08-26,Chicken,0.15,kg,synthetic_demo
+2026-08-26,Vegetables,0.48,kg,synthetic_demo
+2026-08-26,Paneer,0.1,kg,synthetic_demo
+2026-08-26,Wheat Flour,0.32,kg,synthetic_demo
+2026-08-26,Milk,0.5,litre,synthetic_demo
+2026-08-27,Rice,1.0,kg,synthetic_demo
+2026-08-27,Chicken,0.3,kg,synthetic_demo
+2026-08-27,Vegetables,0.36,kg,synthetic_demo
+2026-08-27,Paneer,0.4,kg,synthetic_demo
+2026-08-27,Wheat Flour,0.08,kg,synthetic_demo
+2026-08-27,Milk,0.4,litre,synthetic_demo
+2026-08-28,Rice,1.4,kg,synthetic_demo
+2026-08-28,Chicken,0.15,kg,synthetic_demo
+2026-08-28,Vegetables,0.72,kg,synthetic_demo
+2026-08-28,Paneer,0.6,kg,synthetic_demo
+2026-08-28,Wheat Flour,0.24,kg,synthetic_demo
+2026-08-28,Milk,0.8,litre,synthetic_demo
+2026-08-29,Rice,1.8,kg,synthetic_demo
+2026-08-29,Chicken,1.05,kg,synthetic_demo
+2026-08-29,Vegetables,0.24,kg,synthetic_demo
+2026-08-29,Paneer,0.0,kg,synthetic_demo
+2026-08-29,Wheat Flour,0.56,kg,synthetic_demo
+2026-08-29,Milk,0.5,litre,synthetic_demo
+2026-08-30,Rice,0.4,kg,synthetic_demo
+2026-08-30,Chicken,0.3,kg,synthetic_demo
+2026-08-30,Vegetables,0.0,kg,synthetic_demo
+2026-08-30,Paneer,0.3,kg,synthetic_demo
+2026-08-30,Wheat Flour,0.16,kg,synthetic_demo
+2026-08-30,Milk,0.5,litre,synthetic_demo
+2026-08-31,Rice,0.6,kg,synthetic_demo
+2026-08-31,Chicken,0.15,kg,synthetic_demo
+2026-08-31,Vegetables,0.24,kg,synthetic_demo
+2026-08-31,Paneer,0.6,kg,synthetic_demo
+2026-08-31,Wheat Flour,0.16,kg,synthetic_demo
+2026-08-31,Milk,0.6,litre,synthetic_demo
+2026-09-01,Rice,0.6,kg,synthetic_demo
+2026-09-01,Chicken,0.0,kg,synthetic_demo
+2026-09-01,Vegetables,0.36,kg,synthetic_demo
+2026-09-01,Paneer,0.2,kg,synthetic_demo
+2026-09-01,Wheat Flour,0.32,kg,synthetic_demo
+2026-09-01,Milk,0.4,litre,synthetic_demo
+2026-09-02,Rice,1.0,kg,synthetic_demo
+2026-09-02,Chicken,0.3,kg,synthetic_demo
+2026-09-02,Vegetables,0.36,kg,synthetic_demo
+2026-09-02,Paneer,0.0,kg,synthetic_demo
+2026-09-02,Wheat Flour,0.08,kg,synthetic_demo
+2026-09-02,Milk,0.0,litre,synthetic_demo
+2026-09-03,Rice,1.8,kg,synthetic_demo
+2026-09-03,Chicken,0.45,kg,synthetic_demo
+2026-09-03,Vegetables,0.72,kg,synthetic_demo
+2026-09-03,Paneer,0.0,kg,synthetic_demo
+2026-09-03,Wheat Flour,0.0,kg,synthetic_demo
+2026-09-03,Milk,0.7,litre,synthetic_demo
+2026-09-04,Rice,1.4,kg,synthetic_demo
+2026-09-04,Chicken,0.3,kg,synthetic_demo
+2026-09-04,Vegetables,0.6,kg,synthetic_demo
+2026-09-04,Paneer,1.3,kg,synthetic_demo
+2026-09-04,Wheat Flour,0.08,kg,synthetic_demo
+2026-09-04,Milk,1.7,litre,synthetic_demo
+2026-09-05,Rice,2.4,kg,synthetic_demo
+2026-09-05,Chicken,0.45,kg,synthetic_demo
+2026-09-05,Vegetables,1.08,kg,synthetic_demo
+2026-09-05,Paneer,1.0,kg,synthetic_demo
+2026-09-05,Wheat Flour,0.0,kg,synthetic_demo
+2026-09-05,Milk,1.3,litre,synthetic_demo
+2026-09-06,Rice,0.8,kg,synthetic_demo
+2026-09-06,Chicken,0.45,kg,synthetic_demo
+2026-09-06,Vegetables,0.12,kg,synthetic_demo
+2026-09-06,Paneer,0.0,kg,synthetic_demo
+2026-09-06,Wheat Flour,0.24,kg,synthetic_demo
+2026-09-06,Milk,0.5,litre,synthetic_demo
+2026-09-07,Rice,1.0,kg,synthetic_demo
+2026-09-07,Chicken,0.0,kg,synthetic_demo
+2026-09-07,Vegetables,0.6,kg,synthetic_demo
+2026-09-07,Paneer,0.3,kg,synthetic_demo
+2026-09-07,Wheat Flour,0.0,kg,synthetic_demo
+2026-09-07,Milk,0.8,litre,synthetic_demo
+2026-09-08,Rice,0.0,kg,synthetic_demo
+2026-09-08,Chicken,0.0,kg,synthetic_demo
+2026-09-08,Vegetables,0.0,kg,synthetic_demo
+2026-09-08,Paneer,0.0,kg,synthetic_demo
+2026-09-08,Wheat Flour,0.08,kg,synthetic_demo
+2026-09-08,Milk,0.0,litre,synthetic_demo
+2026-09-09,Rice,1.6,kg,synthetic_demo
+2026-09-09,Chicken,0.0,kg,synthetic_demo
+2026-09-09,Vegetables,0.96,kg,synthetic_demo
+2026-09-09,Paneer,0.0,kg,synthetic_demo
+2026-09-09,Wheat Flour,0.08,kg,synthetic_demo
+2026-09-09,Milk,0.5,litre,synthetic_demo
+2026-09-10,Rice,1.6,kg,synthetic_demo
+2026-09-10,Chicken,0.45,kg,synthetic_demo
+2026-09-10,Vegetables,0.6,kg,synthetic_demo
+2026-09-10,Paneer,0.0,kg,synthetic_demo
+2026-09-10,Wheat Flour,0.32,kg,synthetic_demo
+2026-09-10,Milk,0.3,litre,synthetic_demo
+2026-09-11,Rice,0.8,kg,synthetic_demo
+2026-09-11,Chicken,0.15,kg,synthetic_demo
+2026-09-11,Vegetables,0.36,kg,synthetic_demo
+2026-09-11,Paneer,0.5,kg,synthetic_demo
+2026-09-11,Wheat Flour,0.0,kg,synthetic_demo
+2026-09-11,Milk,0.8,litre,synthetic_demo
+2026-09-12,Rice,2.8,kg,synthetic_demo
+2026-09-12,Chicken,0.75,kg,synthetic_demo
+2026-09-12,Vegetables,1.08,kg,synthetic_demo
+2026-09-12,Paneer,0.8,kg,synthetic_demo
+2026-09-12,Wheat Flour,0.32,kg,synthetic_demo
+2026-09-12,Milk,1.3,litre,synthetic_demo
+2026-09-13,Rice,0.0,kg,synthetic_demo
+2026-09-13,Chicken,0.0,kg,synthetic_demo
+2026-09-13,Vegetables,0.0,kg,synthetic_demo
+2026-09-13,Paneer,0.2,kg,synthetic_demo
+2026-09-13,Wheat Flour,0.0,kg,synthetic_demo
+2026-09-13,Milk,0.3,litre,synthetic_demo
+2026-09-14,Rice,2.2,kg,synthetic_demo
+2026-09-14,Chicken,0.6,kg,synthetic_demo
+2026-09-14,Vegetables,0.84,kg,synthetic_demo
+2026-09-14,Paneer,0.5,kg,synthetic_demo
+2026-09-14,Wheat Flour,0.56,kg,synthetic_demo
+2026-09-14,Milk,0.5,litre,synthetic_demo
+2026-09-15,Rice,0.2,kg,synthetic_demo
+2026-09-15,Chicken,0.15,kg,synthetic_demo
+2026-09-15,Vegetables,0.0,kg,synthetic_demo
+2026-09-15,Paneer,0.5,kg,synthetic_demo
+2026-09-15,Wheat Flour,0.16,kg,synthetic_demo
+2026-09-15,Milk,0.9,litre,synthetic_demo
+2026-09-16,Rice,0.2,kg,synthetic_demo
+2026-09-16,Chicken,0.15,kg,synthetic_demo
+2026-09-16,Vegetables,0.0,kg,synthetic_demo
+2026-09-16,Paneer,0.3,kg,synthetic_demo
+2026-09-16,Wheat Flour,0.08,kg,synthetic_demo
+2026-09-16,Milk,0.7,litre,synthetic_demo
+2026-09-17,Rice,2.0,kg,synthetic_demo
+2026-09-17,Chicken,0.45,kg,synthetic_demo
+2026-09-17,Vegetables,0.84,kg,synthetic_demo
+2026-09-17,Paneer,0.5,kg,synthetic_demo
+2026-09-17,Wheat Flour,0.32,kg,synthetic_demo
+2026-09-17,Milk,0.7,litre,synthetic_demo
+2026-09-18,Rice,0.2,kg,synthetic_demo
+2026-09-18,Chicken,0.0,kg,synthetic_demo
+2026-09-18,Vegetables,0.12,kg,synthetic_demo
+2026-09-18,Paneer,0.0,kg,synthetic_demo
+2026-09-18,Wheat Flour,0.4,kg,synthetic_demo
+2026-09-18,Milk,0.6,litre,synthetic_demo
+2026-09-19,Rice,0.6,kg,synthetic_demo
+2026-09-19,Chicken,0.3,kg,synthetic_demo
+2026-09-19,Vegetables,0.12,kg,synthetic_demo
+2026-09-19,Paneer,0.4,kg,synthetic_demo
+2026-09-19,Wheat Flour,0.0,kg,synthetic_demo
+2026-09-19,Milk,0.7,litre,synthetic_demo
+2026-09-20,Rice,1.8,kg,synthetic_demo
+2026-09-20,Chicken,0.15,kg,synthetic_demo
+2026-09-20,Vegetables,0.96,kg,synthetic_demo
+2026-09-20,Paneer,0.7,kg,synthetic_demo
+2026-09-20,Wheat Flour,0.0,kg,synthetic_demo
+2026-09-20,Milk,1.0,litre,synthetic_demo
+2026-09-21,Rice,0.0,kg,synthetic_demo
+2026-09-21,Chicken,0.0,kg,synthetic_demo
+2026-09-21,Vegetables,0.0,kg,synthetic_demo
+2026-09-21,Paneer,0.0,kg,synthetic_demo
+2026-09-21,Wheat Flour,0.08,kg,synthetic_demo
+2026-09-21,Milk,0.0,litre,synthetic_demo
+2026-09-22,Rice,1.0,kg,synthetic_demo
+2026-09-22,Chicken,0.0,kg,synthetic_demo
+2026-09-22,Vegetables,0.6,kg,synthetic_demo
+2026-09-22,Paneer,0.2,kg,synthetic_demo
+2026-09-22,Wheat Flour,0.32,kg,synthetic_demo
+2026-09-22,Milk,0.2,litre,synthetic_demo
+2026-09-23,Rice,3.6,kg,synthetic_demo
+2026-09-23,Chicken,2.25,kg,synthetic_demo
+2026-09-23,Vegetables,0.36,kg,synthetic_demo
+2026-09-23,Paneer,0.0,kg,synthetic_demo
+2026-09-23,Wheat Flour,0.0,kg,synthetic_demo
+2026-09-23,Milk,0.3,litre,synthetic_demo
+2026-09-24,Rice,1.4,kg,synthetic_demo
+2026-09-24,Chicken,0.75,kg,synthetic_demo
+2026-09-24,Vegetables,0.24,kg,synthetic_demo
+2026-09-24,Paneer,0.2,kg,synthetic_demo
+2026-09-24,Wheat Flour,0.4,kg,synthetic_demo
+2026-09-24,Milk,0.2,litre,synthetic_demo
+2026-09-25,Rice,0.2,kg,synthetic_demo
+2026-09-25,Chicken,0.0,kg,synthetic_demo
+2026-09-25,Vegetables,0.12,kg,synthetic_demo
+2026-09-25,Paneer,0.1,kg,synthetic_demo
+2026-09-25,Wheat Flour,0.48,kg,synthetic_demo
+2026-09-25,Milk,0.1,litre,synthetic_demo
+2026-09-26,Rice,1.6,kg,synthetic_demo
+2026-09-26,Chicken,0.3,kg,synthetic_demo
+2026-09-26,Vegetables,0.72,kg,synthetic_demo
+2026-09-26,Paneer,0.1,kg,synthetic_demo
+2026-09-26,Wheat Flour,0.88,kg,synthetic_demo
+2026-09-26,Milk,0.6,litre,synthetic_demo
+2026-09-27,Rice,1.0,kg,synthetic_demo
+2026-09-27,Chicken,0.0,kg,synthetic_demo
+2026-09-27,Vegetables,0.6,kg,synthetic_demo
+2026-09-27,Paneer,0.4,kg,synthetic_demo
+2026-09-27,Wheat Flour,0.0,kg,synthetic_demo
+2026-09-27,Milk,0.4,litre,synthetic_demo
+2026-09-28,Rice,0.6,kg,synthetic_demo
+2026-09-28,Chicken,0.0,kg,synthetic_demo
+2026-09-28,Vegetables,0.36,kg,synthetic_demo
+2026-09-28,Paneer,0.0,kg,synthetic_demo
+2026-09-28,Wheat Flour,0.08,kg,synthetic_demo
+2026-09-28,Milk,0.5,litre,synthetic_demo
+2026-09-29,Rice,1.4,kg,synthetic_demo
+2026-09-29,Chicken,1.05,kg,synthetic_demo
+2026-09-29,Vegetables,0.0,kg,synthetic_demo
+2026-09-29,Paneer,0.4,kg,synthetic_demo
+2026-09-29,Wheat Flour,0.0,kg,synthetic_demo
+2026-09-29,Milk,0.4,litre,synthetic_demo
+2026-09-30,Rice,0.0,kg,synthetic_demo
+2026-09-30,Chicken,0.0,kg,synthetic_demo
+2026-09-30,Vegetables,0.0,kg,synthetic_demo
+2026-09-30,Paneer,0.7,kg,synthetic_demo
+2026-09-30,Wheat Flour,0.24,kg,synthetic_demo
+2026-09-30,Milk,1.0,litre,synthetic_demo
+2026-10-01,Rice,0.8,kg,synthetic_demo
+2026-10-01,Chicken,0.45,kg,synthetic_demo
+2026-10-01,Vegetables,0.12,kg,synthetic_demo
+2026-10-01,Paneer,0.2,kg,synthetic_demo
+2026-10-01,Wheat Flour,0.0,kg,synthetic_demo
+2026-10-01,Milk,0.2,litre,synthetic_demo
+2026-10-02,Rice,2.4,kg,synthetic_demo
+2026-10-02,Chicken,0.0,kg,synthetic_demo
+2026-10-02,Vegetables,1.44,kg,synthetic_demo
+2026-10-02,Paneer,0.1,kg,synthetic_demo
+2026-10-02,Wheat Flour,0.72,kg,synthetic_demo
+2026-10-02,Milk,0.9,litre,synthetic_demo
+2026-10-03,Rice,2.4,kg,synthetic_demo
+2026-10-03,Chicken,1.05,kg,synthetic_demo
+2026-10-03,Vegetables,0.6,kg,synthetic_demo
+2026-10-03,Paneer,0.0,kg,synthetic_demo
+2026-10-03,Wheat Flour,0.0,kg,synthetic_demo
+2026-10-03,Milk,0.2,litre,synthetic_demo
+2026-10-04,Rice,2.6,kg,synthetic_demo
+2026-10-04,Chicken,1.05,kg,synthetic_demo
+2026-10-04,Vegetables,0.72,kg,synthetic_demo
+2026-10-04,Paneer,0.5,kg,synthetic_demo
+2026-10-04,Wheat Flour,0.24,kg,synthetic_demo
+2026-10-04,Milk,0.5,litre,synthetic_demo
+2026-10-05,Rice,2.2,kg,synthetic_demo
+2026-10-05,Chicken,0.9,kg,synthetic_demo
+2026-10-05,Vegetables,0.6,kg,synthetic_demo
+2026-10-05,Paneer,0.4,kg,synthetic_demo
+2026-10-05,Wheat Flour,1.04,kg,synthetic_demo
+2026-10-05,Milk,0.4,litre,synthetic_demo
+2026-10-06,Rice,2.2,kg,synthetic_demo
+2026-10-06,Chicken,0.45,kg,synthetic_demo
+2026-10-06,Vegetables,0.96,kg,synthetic_demo
+2026-10-06,Paneer,0.6,kg,synthetic_demo
+2026-10-06,Wheat Flour,0.56,kg,synthetic_demo
+2026-10-06,Milk,0.6,litre,synthetic_demo
+2026-10-07,Rice,0.0,kg,synthetic_demo
+2026-10-07,Chicken,0.0,kg,synthetic_demo
+2026-10-07,Vegetables,0.0,kg,synthetic_demo
+2026-10-07,Paneer,0.3,kg,synthetic_demo
+2026-10-07,Wheat Flour,0.0,kg,synthetic_demo
+2026-10-07,Milk,0.8,litre,synthetic_demo
+2026-10-08,Rice,1.2,kg,synthetic_demo
+2026-10-08,Chicken,0.3,kg,synthetic_demo
+2026-10-08,Vegetables,0.48,kg,synthetic_demo
+2026-10-08,Paneer,0.0,kg,synthetic_demo
+2026-10-08,Wheat Flour,0.32,kg,synthetic_demo
+2026-10-08,Milk,0.1,litre,synthetic_demo
+2026-10-09,Rice,0.4,kg,synthetic_demo
+2026-10-09,Chicken,0.0,kg,synthetic_demo
+2026-10-09,Vegetables,0.24,kg,synthetic_demo
+2026-10-09,Paneer,0.5,kg,synthetic_demo
+2026-10-09,Wheat Flour,0.16,kg,synthetic_demo
+2026-10-09,Milk,0.7,litre,synthetic_demo
+2026-10-10,Rice,0.6,kg,synthetic_demo
+2026-10-10,Chicken,0.45,kg,synthetic_demo
+2026-10-10,Vegetables,0.0,kg,synthetic_demo
+2026-10-10,Paneer,0.0,kg,synthetic_demo
+2026-10-10,Wheat Flour,0.24,kg,synthetic_demo
+2026-10-10,Milk,0.4,litre,synthetic_demo
+2026-10-11,Rice,1.0,kg,synthetic_demo
+2026-10-11,Chicken,0.6,kg,synthetic_demo
+2026-10-11,Vegetables,0.12,kg,synthetic_demo
+2026-10-11,Paneer,0.0,kg,synthetic_demo
+2026-10-11,Wheat Flour,0.72,kg,synthetic_demo
+2026-10-11,Milk,0.0,litre,synthetic_demo
+2026-10-12,Rice,2.2,kg,synthetic_demo
+2026-10-12,Chicken,1.05,kg,synthetic_demo
+2026-10-12,Vegetables,0.48,kg,synthetic_demo
+2026-10-12,Paneer,0.5,kg,synthetic_demo
+2026-10-12,Wheat Flour,0.32,kg,synthetic_demo
+2026-10-12,Milk,0.5,litre,synthetic_demo
+2026-10-13,Rice,1.2,kg,synthetic_demo
+2026-10-13,Chicken,0.3,kg,synthetic_demo
+2026-10-13,Vegetables,0.48,kg,synthetic_demo
+2026-10-13,Paneer,0.0,kg,synthetic_demo
+2026-10-13,Wheat Flour,0.0,kg,synthetic_demo
+2026-10-13,Milk,0.0,litre,synthetic_demo
+2026-10-14,Rice,0.2,kg,synthetic_demo
+2026-10-14,Chicken,0.15,kg,synthetic_demo
+2026-10-14,Vegetables,0.0,kg,synthetic_demo
+2026-10-14,Paneer,0.2,kg,synthetic_demo
+2026-10-14,Wheat Flour,0.0,kg,synthetic_demo
+2026-10-14,Milk,0.3,litre,synthetic_demo
+2026-10-15,Rice,0.6,kg,synthetic_demo
+2026-10-15,Chicken,0.0,kg,synthetic_demo
+2026-10-15,Vegetables,0.36,kg,synthetic_demo
+2026-10-15,Paneer,0.3,kg,synthetic_demo
+2026-10-15,Wheat Flour,0.24,kg,synthetic_demo
+2026-10-15,Milk,0.3,litre,synthetic_demo
+2026-10-16,Rice,1.0,kg,synthetic_demo
+2026-10-16,Chicken,0.45,kg,synthetic_demo
+2026-10-16,Vegetables,0.24,kg,synthetic_demo
+2026-10-16,Paneer,0.8,kg,synthetic_demo
+2026-10-16,Wheat Flour,0.08,kg,synthetic_demo
+2026-10-16,Milk,0.8,litre,synthetic_demo
+2026-10-17,Rice,2.8,kg,synthetic_demo
+2026-10-17,Chicken,0.75,kg,synthetic_demo
+2026-10-17,Vegetables,1.08,kg,synthetic_demo
+2026-10-17,Paneer,0.3,kg,synthetic_demo
+2026-10-17,Wheat Flour,0.4,kg,synthetic_demo
+2026-10-17,Milk,1.4,litre,synthetic_demo
+2026-10-18,Rice,1.4,kg,synthetic_demo
+2026-10-18,Chicken,1.05,kg,synthetic_demo
+2026-10-18,Vegetables,0.0,kg,synthetic_demo
+2026-10-18,Paneer,0.6,kg,synthetic_demo
+2026-10-18,Wheat Flour,0.24,kg,synthetic_demo
+2026-10-18,Milk,0.6,litre,synthetic_demo
+2026-10-19,Rice,1.2,kg,synthetic_demo
+2026-10-19,Chicken,0.75,kg,synthetic_demo
+2026-10-19,Vegetables,0.12,kg,synthetic_demo
+2026-10-19,Paneer,0.1,kg,synthetic_demo
+2026-10-19,Wheat Flour,0.4,kg,synthetic_demo
+2026-10-19,Milk,0.4,litre,synthetic_demo
+2026-10-20,Rice,0.4,kg,synthetic_demo
+2026-10-20,Chicken,0.0,kg,synthetic_demo
+2026-10-20,Vegetables,0.24,kg,synthetic_demo
+2026-10-20,Paneer,0.0,kg,synthetic_demo
+2026-10-20,Wheat Flour,0.0,kg,synthetic_demo
+2026-10-20,Milk,0.2,litre,synthetic_demo
+2026-10-21,Rice,1.6,kg,synthetic_demo
+2026-10-21,Chicken,0.6,kg,synthetic_demo
+2026-10-21,Vegetables,0.48,kg,synthetic_demo
+2026-10-21,Paneer,0.2,kg,synthetic_demo
+2026-10-21,Wheat Flour,0.24,kg,synthetic_demo
+2026-10-21,Milk,0.5,litre,synthetic_demo
+2026-10-22,Rice,0.0,kg,synthetic_demo
+2026-10-22,Chicken,0.0,kg,synthetic_demo
+2026-10-22,Vegetables,0.0,kg,synthetic_demo
+2026-10-22,Paneer,0.2,kg,synthetic_demo
+2026-10-22,Wheat Flour,0.08,kg,synthetic_demo
+2026-10-22,Milk,0.2,litre,synthetic_demo
+2026-10-23,Rice,2.0,kg,synthetic_demo
+2026-10-23,Chicken,0.9,kg,synthetic_demo
+2026-10-23,Vegetables,0.48,kg,synthetic_demo
+2026-10-23,Paneer,0.0,kg,synthetic_demo
+2026-10-23,Wheat Flour,0.48,kg,synthetic_demo
+2026-10-23,Milk,0.3,litre,synthetic_demo
+2026-10-24,Rice,2.4,kg,synthetic_demo
+2026-10-24,Chicken,1.5,kg,synthetic_demo
+2026-10-24,Vegetables,0.24,kg,synthetic_demo
+2026-10-24,Paneer,0.7,kg,synthetic_demo
+2026-10-24,Wheat Flour,0.4,kg,synthetic_demo
+2026-10-24,Milk,0.9,litre,synthetic_demo
+2026-10-25,Rice,0.8,kg,synthetic_demo
+2026-10-25,Chicken,0.6,kg,synthetic_demo
+2026-10-25,Vegetables,0.0,kg,synthetic_demo
+2026-10-25,Paneer,0.1,kg,synthetic_demo
+2026-10-25,Wheat Flour,0.16,kg,synthetic_demo
+2026-10-25,Milk,0.3,litre,synthetic_demo
+2026-10-26,Rice,1.2,kg,synthetic_demo
+2026-10-26,Chicken,0.45,kg,synthetic_demo
+2026-10-26,Vegetables,0.36,kg,synthetic_demo
+2026-10-26,Paneer,0.1,kg,synthetic_demo
+2026-10-26,Wheat Flour,0.0,kg,synthetic_demo
+2026-10-26,Milk,0.4,litre,synthetic_demo
+2026-10-27,Rice,0.6,kg,synthetic_demo
+2026-10-27,Chicken,0.3,kg,synthetic_demo
+2026-10-27,Vegetables,0.12,kg,synthetic_demo
+2026-10-27,Paneer,0.1,kg,synthetic_demo
+2026-10-27,Wheat Flour,0.16,kg,synthetic_demo
+2026-10-27,Milk,0.4,litre,synthetic_demo
+2026-10-28,Rice,1.4,kg,synthetic_demo
+2026-10-28,Chicken,0.3,kg,synthetic_demo
+2026-10-28,Vegetables,0.6,kg,synthetic_demo
+2026-10-28,Paneer,0.0,kg,synthetic_demo
+2026-10-28,Wheat Flour,0.08,kg,synthetic_demo
+2026-10-28,Milk,0.3,litre,synthetic_demo
+2026-10-29,Rice,1.0,kg,synthetic_demo
+2026-10-29,Chicken,0.15,kg,synthetic_demo
+2026-10-29,Vegetables,0.48,kg,synthetic_demo
+2026-10-29,Paneer,0.0,kg,synthetic_demo
+2026-10-29,Wheat Flour,0.0,kg,synthetic_demo
+2026-10-29,Milk,0.3,litre,synthetic_demo
+2026-10-30,Rice,0.8,kg,synthetic_demo
+2026-10-30,Chicken,0.3,kg,synthetic_demo
+2026-10-30,Vegetables,0.24,kg,synthetic_demo
+2026-10-30,Paneer,0.4,kg,synthetic_demo
+2026-10-30,Wheat Flour,0.32,kg,synthetic_demo
+2026-10-30,Milk,0.9,litre,synthetic_demo
+2026-10-31,Rice,1.4,kg,synthetic_demo
+2026-10-31,Chicken,1.05,kg,synthetic_demo
+2026-10-31,Vegetables,0.0,kg,synthetic_demo
+2026-10-31,Paneer,0.3,kg,synthetic_demo
+2026-10-31,Wheat Flour,0.0,kg,synthetic_demo
+2026-10-31,Milk,0.6,litre,synthetic_demo
+2026-11-01,Rice,0.0,kg,synthetic_demo
+2026-11-01,Chicken,0.0,kg,synthetic_demo
+2026-11-01,Vegetables,0.0,kg,synthetic_demo
+2026-11-01,Paneer,0.5,kg,synthetic_demo
+2026-11-01,Wheat Flour,0.0,kg,synthetic_demo
+2026-11-01,Milk,0.5,litre,synthetic_demo
+2026-11-02,Rice,0.8,kg,synthetic_demo
+2026-11-02,Chicken,0.3,kg,synthetic_demo
+2026-11-02,Vegetables,0.24,kg,synthetic_demo
+2026-11-02,Paneer,0.0,kg,synthetic_demo
+2026-11-02,Wheat Flour,0.24,kg,synthetic_demo
+2026-11-02,Milk,0.3,litre,synthetic_demo
+2026-11-03,Rice,1.4,kg,synthetic_demo
+2026-11-03,Chicken,0.15,kg,synthetic_demo
+2026-11-03,Vegetables,0.72,kg,synthetic_demo
+2026-11-03,Paneer,0.3,kg,synthetic_demo
+2026-11-03,Wheat Flour,0.24,kg,synthetic_demo
+2026-11-03,Milk,1.1,litre,synthetic_demo
+2026-11-04,Rice,0.4,kg,synthetic_demo
+2026-11-04,Chicken,0.3,kg,synthetic_demo
+2026-11-04,Vegetables,0.0,kg,synthetic_demo
+2026-11-04,Paneer,0.0,kg,synthetic_demo
+2026-11-04,Wheat Flour,0.0,kg,synthetic_demo
+2026-11-04,Milk,0.2,litre,synthetic_demo
+2026-11-05,Rice,1.2,kg,synthetic_demo
+2026-11-05,Chicken,0.9,kg,synthetic_demo
+2026-11-05,Vegetables,0.0,kg,synthetic_demo
+2026-11-05,Paneer,0.4,kg,synthetic_demo
+2026-11-05,Wheat Flour,0.24,kg,synthetic_demo
+2026-11-05,Milk,0.4,litre,synthetic_demo
+2026-11-06,Rice,0.6,kg,synthetic_demo
+2026-11-06,Chicken,0.15,kg,synthetic_demo
+2026-11-06,Vegetables,0.24,kg,synthetic_demo
+2026-11-06,Paneer,0.2,kg,synthetic_demo
+2026-11-06,Wheat Flour,0.16,kg,synthetic_demo
+2026-11-06,Milk,0.4,litre,synthetic_demo
+2026-11-07,Rice,1.0,kg,synthetic_demo
+2026-11-07,Chicken,0.45,kg,synthetic_demo
+2026-11-07,Vegetables,0.24,kg,synthetic_demo
+2026-11-07,Paneer,0.3,kg,synthetic_demo
+2026-11-07,Wheat Flour,0.0,kg,synthetic_demo
+2026-11-07,Milk,0.6,litre,synthetic_demo
+2026-11-08,Rice,0.4,kg,synthetic_demo
+2026-11-08,Chicken,0.0,kg,synthetic_demo
+2026-11-08,Vegetables,0.24,kg,synthetic_demo
+2026-11-08,Paneer,0.0,kg,synthetic_demo
+2026-11-08,Wheat Flour,0.32,kg,synthetic_demo
+2026-11-08,Milk,0.2,litre,synthetic_demo
+2026-11-09,Rice,1.2,kg,synthetic_demo
+2026-11-09,Chicken,0.3,kg,synthetic_demo
+2026-11-09,Vegetables,0.48,kg,synthetic_demo
+2026-11-09,Paneer,0.2,kg,synthetic_demo
+2026-11-09,Wheat Flour,0.16,kg,synthetic_demo
+2026-11-09,Milk,0.2,litre,synthetic_demo
+2026-11-10,Rice,0.6,kg,synthetic_demo
+2026-11-10,Chicken,0.3,kg,synthetic_demo
+2026-11-10,Vegetables,0.12,kg,synthetic_demo
+2026-11-10,Paneer,0.1,kg,synthetic_demo
+2026-11-10,Wheat Flour,0.24,kg,synthetic_demo
+2026-11-10,Milk,0.1,litre,synthetic_demo
+2026-11-11,Rice,1.2,kg,synthetic_demo
+2026-11-11,Chicken,0.45,kg,synthetic_demo
+2026-11-11,Vegetables,0.36,kg,synthetic_demo
+2026-11-11,Paneer,0.6,kg,synthetic_demo
+2026-11-11,Wheat Flour,0.08,kg,synthetic_demo
+2026-11-11,Milk,0.7,litre,synthetic_demo
+2026-11-12,Rice,1.2,kg,synthetic_demo
+2026-11-12,Chicken,0.45,kg,synthetic_demo
+2026-11-12,Vegetables,0.36,kg,synthetic_demo
+2026-11-12,Paneer,0.1,kg,synthetic_demo
+2026-11-12,Wheat Flour,0.08,kg,synthetic_demo
+2026-11-12,Milk,0.2,litre,synthetic_demo
+2026-11-13,Rice,1.2,kg,synthetic_demo
+2026-11-13,Chicken,0.6,kg,synthetic_demo
+2026-11-13,Vegetables,0.24,kg,synthetic_demo
+2026-11-13,Paneer,0.0,kg,synthetic_demo
+2026-11-13,Wheat Flour,0.16,kg,synthetic_demo
+2026-11-13,Milk,0.5,litre,synthetic_demo
+2026-11-14,Rice,3.2,kg,synthetic_demo
+2026-11-14,Chicken,0.75,kg,synthetic_demo
+2026-11-14,Vegetables,1.32,kg,synthetic_demo
+2026-11-14,Paneer,0.3,kg,synthetic_demo
+2026-11-14,Wheat Flour,0.24,kg,synthetic_demo
+2026-11-14,Milk,0.3,litre,synthetic_demo
+2026-11-15,Rice,0.8,kg,synthetic_demo
+2026-11-15,Chicken,0.3,kg,synthetic_demo
+2026-11-15,Vegetables,0.24,kg,synthetic_demo
+2026-11-15,Paneer,0.1,kg,synthetic_demo
+2026-11-15,Wheat Flour,0.32,kg,synthetic_demo
+2026-11-15,Milk,0.3,litre,synthetic_demo
+2026-11-16,Rice,2.0,kg,synthetic_demo
+2026-11-16,Chicken,0.6,kg,synthetic_demo
+2026-11-16,Vegetables,0.72,kg,synthetic_demo
+2026-11-16,Paneer,0.5,kg,synthetic_demo
+2026-11-16,Wheat Flour,0.24,kg,synthetic_demo
+2026-11-16,Milk,0.8,litre,synthetic_demo
+2026-11-17,Rice,1.2,kg,synthetic_demo
+2026-11-17,Chicken,0.0,kg,synthetic_demo
+2026-11-17,Vegetables,0.72,kg,synthetic_demo
+2026-11-17,Paneer,0.6,kg,synthetic_demo
+2026-11-17,Wheat Flour,0.0,kg,synthetic_demo
+2026-11-17,Milk,0.9,litre,synthetic_demo
+2026-11-18,Rice,1.6,kg,synthetic_demo
+2026-11-18,Chicken,0.0,kg,synthetic_demo
+2026-11-18,Vegetables,0.96,kg,synthetic_demo
+2026-11-18,Paneer,0.3,kg,synthetic_demo
+2026-11-18,Wheat Flour,0.56,kg,synthetic_demo
+2026-11-18,Milk,0.9,litre,synthetic_demo
+2026-11-19,Rice,0.8,kg,synthetic_demo
+2026-11-19,Chicken,0.3,kg,synthetic_demo
+2026-11-19,Vegetables,0.24,kg,synthetic_demo
+2026-11-19,Paneer,0.1,kg,synthetic_demo
+2026-11-19,Wheat Flour,0.0,kg,synthetic_demo
+2026-11-19,Milk,0.1,litre,synthetic_demo
+2026-11-20,Rice,0.4,kg,synthetic_demo
+2026-11-20,Chicken,0.0,kg,synthetic_demo
+2026-11-20,Vegetables,0.24,kg,synthetic_demo
+2026-11-20,Paneer,0.0,kg,synthetic_demo
+2026-11-20,Wheat Flour,0.24,kg,synthetic_demo
+2026-11-20,Milk,0.5,litre,synthetic_demo
+2026-11-21,Rice,0.8,kg,synthetic_demo
+2026-11-21,Chicken,0.6,kg,synthetic_demo
+2026-11-21,Vegetables,0.0,kg,synthetic_demo
+2026-11-21,Paneer,0.3,kg,synthetic_demo
+2026-11-21,Wheat Flour,0.0,kg,synthetic_demo
+2026-11-21,Milk,0.9,litre,synthetic_demo
+2026-11-22,Rice,1.0,kg,synthetic_demo
+2026-11-22,Chicken,0.45,kg,synthetic_demo
+2026-11-22,Vegetables,0.24,kg,synthetic_demo
+2026-11-22,Paneer,0.2,kg,synthetic_demo
+2026-11-22,Wheat Flour,0.0,kg,synthetic_demo
+2026-11-22,Milk,0.7,litre,synthetic_demo
+2026-11-23,Rice,1.0,kg,synthetic_demo
+2026-11-23,Chicken,0.75,kg,synthetic_demo
+2026-11-23,Vegetables,0.0,kg,synthetic_demo
+2026-11-23,Paneer,0.4,kg,synthetic_demo
+2026-11-23,Wheat Flour,0.16,kg,synthetic_demo
+2026-11-23,Milk,0.6,litre,synthetic_demo
+2026-11-24,Rice,0.6,kg,synthetic_demo
+2026-11-24,Chicken,0.45,kg,synthetic_demo
+2026-11-24,Vegetables,0.0,kg,synthetic_demo
+2026-11-24,Paneer,0.5,kg,synthetic_demo
+2026-11-24,Wheat Flour,0.0,kg,synthetic_demo
+2026-11-24,Milk,0.7,litre,synthetic_demo
+2026-11-25,Rice,1.2,kg,synthetic_demo
+2026-11-25,Chicken,0.6,kg,synthetic_demo
+2026-11-25,Vegetables,0.24,kg,synthetic_demo
+2026-11-25,Paneer,0.2,kg,synthetic_demo
+2026-11-25,Wheat Flour,0.96,kg,synthetic_demo
+2026-11-25,Milk,1.1,litre,synthetic_demo
+2026-11-26,Rice,0.6,kg,synthetic_demo
+2026-11-26,Chicken,0.45,kg,synthetic_demo
+2026-11-26,Vegetables,0.0,kg,synthetic_demo
+2026-11-26,Paneer,0.2,kg,synthetic_demo
+2026-11-26,Wheat Flour,0.0,kg,synthetic_demo
+2026-11-26,Milk,0.2,litre,synthetic_demo
+2026-11-27,Rice,0.4,kg,synthetic_demo
+2026-11-27,Chicken,0.3,kg,synthetic_demo
+2026-11-27,Vegetables,0.0,kg,synthetic_demo
+2026-11-27,Paneer,0.7,kg,synthetic_demo
+2026-11-27,Wheat Flour,0.0,kg,synthetic_demo
+2026-11-27,Milk,0.8,litre,synthetic_demo
+2026-11-28,Rice,0.4,kg,synthetic_demo
+2026-11-28,Chicken,0.0,kg,synthetic_demo
+2026-11-28,Vegetables,0.24,kg,synthetic_demo
+2026-11-28,Paneer,0.2,kg,synthetic_demo
+2026-11-28,Wheat Flour,0.56,kg,synthetic_demo
+2026-11-28,Milk,0.2,litre,synthetic_demo
+2026-11-29,Rice,0.8,kg,synthetic_demo
+2026-11-29,Chicken,0.6,kg,synthetic_demo
+2026-11-29,Vegetables,0.0,kg,synthetic_demo
+2026-11-29,Paneer,0.0,kg,synthetic_demo
+2026-11-29,Wheat Flour,0.4,kg,synthetic_demo
+2026-11-29,Milk,0.7,litre,synthetic_demo
+2026-11-30,Rice,0.2,kg,synthetic_demo
+2026-11-30,Chicken,0.0,kg,synthetic_demo
+2026-11-30,Vegetables,0.12,kg,synthetic_demo
+2026-11-30,Paneer,0.2,kg,synthetic_demo
+2026-11-30,Wheat Flour,0.16,kg,synthetic_demo
+2026-11-30,Milk,0.5,litre,synthetic_demo
+2026-12-01,Rice,0.0,kg,synthetic_demo
+2026-12-01,Chicken,0.0,kg,synthetic_demo
+2026-12-01,Vegetables,0.0,kg,synthetic_demo
+2026-12-01,Paneer,0.0,kg,synthetic_demo
+2026-12-01,Wheat Flour,0.08,kg,synthetic_demo
+2026-12-01,Milk,0.0,litre,synthetic_demo
+2026-12-02,Rice,2.6,kg,synthetic_demo
+2026-12-02,Chicken,0.9,kg,synthetic_demo
+2026-12-02,Vegetables,0.84,kg,synthetic_demo
+2026-12-02,Paneer,0.5,kg,synthetic_demo
+2026-12-02,Wheat Flour,0.0,kg,synthetic_demo
+2026-12-02,Milk,1.0,litre,synthetic_demo
+2026-12-03,Rice,1.2,kg,synthetic_demo
+2026-12-03,Chicken,0.6,kg,synthetic_demo
+2026-12-03,Vegetables,0.24,kg,synthetic_demo
+2026-12-03,Paneer,0.0,kg,synthetic_demo
+2026-12-03,Wheat Flour,0.0,kg,synthetic_demo
+2026-12-03,Milk,0.5,litre,synthetic_demo
+2026-12-04,Rice,1.8,kg,synthetic_demo
+2026-12-04,Chicken,1.35,kg,synthetic_demo
+2026-12-04,Vegetables,0.0,kg,synthetic_demo
+2026-12-04,Paneer,0.0,kg,synthetic_demo
+2026-12-04,Wheat Flour,0.16,kg,synthetic_demo
+2026-12-04,Milk,0.3,litre,synthetic_demo
+2026-12-05,Rice,1.2,kg,synthetic_demo
+2026-12-05,Chicken,0.0,kg,synthetic_demo
+2026-12-05,Vegetables,0.72,kg,synthetic_demo
+2026-12-05,Paneer,0.7,kg,synthetic_demo
+2026-12-05,Wheat Flour,0.08,kg,synthetic_demo
+2026-12-05,Milk,1.7,litre,synthetic_demo
+2026-12-06,Rice,2.2,kg,synthetic_demo
+2026-12-06,Chicken,1.05,kg,synthetic_demo
+2026-12-06,Vegetables,0.48,kg,synthetic_demo
+2026-12-06,Paneer,0.8,kg,synthetic_demo
+2026-12-06,Wheat Flour,0.16,kg,synthetic_demo
+2026-12-06,Milk,1.4,litre,synthetic_demo

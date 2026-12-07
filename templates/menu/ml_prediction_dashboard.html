@@ -1,0 +1,827 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ML Intelligence | VIYYALAVARI VINDHU</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f5f0e5;
+    color: #18372b;
+}
+
+header {
+    background: linear-gradient(110deg, #061d16, #10402e);
+    color: #f2dfa4;
+    padding: 28px 6%;
+    border-bottom: 3px solid #d8b765;
+}
+
+header h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 36px;
+    letter-spacing: 2px;
+}
+
+header p {
+    color: #e5d9b8;
+    font-size: 13px;
+    margin-top: 6px;
+}
+
+.container {
+    max-width: 1250px;
+    margin: 30px auto;
+    padding: 0 22px;
+}
+
+.back-link {
+    display: inline-block;
+    background: #10402e;
+    color: #f2dfa4;
+    text-decoration: none;
+    padding: 11px 20px;
+    border-radius: 7px;
+    margin-bottom: 25px;
+    font-size: 13px;
+}
+
+.page-heading {
+    margin-bottom: 25px;
+}
+
+.page-heading h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 36px;
+    color: #092b20;
+}
+
+.page-heading p {
+    color: #777;
+    font-size: 13px;
+}
+
+.section-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 28px;
+    color: #10402e;
+    margin-bottom: 17px;
+}
+
+.section {
+    background: #fffdf8;
+    border: 1px solid #e5d8b6;
+    border-radius: 15px;
+    padding: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 7px 20px #0000000b;
+}
+
+.section-description {
+    color: #777;
+    font-size: 12px;
+    margin-bottom: 18px;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.stat {
+    background: #f7f1df;
+    border: 1px solid #e1d3ad;
+    padding: 18px;
+    border-radius: 10px;
+}
+
+.stat p {
+    color: #777;
+    font-size: 12px;
+}
+
+.stat strong {
+    display: block;
+    font-size: 24px;
+    color: #10402e;
+    margin-top: 8px;
+    overflow-wrap: anywhere;
+}
+
+.notice {
+    padding: 15px 18px;
+    border-radius: 9px;
+    margin: 15px 0;
+    font-size: 13px;
+}
+
+.info {
+    background: #edf3ed;
+    border: 1px solid #b9d0b8;
+}
+
+.warning {
+    background: #fff4d9;
+    border: 1px solid #d8bd72;
+}
+
+.success {
+    background: #e8f3e9;
+    border: 1px solid #a5c8a7;
+}
+
+.error {
+    background: #fceaea;
+    border: 1px solid #e4b4b4;
+}
+
+.table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 15px;
+}
+
+table {
+    width: 100%;
+    min-width: 650px;
+    border-collapse: collapse;
+}
+
+th {
+    background: #10402e;
+    color: #f2dfa4;
+    text-align: left;
+    font-weight: 600;
+}
+
+th, td {
+    padding: 13px 14px;
+    border-bottom: 1px solid #e5ddc8;
+    font-size: 12px;
+}
+
+tbody tr:hover {
+    background: #faf6e9;
+}
+
+.amount {
+    color: #987323;
+    font-weight: 700;
+}
+
+.green {
+    color: #14613d;
+    font-weight: 700;
+}
+
+.muted {
+    color: #888;
+    font-size: 12px;
+}
+
+.button {
+    display: inline-block;
+    border: none;
+    background: linear-gradient(110deg, #10402e, #17603f);
+    color: #f2dfa4;
+    padding: 12px 22px;
+    border-radius: 7px;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    margin-top: 12px;
+}
+
+.button:hover {
+    background: #092b20;
+}
+
+.badge {
+    display: inline-block;
+    padding: 5px 9px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.high {
+    background: #fce2e2;
+    color: #a32929;
+}
+
+.medium {
+    background: #fff0cf;
+    color: #926300;
+}
+
+.low {
+    background: #e1f2e5;
+    color: #17633a;
+}
+
+.unknown {
+    background: #eeeeee;
+    color: #666;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #061d16;
+    color: #e5d9b8;
+    font-size: 11px;
+    margin-top: 35px;
+}
+
+@media(max-width: 650px) {
+    header h1 {
+        font-size: 27px;
+    }
+
+    .page-heading h2 {
+        font-size: 29px;
+    }
+
+    .section {
+        padding: 17px;
+    }
+
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>VIYYALAVARI VINDHU</h1>
+    <p>AI-Powered Restaurant Management Ecosystem</p>
+</header>
+
+<div class="container">
+
+<a href="{% url 'manager_dashboard' %}" class="back-link">
+    &#8592; Back to Manager Dashboard
+</a>
+
+<div class="page-heading">
+    <h2>ML Intelligence Dashboard</h2>
+    <p>Restaurant analytics, customer intelligence and predictive insights</p>
+</div>
+
+{% if messages %}
+    {% for message in messages %}
+        <div class="notice info">{{ message }}</div>
+    {% endfor %}
+{% endif %}
+
+
+<!-- 01 SALES PREDICTION -->
+
+<section class="section">
+
+<h2 class="section-title">01. Sales Prediction</h2>
+
+<p class="section-description">
+    Random Forest Regression | Seven-day sales forecasting
+</p>
+
+<div class="stats">
+    <div class="stat">
+        <p>Real Active Sales Days</p>
+        <strong>{{ available_records }}</strong>
+    </div>
+
+    <div class="stat">
+        <p>Calendar Days</p>
+        <strong>{{ calendar_days }}</strong>
+    </div>
+
+    <div class="stat">
+        <p>Training Examples</p>
+        <strong>{{ metrics.training_examples|default:0 }}</strong>
+    </div>
+
+    <div class="stat">
+        <p>Forecasted Revenue</p>
+        <strong>&#8377;{{ total_predicted_sales|floatformat:2 }}</strong>
+    </div>
+</div>
+
+{% if model_available %}
+
+<div class="notice success">
+    Sales prediction generated successfully.
+
+    <br>Data source: {{ prediction_source|title }}
+</div>
+
+<div class="stats">
+    <div class="stat">
+        <p>Average Daily Forecast</p>
+        <strong>&#8377;{{ average_daily_sales|floatformat:2 }}</strong>
+    </div>
+
+    <div class="stat">
+        <p>MAE</p>
+        <strong>{{ metrics.mae|default:"N/A" }}</strong>
+    </div>
+
+    <div class="stat">
+        <p>RMSE</p>
+        <strong>{{ metrics.rmse|default:"N/A" }}</strong>
+    </div>
+
+    <div class="stat">
+        <p>R2 Score</p>
+        <strong>{{ metrics.r2|default:"N/A" }}</strong>
+    </div>
+</div>
+
+<div class="table-wrap">
+<table>
+    <thead>
+        <tr>
+            <th>Forecast Date</th>
+            <th>Predicted Sales</th>
+        </tr>
+    </thead>
+    <tbody>
+    {% for item in forecast %}
+        <tr>
+            <td>{{ item.date }}</td>
+            <td class="amount">&#8377;{{ item.predicted_sales|floatformat:2 }}</td>
+        </tr>
+    {% empty %}
+        <tr><td colspan="2">No forecast records available.</td></tr>
+    {% endfor %}
+    </tbody>
+</table>
+</div>
+
+{% if metrics.r2 != None and metrics.r2 < 0 %}
+<div class="notice warning">
+    Model evaluation warning: the negative R2 score indicates that
+    the current model has weak predictive performance. Treat this
+    forecast as an estimate, not guaranteed revenue.
+</div>
+{% endif %}
+
+{% else %}
+
+<div class="notice warning">
+    {{ prediction_error|default:"No saved sales prediction is available." }}
+
+    <br><br>
+    Real training requires at least {{ minimum_records }} active sales
+    days across {{ minimum_calendar_days }} calendar days.
+
+    <br><br>
+    {% if enough_data %}
+        Your real sales data is ready for training.
+    {% else %}
+        Continue recording genuine completed restaurant orders.
+    {% endif %}
+</div>
+
+{% endif %}
+
+<form method="POST" action="{% url 'train_ml_prediction' %}">
+    {% csrf_token %}
+    <button class="button" type="submit">
+        Train Sales Model Using Real Data
+    </button>
+</form>
+
+<p class="muted" style="margin-top:12px">
+    Synthetic demo data is not inserted into the restaurant database.
+    Real model training uses actual restaurant sales only.
+</p>
+
+</section>
+
+
+<!-- 02 DISH DEMAND -->
+
+<section class="section">
+
+<h2 class="section-title">02. Dish Demand Prediction</h2>
+
+<p class="section-description">
+    Random Forest Machine Learning | Next seven days dish-wise demand
+</p>
+
+{% if demand_success %}
+
+<div class="notice success">
+    {{ demand_message }}
+    <br>Data source: {{ demand_source|title }}
+</div>
+
+<div class="stats">
+    <div class="stat">
+        <p>Training Examples</p>
+        <strong>{{ demand_training_examples }}</strong>
+    </div>
+
+    <div class="stat">
+        <p>Active Sales Days</p>
+        <strong>{{ demand_active_days }}</strong>
+    </div>
+
+    <div class="stat">
+        <p>Calendar Days</p>
+        <strong>{{ demand_calendar_days }}</strong>
+    </div>
+</div>
+
+<div class="table-wrap">
+<table>
+    <thead>
+        <tr>
+            <th>Dish</th>
+            <th>Forecast Date</th>
+            <th>Predicted Quantity</th>
+            <th>Seven-day Total</th>
+        </tr>
+    </thead>
+
+    <tbody>
+    {% for dish in demand_forecasts %}
+        {% for day in dish.forecast %}
+        <tr>
+            {% if forloop.first %}
+            <td rowspan="7"><strong>{{ dish.dish_name }}</strong></td>
+            {% endif %}
+
+            <td>{{ day.date }}</td>
+            <td class="green">{{ day.predicted_quantity|floatformat:2 }}</td>
+
+            {% if forloop.first %}
+            <td rowspan="7" class="amount">
+                {{ dish.total_predicted_quantity|floatformat:2 }}
+            </td>
+            {% endif %}
+        </tr>
+        {% endfor %}
+    {% empty %}
+        <tr><td colspan="4">No dish forecasts available.</td></tr>
+    {% endfor %}
+    </tbody>
+</table>
+</div>
+
+{% else %}
+<div class="notice warning">
+    {{ demand_message|default:"Dish demand prediction is unavailable." }}
+</div>
+{% endif %}
+
+</section>
+
+
+<!-- 03 REAL CUSTOMER SEGMENTATION -->
+
+<section class="section">
+
+<h2 class="section-title">03. Actual Customer Segmentation</h2>
+
+<p class="section-description">
+    K-Means Clustering | Segmentation using actual customer activity
+</p>
+
+<div class="notice info">
+    {{ real_segments.message }}
+    <br>Source: Actual restaurant database
+    <br>Total customers: {{ real_segments.total_customers|default:0 }}
+</div>
+
+<div class="table-wrap">
+<table>
+    <thead>
+        <tr>
+            <th>Customer Segment</th>
+            <th>Customers</th>
+            <th>Average Spending</th>
+            <th>Average Orders</th>
+        </tr>
+    </thead>
+
+    <tbody>
+    {% for segment in real_segments.segments %}
+        <tr>
+            <td><strong>{{ segment.name }}</strong></td>
+            <td>{{ segment.customer_count }}</td>
+            <td class="amount">&#8377;{{ segment.average_spending|floatformat:2 }}</td>
+            <td>{{ segment.average_orders|floatformat:1 }}</td>
+        </tr>
+    {% empty %}
+        <tr><td colspan="4">No actual customer segments available.</td></tr>
+    {% endfor %}
+    </tbody>
+</table>
+</div>
+
+</section>
+
+
+<!-- 04 SYNTHETIC CUSTOMER SEGMENTATION -->
+
+<section class="section">
+
+<h2 class="section-title">04. Synthetic Demo Customer Segmentation</h2>
+
+<p class="section-description">
+    K-Means Clustering | Demonstration using the common 180-day synthetic dataset
+</p>
+
+<div class="notice info">
+    {{ synthetic_segments.message }}
+    <br>Source: Synthetic demo dataset
+    <br>Total demo customers: {{ synthetic_segments.total_customers|default:0 }}
+    <br>These are simulated customers, not actual restaurant customers.
+</div>
+
+<div class="table-wrap">
+<table>
+    <thead>
+        <tr>
+            <th>Customer Segment</th>
+            <th>Customers</th>
+            <th>Average Spending</th>
+            <th>Average Orders</th>
+        </tr>
+    </thead>
+
+    <tbody>
+    {% for segment in synthetic_segments.segments %}
+        <tr>
+            <td><strong>{{ segment.name }}</strong></td>
+            <td>{{ segment.customer_count }}</td>
+            <td class="amount">&#8377;{{ segment.average_spending|floatformat:2 }}</td>
+            <td>{{ segment.average_orders|floatformat:1 }}</td>
+        </tr>
+    {% empty %}
+        <tr><td colspan="4">No synthetic segmentation results available.</td></tr>
+    {% endfor %}
+    </tbody>
+</table>
+</div>
+
+</section>
+
+
+<!-- 05 FOOD RECOMMENDATIONS -->
+
+<section class="section">
+
+<h2 class="section-title">05. Food Recommendation System</h2>
+
+<p class="section-description">
+    Weighted recommendation scoring | Actual menu and order information
+</p>
+
+<div class="notice info">
+    {{ recommendations.message }}
+    <br>Source: Actual restaurant database
+    <br>Available recommendations:
+    {{ recommendations.total_recommendations|default:0 }}
+</div>
+
+<div class="table-wrap">
+<table>
+    <thead>
+        <tr>
+            <th>Dish</th>
+            <th>Category</th>
+            <th>Price</th>
+            <th>Popularity</th>
+            <th>Score</th>
+            <th>Reason</th>
+        </tr>
+    </thead>
+
+    <tbody>
+    {% for item in recommendations.recommendations %}
+        <tr>
+            <td><strong>{{ item.name }}</strong></td>
+            <td>{{ item.category }}</td>
+            <td class="amount">&#8377;{{ item.price }}</td>
+            <td>{{ item.popularity }}</td>
+            <td class="green">{{ item.score }}%</td>
+            <td>{{ item.reason }}</td>
+        </tr>
+    {% empty %}
+        <tr><td colspan="6">No food recommendations available.</td></tr>
+    {% endfor %}
+    </tbody>
+</table>
+</div>
+
+<p class="muted" style="margin-top:12px">
+    This module uses weighted scoring, not a trained ML model.
+</p>
+
+</section>
+
+
+<!-- 06 INVENTORY FORECASTING -->
+
+<section class="section">
+
+<h2 class="section-title">06. Inventory Requirement Forecasting</h2>
+
+<p class="section-description">
+    Recipe-based ingredient requirement estimation using dish demand forecasts
+</p>
+
+<div class="notice warning">
+    {{ inventory_result.message }}
+
+    {% if inventory_result.warning %}
+        <br>{{ inventory_result.warning }}
+    {% endif %}
+</div>
+
+{% if inventory_result.ingredients %}
+
+<div class="table-wrap">
+<table>
+    <thead>
+        <tr>
+            <th>Ingredient</th>
+            <th>Required Quantity</th>
+            <th>Available Stock</th>
+            <th>Shortage</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+
+    <tbody>
+    {% for item in inventory_result.ingredients %}
+        <tr>
+            <td><strong>{{ item.ingredient }}</strong></td>
+
+            <td>
+                {{ item.required_quantity|floatformat:2 }}
+                {{ item.unit }}
+            </td>
+
+            <td>
+                {% if item.available_stock != None %}
+                    {{ item.available_stock|floatformat:2 }} {{ item.unit }}
+                {% else %}
+                    Not registered
+                {% endif %}
+            </td>
+
+            <td>
+                {% if item.shortage != None %}
+                    {{ item.shortage|floatformat:2 }} {{ item.unit }}
+                {% else %}
+                    N/A
+                {% endif %}
+            </td>
+
+            <td>
+                {{ item.status|title }}
+            </td>
+        </tr>
+    {% endfor %}
+    </tbody>
+</table>
+</div>
+
+{% else %}
+
+<p class="muted">
+    Inventory forecasting requires verified dish-to-ingredient
+    recipe quantities. No recipe quantities have been configured yet.
+</p>
+
+{% endif %}
+
+<p class="muted" style="margin-top:12px">
+    This is a recipe-based calculation, not a trained ML model.
+    It does not automatically modify stock.
+</p>
+
+</section>
+
+
+<!-- CUSTOMER CHURN -->
+
+<section class="section">
+
+<h2 class="section-title">Customer Churn & Inactivity Analysis</h2>
+
+<p class="section-description">
+    Rule-based customer inactivity analysis using actual completed orders
+</p>
+
+<div class="stats">
+    <div class="stat">
+        <p>Total Customers</p>
+        <strong>{{ churn_result.total_customers|default:0 }}</strong>
+    </div>
+
+    <div class="stat">
+        <p>High Risk</p>
+        <strong>{{ churn_result.high_risk|default:0 }}</strong>
+    </div>
+
+    <div class="stat">
+        <p>Medium Risk</p>
+        <strong>{{ churn_result.medium_risk|default:0 }}</strong>
+    </div>
+
+    <div class="stat">
+        <p>Active Customers</p>
+        <strong>{{ churn_result.active_customers|default:0 }}</strong>
+    </div>
+</div>
+
+<div class="notice info">
+    {{ churn_result.message }}
+    <br>Source: Actual restaurant database
+    <br>Method: {{ churn_result.method|default:"Rule-based inactivity analysis" }}
+</div>
+
+<div class="table-wrap">
+<table>
+    <thead>
+        <tr>
+            <th>Customer</th>
+            <th>Completed Orders</th>
+            <th>Total Spending</th>
+            <th>Last Order</th>
+            <th>Inactive Days</th>
+            <th>Churn Risk</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+
+    <tbody>
+    {% for customer in churn_result.customers %}
+        <tr>
+            <td><strong>{{ customer.customer_name }}</strong></td>
+            <td>{{ customer.order_count }}</td>
+            <td class="amount">&#8377;{{ customer.total_spend|floatformat:2 }}</td>
+            <td>{{ customer.last_order_date|default:"No completed order" }}</td>
+            <td>{{ customer.recency_days }}</td>
+
+            <td>
+                {% if customer.churn_risk == "HIGH" %}
+                    <span class="badge high">HIGH</span>
+                {% elif customer.churn_risk == "MEDIUM" %}
+                    <span class="badge medium">MEDIUM</span>
+                {% elif customer.churn_risk == "LOW" %}
+                    <span class="badge low">LOW</span>
+                {% else %}
+                    <span class="badge unknown">UNKNOWN</span>
+                {% endif %}
+            </td>
+
+            <td>{{ customer.status|title }}</td>
+        </tr>
+    {% empty %}
+        <tr><td colspan="7">No customer records available.</td></tr>
+    {% endfor %}
+    </tbody>
+</table>
+</div>
+
+<p class="muted" style="margin-top:12px">
+    HIGH: 90+ inactive days | MEDIUM: 60–89 days |
+    LOW: Less than 60 days | UNKNOWN: No completed orders.
+    This is rule-based analysis, not a trained ML probability model.
+</p>
+
+</section>
+
+</div>
+
+<footer>
+    VIYYALAVARI VINDHU | Intelligent Restaurant Management Ecosystem
+</footer>
+
+</body>
+</html>

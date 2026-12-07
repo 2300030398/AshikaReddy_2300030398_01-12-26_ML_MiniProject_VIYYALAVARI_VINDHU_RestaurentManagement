@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Customer Visits | VIYYALAVARI VINDHU</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Poppins,sans-serif;background:linear-gradient(135deg,#f8f3e8,#e6e0ce);color:#173b2b;min-height:100vh}
+header{padding:24px 6%;background:linear-gradient(110deg,#061d16,#10402e);color:#f2dfa4;border-bottom:2px solid #d8b765}
+header h1{font-family:'Cormorant Garamond',serif;margin:0;font-size:32px}
+.container{max-width:950px;margin:35px auto;padding:15px}
+.card{background:#fffdf8;border:1px solid #ddca96;border-radius:18px;padding:26px;margin:22px 0;box-shadow:0 12px 35px #193b2a13;animation:rise .7s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:translateY(0)}}
+.card h2{font-family:'Cormorant Garamond',serif;font-size:28px;color:#092b20;margin-top:0}
+label{font-size:13px;font-weight:600}
+select{width:100%;padding:14px;margin:12px 0 18px;border:1px solid #d8c99f;border-radius:9px;font:inherit;background:white}
+button,.back{display:inline-block;border:0;border-radius:8px;padding:13px 22px;background:linear-gradient(120deg,#b38c3e,#efd58c);color:#092b20;font-weight:600;text-decoration:none;cursor:pointer;transition:.3s}
+button:hover,.back:hover{transform:translateY(-3px);box-shadow:0 8px 20px #d8b76566}
+.notice{padding:12px;background:#f8f0d9;border-left:4px solid #d8b765;border-radius:7px;margin:10px 0}
+table{width:100%;border-collapse:collapse;min-width:500px}
+th{background:#092b20;color:#f2dfa4;text-align:left;padding:13px;font-size:12px}
+td{padding:13px;border-bottom:1px solid #eee6d4;font-size:13px}
+.table-wrap{overflow-x:auto}
+.back{margin-top:12px;background:#124b36;color:white}
+.glow{position:fixed;width:220px;height:220px;border-radius:50%;background:#d8b76525;filter:blur(65px);z-index:-1;animation:float 8s infinite alternate}
+@keyframes float{to{transform:translateY(45px) scale(1.2)}}
+@media(max-width:600px){.container{padding:10px}.card{padding:19px}}
+</style>
+</head>
+<body>
+<div class="glow"></div>
+<header>
+<h1>♛ VIYYALAVARI VINDHU</h1>
+<p>Customer Visit Management</p>
+</header>
+
+<div class="container">
+
+{% for message in messages %}
+<div class="notice">{{ message }}</div>
+{% endfor %}
+
+<div class="card">
+<h2>Record Customer Visit ✨</h2>
+<p>Record a visit when a customer visits the restaurant.</p>
+
+<form method="POST">
+{% csrf_token %}
+<label>Select Customer</label>
+<select name="customer" required>
+<option value="">Choose a customer</option>
+{% for customer in customers %}
+<option value="{{ customer.id }}">
+{{ customer.username }}{% if customer.phone_number %} — {{ customer.phone_number }}{% endif %}
+</option>
+{% endfor %}
+</select>
+<button type="submit">＋ Record Visit</button>
+</form>
+</div>
+
+<div class="card">
+<h2>Recent Customer Visits</h2>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>CUSTOMER</th><th>VISIT DATE</th><th>RECORDED BY</th></tr>
+</thead>
+<tbody>
+{% for visit in recent_visits %}
+<tr>
+<td>{{ visit.customer.username }}</td>
+<td>{{ visit.visit_date|date:"d M Y" }}</td>
+<td>{{ visit.recorded_by.username|default:"System" }}</td>
+</tr>
+{% empty %}
+<tr><td colspan="3">No visits recorded yet.</td></tr>
+{% endfor %}
+</tbody>
+</table>
+</div>
+</div>
+
+<a class="back" href="{% url 'dashboard' %}">← Back to Dashboard</a>
+</div>
+</body>
+</html>

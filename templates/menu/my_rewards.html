@@ -1,0 +1,448 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>My Royal Rewards | VIYYALAVARI VINDHU</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --green: #092b20;
+    --green-light: #124b36;
+    --gold: #d8b765;
+    --gold-light: #f2dfa4;
+    --cream: #f8f3e8;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    color: #173b2b;
+    background:
+        radial-gradient(circle at 10% 15%, #d9c58b55, transparent 30%),
+        radial-gradient(circle at 90% 85%, #7a9d7950, transparent 35%),
+        linear-gradient(135deg, #f8f3e8, #e6e0ce, #f8f3e8);
+    background-size: 200% 200%;
+    animation: backgroundMove 14s ease infinite;
+    overflow-x: hidden;
+}
+
+@keyframes backgroundMove {
+    0%, 100% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+}
+
+.glow {
+    position: fixed;
+    width: 230px;
+    height: 230px;
+    border-radius: 50%;
+    background: #d8b76530;
+    filter: blur(75px);
+    pointer-events: none;
+    z-index: -1;
+    animation: float 8s ease-in-out infinite alternate;
+}
+
+.glow.one {
+    top: 15%;
+    left: -90px;
+}
+
+.glow.two {
+    right: -90px;
+    bottom: 10%;
+    animation-delay: 2s;
+}
+
+@keyframes float {
+    from { transform: translateY(-20px) scale(1); }
+    to { transform: translateY(40px) scale(1.2); }
+}
+
+header {
+    padding: 24px 6%;
+    background: linear-gradient(110deg, #061d16, #10402e, #09291f);
+    color: var(--gold-light);
+    border-bottom: 2px solid var(--gold);
+    box-shadow: 0 8px 30px #071c1640;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.brand-icon {
+    width: 48px;
+    height: 48px;
+    border: 1px solid var(--gold);
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-size: 25px;
+    color: var(--gold);
+    animation: glow 3s infinite alternate;
+}
+
+@keyframes glow {
+    to { box-shadow: 0 0 22px #d8b765aa; }
+}
+
+.brand h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 29px;
+    letter-spacing: 2px;
+}
+
+.brand small {
+    display: block;
+    font-size: 9px;
+    letter-spacing: 3px;
+    color: #e3cf9c;
+    margin-top: 3px;
+}
+
+.container {
+    max-width: 850px;
+    margin: 45px auto;
+    padding: 15px;
+}
+
+.card {
+    position: relative;
+    text-align: center;
+    background: #fffdf8ed;
+    backdrop-filter: blur(12px);
+    border: 1px solid #ddca96;
+    border-radius: 23px;
+    padding: 40px 30px;
+    box-shadow: 0 15px 45px #193b2a18;
+    animation: rise .8s ease both;
+    overflow: hidden;
+}
+
+.card:before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(90deg, transparent, #d8b765, transparent);
+}
+
+@keyframes rise {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.crown {
+    font-size: 52px;
+    display: inline-block;
+    animation: crownShine 2s infinite alternate;
+}
+
+@keyframes crownShine {
+    from { transform: scale(1); }
+    to {
+        transform: scale(1.12);
+        filter: drop-shadow(0 0 12px #d8b765);
+    }
+}
+
+h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(30px, 5vw, 40px);
+    color: var(--green);
+    margin: 12px 0;
+}
+
+.subtitle {
+    color: #7b827a;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+.month {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 8px 18px;
+    border-radius: 25px;
+    background: #f3ead0;
+    color: #82652b;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.count {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 72px;
+    font-weight: 700;
+    color: var(--green-light);
+    margin: 22px 0 0;
+    line-height: 1.1;
+}
+
+.count-label {
+    color: #777;
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+.progress-section {
+    margin: 30px 0;
+    text-align: left;
+}
+
+.progress-labels {
+    display: flex;
+    justify-content: space-between;
+    color: #777;
+    font-size: 11px;
+    margin-bottom: 10px;
+}
+
+.progress {
+    width: 100%;
+    height: 15px;
+    background: #e8e1cf;
+    border-radius: 30px;
+    overflow: hidden;
+    box-shadow: inset 0 2px 5px #00000012;
+}
+
+.bar {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, #124b36, #b38c3e, #efd58c);
+    border-radius: 30px;
+    transition: width 1.3s ease;
+}
+
+.reward {
+    padding: 25px 18px;
+    background: #f7f0dc;
+    border: 1px solid #dfc77f;
+    border-radius: 16px;
+    margin-top: 25px;
+    animation: rise 1s ease both;
+}
+
+.reward h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 27px;
+    color: var(--green);
+    margin-bottom: 10px;
+}
+
+.reward strong {
+    display: inline-block;
+    font-size: 34px;
+    color: #9a762c;
+    margin: 8px 0;
+}
+
+.reward p {
+    font-size: 13px;
+    color: #6d6d5e;
+    line-height: 1.8;
+}
+
+.eligible {
+    background: linear-gradient(135deg, #e5f2e5, #f8f5e9);
+    border-color: #a9cba9;
+}
+
+.eligible strong {
+    color: #21643b;
+    text-shadow: 0 0 12px #a9cba955;
+}
+
+.reward-icon {
+    font-size: 27px;
+    margin-bottom: 8px;
+}
+
+.back {
+    display: inline-block;
+    margin-top: 28px;
+    padding: 13px 25px;
+    border-radius: 9px;
+    background: linear-gradient(120deg, #124b36, #092b20);
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.back:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px #124b3655;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #8a8068;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+@media(max-width: 600px) {
+    header { padding: 19px 5%; }
+    .brand h1 { font-size: 21px; }
+    .brand-icon { width: 40px; height: 40px; }
+    .container { margin: 25px auto; padding: 12px; }
+    .card { padding: 30px 18px; }
+    .count { font-size: 60px; }
+    .reward { padding: 20px 12px; }
+}
+
+@media(prefers-reduced-motion: reduce) {
+    *, *:before, *:after {
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="glow one"></div>
+<div class="glow two"></div>
+
+<header>
+    <div class="brand">
+        <div class="brand-icon">♛</div>
+        <div>
+            <h1>VIYYALAVARI VINDHU</h1>
+            <small>ROYAL TASTE • TIMELESS TRADITION</small>
+        </div>
+    </div>
+</header>
+
+<main class="container">
+
+    <section class="card">
+
+        <div class="crown">👑</div>
+
+        <h2>My Royal Rewards</h2>
+
+        <p class="subtitle">
+            Every visit brings you closer to a royal reward.
+        </p>
+
+        <span class="month">{{ month_name }}</span>
+
+        <div class="count">
+            {{ visit_count }} / 10
+        </div>
+
+        <p class="count-label">
+            Restaurant visits this month
+        </p>
+
+        <div class="progress-section">
+
+            <div class="progress-labels">
+                <span>Your monthly progress</span>
+                <span>{{ progress_percent }}%</span>
+            </div>
+
+            <div class="progress">
+                <div class="bar" data-progress="{{ progress_percent }}"></div>
+            </div>
+
+        </div>
+
+        {% if eligible %}
+
+        <div class="reward eligible">
+
+            <div class="reward-icon">🎉 👑 🎉</div>
+
+            <h3>Congratulations, Royal Guest!</h3>
+
+            <strong>20% OFF</strong>
+
+            <p>
+                You have successfully unlocked your monthly loyalty reward.
+                Thank you for choosing VIYYALAVARI VINDHU!
+            </p>
+
+        </div>
+
+        {% else %}
+
+        <div class="reward">
+
+            <div class="reward-icon">✨</div>
+
+            <h3>Keep Visiting!</h3>
+
+            <p>
+                Only <strong>{{ remaining }}</strong> more visit(s)
+                needed to unlock your royal reward.
+            </p>
+
+            <strong>20% OFF</strong>
+
+            <p>
+                Complete 10 visits in one month and unlock your loyalty benefit.
+            </p>
+
+        </div>
+
+        {% endif %}
+
+        <a class="back" href="{% url 'dashboard' %}">
+            ← Back to Dashboard
+        </a>
+
+    </section>
+
+</main>
+
+<footer>
+    ✦ VIYYALAVARI VINDHU ✦
+    <br><br>
+    A Royal Taste • A Memorable Experience
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const bar = document.querySelector(".bar");
+
+    if (bar) {
+        const progress = Number(bar.dataset.progress) || 0;
+
+        bar.style.width = Math.min(Math.max(progress, 0), 100) + "%";
+    }
+
+});
+</script>
+
+</body>
+</html>

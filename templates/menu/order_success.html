@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Placed | VIYYALAVARI VINDHU</title>
+    <style>
+        body{background:#f5f1e8;font-family:Arial;text-align:center;padding:40px;color:#174832}
+        .card{background:white;max-width:650px;margin:30px auto;padding:35px;border-radius:18px;box-shadow:0 5px 20px #0001}
+        .code{font-size:27px;color:#a17b25;font-weight:bold}
+        a{display:inline-block;background:#174832;color:white;padding:13px 22px;border-radius:8px;text-decoration:none;margin:10px}
+    </style>
+</head>
+<body>
+<div class="card">
+    <h1>Thank You for Your Order!</h1>
+    <h2>Your order has been placed successfully.</h2>
+    <p>Unique Order ID</p>
+    <div class="code">{{ order.order_code }}</div>
+    <h2>Total: ₹{{ order.total_amount }}</h2>
+    <p>Status: {{ order.get_status_display }}</p>
+
+    <h3>Order Items</h3>
+    {% for item in order.items.all %}
+        <p>{{ item.item_name }} × {{ item.quantity }} — ₹{{ item.subtotal }}</p>
+    {% endfor %}
+
+    <a href="{% url 'my_orders' %}">Track My Orders</a>
+    <a href="{% url 'menu' %}">Order More Food</a>
+</div>
+</body>
+</html>

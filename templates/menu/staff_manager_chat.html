@@ -1,0 +1,282 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Staff Manager Chat | VIYYALAVARI VINDHU</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg,#f8f3e8,#e9e3d2);
+    color: #18372b;
+}
+
+header {
+    background: linear-gradient(110deg,#061d16,#10402e,#09291f);
+    color: #f2dfa4;
+    padding: 22px 6%;
+    border-bottom: 2px solid #d8b765;
+    box-shadow: 0 5px 20px #0002;
+}
+
+header h2 {
+    margin: 0;
+    font-size: 23px;
+}
+
+header p {
+    font-size: 12px;
+    margin-bottom: 0;
+}
+
+.container {
+    max-width: 900px;
+    margin: 35px auto;
+    padding: 20px;
+}
+
+.panel {
+    background: #fffdf8;
+    border: 1px solid #d9c68d;
+    border-radius: 16px;
+    padding: 25px;
+    box-shadow: 0 10px 30px #193b2a15;
+}
+
+h2, h3 {
+    color: #092b20;
+}
+
+label {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+select, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0 18px;
+    border: 1px solid #d8c99f;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 90px;
+}
+
+button {
+    background: #124b36;
+    color: white;
+    border: 0;
+    padding: 12px 22px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: inherit;
+    font-weight: 600;
+    transition: .3s;
+}
+
+button:hover {
+    background: #092b20;
+    transform: translateY(-2px);
+}
+
+.messages {
+    margin: 15px 0;
+}
+
+.alert {
+    padding: 12px;
+    background: #f8f0d9;
+    border-left: 4px solid #d8b765;
+    border-radius: 7px;
+    margin-bottom: 8px;
+    font-size: 13px;
+}
+
+.chat-box {
+    background: #f7f3e9;
+    border-radius: 12px;
+    padding: 15px;
+    margin: 20px 0;
+    max-height: 420px;
+    overflow-y: auto;
+}
+
+.chat-message {
+    background: white;
+    border: 1px solid #e5d8b6;
+    border-radius: 10px;
+    padding: 13px;
+    margin: 10px 0;
+    max-width: 85%;
+    overflow-wrap: anywhere;
+}
+
+.chat-message.mine {
+    margin-left: auto;
+    background: #e3efdf;
+    border-color: #b9d4bb;
+}
+
+.chat-message p {
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 8px 0;
+}
+
+.chat-message small {
+    display: block;
+    color: #777;
+    font-size: 10px;
+    margin-top: 7px;
+}
+
+.back {
+    display: inline-block;
+    margin-top: 20px;
+    color: #124b36;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.empty {
+    text-align: center;
+    padding: 30px;
+    color: #777;
+}
+
+@media(max-width:600px) {
+    .container {
+        padding: 12px;
+        margin: 20px auto;
+    }
+
+    .panel {
+        padding: 18px;
+    }
+
+    .chat-message {
+        max-width: 95%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2>♛ VIYYALAVARI VINDHU</h2>
+    <p>Staff – Manager Internal Communication</p>
+</header>
+
+<div class="container">
+
+<div class="panel">
+
+    <h2>💬 Restaurant Chat</h2>
+    <p>Communicate directly with your restaurant team.</p>
+
+    {% if messages %}
+    <div class="messages">
+        {% for message in messages %}
+        <div class="alert">{{ message }}</div>
+        {% endfor %}
+    </div>
+    {% endif %}
+
+    {% if contacts %}
+
+    <form method="GET">
+        <label>Select Contact</label>
+
+        <select name="contact" onchange="this.form.submit()">
+            {% for contact in contacts %}
+            <option value="{{ contact.id }}"
+                {% if selected_contact and selected_contact.id == contact.id %}selected{% endif %}>
+                {{ contact.username }} — {{ contact.get_role_display }}
+            </option>
+            {% endfor %}
+        </select>
+    </form>
+
+    {% if selected_contact %}
+
+    <h3>Conversation with {{ selected_contact.username }}</h3>
+
+    <div class="chat-box">
+
+        {% for msg in chat_messages %}
+
+        <div class="chat-message {% if msg.sender_id == request.user.id %}mine{% endif %}">
+
+            <strong>{{ msg.sender.username }}</strong>
+
+            <p>{{ msg.message|linebreaksbr }}</p>
+
+            <small>
+                {{ msg.created_at|date:"d M Y, h:i A" }}
+            </small>
+
+        </div>
+
+        {% empty %}
+
+        <div class="empty">
+            No messages yet. Start the conversation!
+        </div>
+
+        {% endfor %}
+
+    </div>
+
+    <form method="POST">
+        {% csrf_token %}
+
+        <input type="hidden" name="recipient" value="{{ selected_contact.id }}">
+
+        <label>Your Message</label>
+
+        <textarea
+            name="message"
+            placeholder="Type your message here..."
+            required
+            maxlength="3000"
+        ></textarea>
+
+        <button type="submit">Send Message ➤</button>
+    </form>
+
+    {% endif %}
+
+    {% else %}
+
+    <div class="empty">
+        No active staff or manager accounts are available.
+    </div>
+
+    {% endif %}
+
+    <a class="back" href="{% url 'dashboard' %}">
+        ← Back to Dashboard
+    </a>
+
+</div>
+</div>
+
+</body>
+</html>
+```

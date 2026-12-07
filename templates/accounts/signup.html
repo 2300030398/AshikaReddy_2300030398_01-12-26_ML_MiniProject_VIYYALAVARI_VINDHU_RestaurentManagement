@@ -1,0 +1,321 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Register | VIYYALAVARI VINDHU</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Poppins', sans-serif;
+    color: white;
+    background: linear-gradient(125deg, #041b14, #103d2c, #171d17, #09291e);
+    background-size: 300% 300%;
+    animation: backgroundFlow 12s ease infinite;
+}
+
+@keyframes backgroundFlow {
+    0%, 100% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+}
+
+.orb {
+    position: fixed;
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    background: #d5b45c25;
+    filter: blur(65px);
+    pointer-events: none;
+}
+
+.orb.one {
+    top: 5%;
+    left: 5%;
+}
+
+.orb.two {
+    bottom: 5%;
+    right: 5%;
+}
+
+.register-card {
+    position: relative;
+    width: 100%;
+    max-width: 470px;
+    padding: 38px;
+    background: rgba(255,255,255,.075);
+    backdrop-filter: blur(18px);
+    border: 1px solid #d8b76599;
+    border-radius: 22px;
+    box-shadow: 0 20px 70px #0008;
+}
+
+.crown {
+    text-align: center;
+    font-size: 36px;
+    color: #e3c778;
+}
+
+h1 {
+    text-align: center;
+    color: #e7cb82;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 35px;
+    margin: 8px 0;
+}
+
+.subtitle {
+    text-align: center;
+    color: #e2d6ba;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.gold-line {
+    height: 2px;
+    width: 85px;
+    margin: 15px auto 25px;
+    background: linear-gradient(90deg, transparent, #d8b765, transparent);
+}
+
+label {
+    display: block;
+    margin: 16px 0 8px;
+    color: #ead8a8;
+    font-size: 13px;
+}
+
+input, select {
+    width: 100%;
+    padding: 13px 14px;
+    border-radius: 9px;
+    border: 1px solid #b99a5366;
+    background: #f8f3e8;
+    color: #173326;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    outline: none;
+}
+
+input:focus, select:focus {
+    border-color: #e6c66f;
+    box-shadow: 0 0 0 3px #d8b76525;
+}
+
+button {
+    width: 100%;
+    margin-top: 25px;
+    padding: 14px;
+    border: 0;
+    border-radius: 9px;
+    background: linear-gradient(110deg, #b38c3e, #efd58c, #bd994c);
+    color: #142a20;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: 15px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px #d8b76555;
+}
+
+.message {
+    padding: 11px;
+    background: #ffffff18;
+    border-left: 3px solid #d8b765;
+    border-radius: 6px;
+    margin: 9px 0;
+    font-size: 12px;
+}
+
+.employee-fields {
+    margin-top: 8px;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.links {
+    text-align: center;
+    margin-top: 22px;
+    color: #e3d8bd;
+    font-size: 12px;
+    line-height: 2.2;
+}
+
+a {
+    color: #efd58c;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.note {
+    color: #e7d8b4;
+    font-size: 11px;
+    line-height: 1.7;
+    margin-top: 12px;
+}
+
+@media(max-width: 500px) {
+    .register-card {
+        padding: 28px 22px;
+    }
+
+    h1 {
+        font-size: 29px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="orb one"></div>
+<div class="orb two"></div>
+
+<div class="register-card">
+
+    <div class="crown">♛</div>
+
+    <h1>VIYYALAVARI VINDHU</h1>
+    <p class="subtitle">JOIN OUR ROYAL DINING EXPERIENCE</p>
+
+    <div class="gold-line"></div>
+
+    {% for message in messages %}
+        <div class="message">{{ message }}</div>
+    {% endfor %}
+
+    <form method="POST" autocomplete="off">
+        {% csrf_token %}
+
+        <label for="name">Full Name</label>
+        <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="Enter your full name"
+            autocomplete="off"
+            required
+        >
+
+        <label for="phone">Phone Number</label>
+        <input
+            type="tel"
+            id="phone"
+            name="phone"
+            maxlength="10"
+            pattern="[0-9]{10}"
+            placeholder="Enter 10-digit phone number"
+            autocomplete="off"
+            required
+        >
+
+        <label for="role">Register As</label>
+
+        <select name="role" id="role" required>
+            <option value="CUSTOMER">Customer</option>
+            <option value="MANAGER">Manager</option>
+            <option value="STAFF">Kitchen Staff</option>
+        </select>
+
+        <div id="employeeFields" class="employee-fields hidden">
+
+            <label for="username">Create Username</label>
+            <input
+                type="text"
+                id="username"
+                name="username"
+                placeholder="Create a unique username"
+                autocomplete="off"
+                disabled
+            >
+
+            <label for="password">Create Password</label>
+            <input
+                type="password"
+                id="password"
+                name="password"
+                placeholder="Create your password"
+                minlength="8"
+                autocomplete="new-password"
+                disabled
+            >
+
+            <p class="note">
+                Manager and Kitchen Staff accounts require Superuser approval
+                before login.
+            </p>
+
+        </div>
+
+        <button type="submit">Create Account ✦</button>
+
+    </form>
+
+    <div class="links">
+        Already registered?
+        <a href="{% url 'login' %}">Login Here</a>
+        <br>
+        <a href="/">← Back to Home</a>
+    </div>
+
+</div>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const roleSelect = document.getElementById("role");
+    const employeeFields = document.getElementById("employeeFields");
+
+    const username = document.getElementById("username");
+    const password = document.getElementById("password");
+
+    function toggleEmployeeFields() {
+
+        const isEmployee =
+            roleSelect.value === "MANAGER" ||
+            roleSelect.value === "STAFF";
+
+        employeeFields.classList.toggle("hidden", !isEmployee);
+
+        username.disabled = !isEmployee;
+        password.disabled = !isEmployee;
+
+        username.required = isEmployee;
+        password.required = isEmployee;
+    }
+
+    roleSelect.addEventListener("change", toggleEmployeeFields);
+
+    toggleEmployeeFields();
+
+});
+</script>
+
+</body>
+</html>

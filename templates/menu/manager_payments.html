@@ -1,0 +1,228 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Payment Verification | VIYYALAVARI VINDHU</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 25px;
+    background: #f5f0e5;
+    color: #18372b;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 25px auto;
+}
+
+header {
+    background: #092b20;
+    color: #f2dfa4;
+    padding: 22px;
+    border-radius: 14px;
+}
+
+h1 {
+    margin: 0;
+}
+
+.card {
+    background: white;
+    margin-top: 22px;
+    padding: 22px;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px #0001;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 850px;
+}
+
+th, td {
+    text-align: left;
+    padding: 13px;
+    border-bottom: 1px solid #eee;
+}
+
+th {
+    background: #174832;
+    color: #f2dfa4;
+}
+
+button {
+    padding: 9px 15px;
+    border: 0;
+    border-radius: 7px;
+    color: white;
+    cursor: pointer;
+    margin: 3px;
+    font-weight: bold;
+}
+
+.verify {
+    background: #16834a;
+}
+
+.reject {
+    background: #a52a2a;
+}
+
+.verify:hover {
+    background: #106b3c;
+}
+
+.reject:hover {
+    background: #821f1f;
+}
+
+.back {
+    display: inline-block;
+    margin-top: 20px;
+    color: #174832;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.back:hover {
+    text-decoration: underline;
+}
+
+.empty {
+    text-align: center;
+    padding: 25px;
+    color: #777;
+}
+
+.message {
+    padding: 12px;
+    margin-top: 15px;
+    border-radius: 8px;
+    background: #e4f3e8;
+    color: #174832;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>VIYYALAVARI VINDHU</h1>
+        <p>Manager - PhonePe Payment Verification</p>
+    </header>
+
+    {% if messages %}
+        {% for message in messages %}
+            <div class="message">
+                {{ message }}
+            </div>
+        {% endfor %}
+    {% endif %}
+
+    <div class="card">
+
+        <h2>Pending Payments</h2>
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>Order</th>
+                    <th>Customer</th>
+                    <th>Amount</th>
+                    <th>Transaction ID</th>
+                    <th>Submitted</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                {% for payment in pending_payments %}
+
+                <tr>
+
+                    <td>
+                        {{ payment.order.order_code }}
+                    </td>
+
+                    <td>
+                        {{ payment.order.customer.username }}
+                    </td>
+
+                    <td>
+                        Rs. {{ payment.amount }}
+                    </td>
+
+                    <td>
+                        {{ payment.transaction_id }}
+                    </td>
+
+                    <td>
+                        {{ payment.submitted_at|date:"d M Y, h:i A" }}
+                    </td>
+
+                    <td>
+                        <form method="POST"
+                              action="{% url 'manager_payment_action' payment.id %}">
+
+                            {% csrf_token %}
+
+                            <button
+                                type="submit"
+                                name="action"
+                                value="VERIFY"
+                                class="verify">
+                                Verify
+                            </button>
+
+                            <button
+                                type="submit"
+                                name="action"
+                                value="REJECT"
+                                class="reject">
+                                Reject
+                            </button>
+
+                        </form>
+                    </td>
+
+                </tr>
+
+                {% empty %}
+
+                <tr>
+                    <td colspan="6" class="empty">
+                        No pending payments.
+                    </td>
+                </tr>
+
+                {% endfor %}
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <a class="back" href="{% url 'manager_dashboard' %}">
+        &#8592; Back to Manager Dashboard
+    </a>
+
+</div>
+
+</body>
+</html>

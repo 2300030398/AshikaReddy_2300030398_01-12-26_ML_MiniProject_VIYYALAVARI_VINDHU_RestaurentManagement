@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Edit Recipe | VIYYALAVARI VINDHU</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;padding:25px;background:#f5f0e5;font-family:Poppins,sans-serif;color:#18372b}
+.card{max-width:650px;margin:45px auto;background:#fffdf8;padding:30px;border:1px solid #e5d8b6;border-radius:16px;box-shadow:0 8px 25px #00000010}
+h1{font-family:'Cormorant Garamond',serif;font-size:36px;margin:0 0 8px}
+p{font-size:13px;color:#777;margin-bottom:25px}
+label{display:block;font-size:12px;font-weight:600;margin:17px 0 7px}
+select,input{width:100%;padding:12px;border:1px solid #d9cfb8;border-radius:8px;font:13px Poppins;background:white}
+button,.back{display:inline-block;margin-top:22px;padding:11px 19px;border:0;border-radius:8px;background:#174832;color:#f2dfa4;font:600 13px Poppins;text-decoration:none;cursor:pointer}
+.back{background:#eee8d9;color:#174832;margin-left:8px}
+.message{padding:10px;background:#e4f2e7;border-radius:7px;font-size:12px;margin:8px 0}
+</style>
+</head>
+<body>
+<div class="card">
+    <h1>Edit Recipe Ingredient</h1>
+    <p>Update the ingredient and its actual quantity per serving.</p>
+
+    {% if messages %}
+        {% for message in messages %}
+            <div class="message">{{ message }}</div>
+        {% endfor %}
+    {% endif %}
+
+    <form method="POST">
+        {% csrf_token %}
+
+        <label>Food Item</label>
+        <select name="menu_item" required>
+            {% for item in menu_items %}
+            <option value="{{ item.id }}" {% if item.id == recipe.menu_item_id %}selected{% endif %}>
+                {{ item.name }}
+            </option>
+            {% endfor %}
+        </select>
+
+        <label>Inventory Ingredient</label>
+        <select name="inventory_item" required>
+            {% for item in inventory_items %}
+            <option value="{{ item.id }}" {% if item.id == recipe.inventory_item_id %}selected{% endif %}>
+                {{ item.name }} ({{ item.unit }})
+            </option>
+            {% endfor %}
+        </select>
+
+        <label>Quantity Per Serving</label>
+        <input type="number" name="quantity_per_serving"
+               step="0.001" min="0.001"
+               value="{{ recipe.quantity_per_serving }}" required>
+
+        <button type="submit">Update Recipe</button>
+        <a class="back" href="{% url 'recipe_management' %}">Cancel</a>
+    </form>
+</div>
+</body>
+</html>

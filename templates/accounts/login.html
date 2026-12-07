@@ -1,0 +1,321 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login | VIYYALAVARI VINDHU</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    color: #fff;
+    background: linear-gradient(125deg, #041b14, #103d2c, #171d17, #09291e);
+    background-size: 300% 300%;
+    animation: backgroundFlow 12s ease infinite;
+    overflow-x: hidden;
+}
+
+@keyframes backgroundFlow {
+    0%,100% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+}
+
+.orb {
+    position: fixed;
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    background: #d5b45c25;
+    filter: blur(65px);
+    animation: float 8s ease-in-out infinite alternate;
+    pointer-events: none;
+}
+
+.orb.one { top: 5%; left: 5%; }
+.orb.two { bottom: 5%; right: 5%; animation-delay: 2s; }
+
+@keyframes float {
+    to { transform: translate(35px, 45px) scale(1.2); }
+}
+
+.login-card {
+    position: relative;
+    width: 100%;
+    max-width: 455px;
+    padding: 42px;
+    background: rgba(255,255,255,.075);
+    backdrop-filter: blur(18px);
+    border: 1px solid #d8b76599;
+    border-radius: 22px;
+    box-shadow: 0 20px 70px #0008, inset 0 0 25px #ffffff08;
+    animation: appear .8s ease both;
+}
+
+@keyframes appear {
+    from { opacity: 0; transform: translateY(35px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.crown {
+    text-align: center;
+    font-size: 37px;
+    color: #e3c778;
+    text-shadow: 0 0 20px #d8b76599;
+}
+
+h1 {
+    text-align: center;
+    color: #e7cb82;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 36px;
+    letter-spacing: 1.5px;
+    margin: 8px 0;
+}
+
+.sub {
+    text-align: center;
+    color: #e2d6ba;
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-bottom: 28px;
+}
+
+.gold-line {
+    height: 2px;
+    width: 85px;
+    margin: 14px auto 25px;
+    background: linear-gradient(90deg, transparent, #d8b765, transparent);
+}
+
+label {
+    display: block;
+    margin: 17px 0 8px;
+    color: #ead8a8;
+    font-size: 13px;
+}
+
+input, select {
+    width: 100%;
+    padding: 13px 14px;
+    border-radius: 9px;
+    border: 1px solid #b99a5366;
+    background: #f8f3e8;
+    color: #173326;
+    font-size: 14px;
+    outline: none;
+    transition: .3s;
+}
+
+input:focus, select:focus {
+    border-color: #e6c66f;
+    box-shadow: 0 0 0 3px #d8b76525;
+}
+
+button {
+    width: 100%;
+    margin-top: 27px;
+    padding: 14px;
+    border: 0;
+    border-radius: 9px;
+    background: linear-gradient(110deg, #b38c3e, #efd58c, #bd994c);
+    color: #142a20;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: 15px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px #d8b76555;
+}
+
+.links {
+    text-align: center;
+    margin-top: 23px;
+    font-size: 12px;
+    color: #e3d8bd;
+    line-height: 2.2;
+}
+
+a {
+    color: #efd58c;
+    text-decoration: none;
+}
+
+a:hover { text-decoration: underline; }
+
+.message {
+    padding: 11px;
+    background: #ffffff18;
+    border-left: 3px solid #d8b765;
+    border-radius: 6px;
+    margin: 9px 0;
+    font-size: 12px;
+}
+
+.hidden { display: none !important; }
+
+@media(max-width: 500px) {
+    .login-card { padding: 28px 22px; }
+    h1 { font-size: 29px; }
+}
+
+@media(prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="orb one"></div>
+<div class="orb two"></div>
+
+<div class="login-card">
+
+    <div class="crown">♛</div>
+
+    <h1>VIYYALAVARI VINDHU</h1>
+    <p class="sub">A ROYAL DINING EXPERIENCE</p>
+
+    <div class="gold-line"></div>
+
+    {% for message in messages %}
+        <div class="message">{{ message }}</div>
+    {% endfor %}
+
+    <form method="POST" autocomplete="on">
+        {% csrf_token %}
+
+        <label for="accountType">Choose Account Type</label>
+
+        <select name="role" id="accountType" required>
+            <option value="CUSTOMER" selected>Customer</option>
+            <option value="MANAGER">Manager</option>
+            <option value="STAFF">Kitchen Staff</option>
+            <option value="SUPERUSER">Superuser</option>
+        </select>
+
+        <!-- CUSTOMER LOGIN -->
+        <div id="customerFields">
+
+            <label for="customerName">Customer Name</label>
+            <input
+                type="text"
+                id="customerName"
+                name="name"
+                placeholder="Enter your registered name"
+                autocomplete="name"
+            >
+
+            <label for="customerPhone">10-Digit Phone Number</label>
+            <input
+                type="tel"
+                id="customerPhone"
+                name="phone"
+                maxlength="10"
+                pattern="[0-9]{10}"
+                placeholder="Enter phone number"
+                autocomplete="tel"
+            >
+
+        </div>
+
+        <!-- EMPLOYEE AND SUPERUSER LOGIN -->
+        <div id="employeeFields" class="hidden">
+
+            <label for="username">Username</label>
+            <input
+                type="text"
+                id="username"
+                name="username"
+                placeholder="Enter your username"
+                autocomplete="username"
+                disabled
+            >
+
+            <label for="password">Password</label>
+            <input
+                type="password"
+                id="password"
+                name="password"
+                placeholder="Enter your password"
+                autocomplete="current-password"
+                disabled
+            >
+
+        </div>
+
+        <button type="submit">Sign In ✦</button>
+
+    </form>
+
+    <div class="links">
+        New to our restaurant?
+        <a href="{% url 'signup' %}">Create an Account</a>
+        <br>
+        <a href="/">← Back to Home</a>
+    </div>
+
+</div>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const typeSelect = document.getElementById("accountType");
+
+    const customerFields = document.getElementById("customerFields");
+    const employeeFields = document.getElementById("employeeFields");
+
+    const customerInputs = customerFields.querySelectorAll("input");
+    const employeeInputs = employeeFields.querySelectorAll("input");
+
+    function updateFields() {
+
+        const selectedRole = typeSelect.value;
+        const isCustomer = selectedRole === "CUSTOMER";
+
+        // Toggle visible sections
+        customerFields.classList.toggle("hidden", !isCustomer);
+        employeeFields.classList.toggle("hidden", isCustomer);
+
+        // Customer fields
+        customerInputs.forEach(function (input) {
+            input.disabled = !isCustomer;
+            input.required = isCustomer;
+        });
+
+        // Employee and Superuser fields
+        employeeInputs.forEach(function (input) {
+            input.disabled = isCustomer;
+            input.required = !isCustomer;
+        });
+    }
+
+    typeSelect.addEventListener("change", updateFields);
+
+    // Initialize correct fields
+    updateFields();
+
+});
+</script>
+
+</body>
+</html>

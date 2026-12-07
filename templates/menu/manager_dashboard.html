@@ -1,0 +1,644 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Manager Dashboard | VIYYALAVARI VINDHU</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f5f0e5;
+    color:#18372b;
+}
+
+header{
+    background:linear-gradient(110deg,#061d16,#10402e);
+    color:#f2dfa4;
+    padding:23px 6%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:15px;
+    border-bottom:2px solid #d8b765;
+}
+
+header h2{
+    font-family:'Cormorant Garamond',serif;
+    font-size:27px;
+    letter-spacing:2px;
+}
+
+header a{
+    color:#f2dfa4;
+    text-decoration:none;
+    border:1px solid #d8b765;
+    padding:9px 18px;
+    border-radius:25px;
+    font-size:12px;
+    transition:.3s;
+}
+
+header a:hover{
+    background:#d8b765;
+    color:#061d16;
+}
+
+.container{
+    max-width:1250px;
+    margin:auto;
+    padding:35px 22px;
+}
+
+.heading{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.heading h1{
+    font-family:'Cormorant Garamond',serif;
+    font-size:43px;
+    color:#092b20;
+}
+
+.heading p{
+    color:#777;
+    font-size:13px;
+    margin-top:5px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+    gap:20px;
+    margin:25px 0;
+}
+
+.card{
+    background:#fffdf8;
+    padding:25px;
+    border-radius:15px;
+    border:1px solid #e5d8b6;
+    border-left:5px solid #b28a35;
+    box-shadow:0 7px 20px #0000000c;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-4px);
+    box-shadow:0 12px 25px #00000018;
+}
+
+.card p{
+    font-size:13px;
+    color:#777;
+}
+
+.card h2{
+    font-size:28px;
+    color:#174832;
+    margin-top:10px;
+}
+
+.analytics-card{
+    text-decoration:none;
+    display:block;
+    color:inherit;
+    background:linear-gradient(135deg,#fffdf8,#f8efd9);
+    border-left:5px solid #174832;
+    position:relative;
+    overflow:hidden;
+}
+
+.analytics-card h2{
+    font-size:20px;
+}
+
+.analytics-link{
+    display:inline-block;
+    margin-top:12px;
+    color:#a47b2c;
+    font-size:12px;
+    font-weight:700;
+}
+
+.ml-card{
+    border-left-color:#8a5a9e;
+    background:linear-gradient(135deg,#fffdf8,#f3eaf6);
+}
+
+.ml-card .analytics-link{color:#79508d}
+
+.demand-card{
+    border-left-color:#168b78;
+    background:linear-gradient(135deg,#fffdf8,#e5f5ef);
+}
+
+.demand-card .analytics-link{color:#087866}
+
+.payment-card{
+    border-left-color:#c08a25;
+    background:linear-gradient(135deg,#fffdf8,#fff2d8);
+}
+
+.payment-card .analytics-link{color:#986c19}
+
+.recipe-card{
+    border-left-color:#b28a35;
+    background:linear-gradient(135deg,#fffdf8,#f8efd9);
+}
+
+.recipe-card .analytics-link{color:#986c19}
+
+.panel{
+    background:#fffdf8;
+    padding:25px;
+    margin:25px 0;
+    border-radius:16px;
+    border:1px solid #e5d8b6;
+    box-shadow:0 7px 20px #0000000c;
+}
+
+.panel h2{
+    font-family:'Cormorant Garamond',serif;
+    color:#174832;
+    font-size:28px;
+    margin-bottom:15px;
+}
+
+.panel-description{
+    color:#777;
+    font-size:12px;
+    margin-bottom:18px;
+    line-height:1.7;
+}
+
+.table-wrap{overflow-x:auto}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    min-width:650px;
+}
+
+th{
+    background:#174832;
+    color:#f2dfa4;
+    text-align:left;
+    padding:14px;
+    font-size:12px;
+}
+
+td{
+    padding:14px;
+    border-bottom:1px solid #eee6d4;
+    font-size:13px;
+}
+
+tr:hover td{background:#f8f3e6}
+
+.status{
+    display:inline-block;
+    padding:5px 10px;
+    border-radius:20px;
+    font-size:11px;
+    font-weight:600;
+    background:#fff0c9;
+    color:#8b6415;
+}
+
+.completed,.healthy{
+    background:#d9efdf;
+    color:#21643b;
+}
+
+.shortage{
+    background:#ffe0dc;
+    color:#a12b20;
+}
+
+.warning{
+    background:#fff0c9;
+    color:#8b6415;
+}
+
+.info-box{
+    background:#edf6ef;
+    border:1px solid #c9dfce;
+    border-radius:10px;
+    padding:15px;
+    margin:15px 0;
+    color:#24583b;
+    font-size:13px;
+    line-height:1.7;
+}
+
+.error-box{
+    background:#fff0ed;
+    border:1px solid #edc5bd;
+    border-radius:10px;
+    padding:15px;
+    margin:15px 0;
+    color:#963c30;
+    font-size:13px;
+    line-height:1.7;
+}
+
+.source-label{
+    display:inline-block;
+    background:#e8e0f0;
+    color:#67447e;
+    padding:6px 12px;
+    border-radius:20px;
+    font-size:11px;
+    font-weight:600;
+    margin-bottom:15px;
+}
+
+.forecast-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:15px;
+    margin-top:18px;
+}
+
+.forecast-card{
+    background:#f8f5ec;
+    border:1px solid #e5d8b6;
+    border-radius:12px;
+    padding:18px;
+}
+
+.forecast-card h3{
+    font-size:16px;
+    color:#174832;
+    margin-bottom:10px;
+}
+
+.forecast-card p{
+    font-size:12px;
+    color:#777;
+    margin:5px 0;
+}
+
+.forecast-card strong{
+    color:#174832;
+}
+
+footer{
+    text-align:center;
+    padding:25px;
+    color:#8a8068;
+    font-size:11px;
+}
+
+@media(max-width:600px){
+    .heading h1{font-size:34px}
+    .container{padding:25px 14px}
+    .panel{padding:17px}
+    header h2{font-size:22px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2>VIYYALAVARI VINDHU</h2>
+    <a href="{% url 'dashboard' %}">Back to Active Orders</a>
+</header>
+
+<div class="container">
+
+    <!-- DASHBOARD HEADING -->
+    <section class="heading">
+        <h1>Manager Dashboard</h1>
+        <p>Restaurant performance, sales intelligence and inventory insights</p>
+    </section>
+
+    <!-- RESTAURANT STATISTICS -->
+    <div class="cards">
+
+        <div class="card">
+            <p>Total Orders</p>
+            <h2>{{ stats.total_orders }}</h2>
+        </div>
+
+        <div class="card">
+            <p>Pending Orders</p>
+            <h2>{{ stats.pending_orders }}</h2>
+        </div>
+
+        <div class="card">
+            <p>Completed Orders</p>
+            <h2>{{ stats.completed_orders }}</h2>
+        </div>
+
+        <div class="card">
+            <p>Completed Order Revenue</p>
+            <h2>₹{{ stats.total_revenue|floatformat:2 }}</h2>
+        </div>
+
+        <div class="card">
+            <p>Pending Payments</p>
+            <h2>{{ stats.pending_payment_count }}</h2>
+        </div>
+
+    </div>
+
+    <!-- MANAGEMENT AND ML LINKS -->
+    <div class="cards">
+
+        <a href="{% url 'daily_sales_analytics' %}" class="card analytics-card">
+            <p>SALES ANALYTICS</p>
+            <h2>View Reports</h2>
+            <p>Daily revenue, completed orders and sales graphs.</p>
+            <span class="analytics-link">Explore Analytics →</span>
+        </a>
+
+        <a href="{% url 'ml_prediction' %}" class="card analytics-card ml-card">
+            <p>MACHINE LEARNING</p>
+            <h2>Sales Prediction</h2>
+            <p>Analyze historical sales and predict upcoming revenue.</p>
+            <span class="analytics-link">Explore Sales Prediction →</span>
+        </a>
+
+        <a href="{% url 'dish_demand' %}" class="card analytics-card demand-card">
+            <p>MACHINE LEARNING</p>
+            <h2>Dish Demand Prediction</h2>
+            <p>Predict dish-wise demand and plan food preparation.</p>
+            <span class="analytics-link">Explore Dish Demand →</span>
+        </a>
+
+        <a href="{% url 'manager_payments' %}" class="card analytics-card payment-card">
+            <p>PHONEPE PAYMENTS</p>
+            <h2>Verify Payments</h2>
+            <p>Review customer UPI transaction IDs and payment submissions.</p>
+            <span class="analytics-link">Open Payment Verification →</span>
+        </a>
+
+        <a href="{% url 'recipe_management' %}" class="card analytics-card recipe-card">
+            <p>RECIPE MANAGEMENT</p>
+            <h2>Manage Recipes</h2>
+            <p>Map menu items with inventory ingredients and quantity per serving.</p>
+            <span class="analytics-link">Open Recipe Management →</span>
+        </a>
+
+    </div>
+
+    <!-- DISH DEMAND PREDICTION -->
+    <section class="panel">
+
+        <h2>Dish Demand Intelligence</h2>
+
+        <p class="panel-description">
+            Predicted dish quantities for the upcoming period, based on the available training data.
+        </p>
+
+        {% if dish_prediction.success %}
+
+            <span class="source-label">
+                Data source: {{ dish_prediction.source|default:"Not specified" }}
+            </span>
+
+            {% if dish_prediction.message %}
+                <div class="info-box">
+                    {{ dish_prediction.message }}
+                </div>
+            {% endif %}
+
+            {% if dish_prediction.forecasts %}
+
+                <div class="forecast-grid">
+
+                    {% for dish in dish_prediction.forecasts %}
+
+                        <div class="forecast-card">
+                            <h3>{{ dish.dish_name }}</h3>
+
+                            <p>
+                                Total predicted quantity:
+                                <strong>{{ dish.total_predicted_quantity|floatformat:2 }}</strong>
+                            </p>
+
+                            {% if dish.forecast %}
+                                <div class="table-wrap">
+                                    <table>
+                                        <thead>
+                                            <tr>
+                                                <th>Date</th>
+                                                <th>Predicted Quantity</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            {% for day in dish.forecast %}
+                                                <tr>
+                                                    <td>{{ day.date }}</td>
+                                                    <td>{{ day.predicted_quantity|floatformat:2 }}</td>
+                                                </tr>
+                                            {% endfor %}
+                                        </tbody>
+                                    </table>
+                                </div>
+                            {% endif %}
+                        </div>
+
+                    {% endfor %}
+
+                </div>
+
+            {% else %}
+                <div class="info-box">
+                    No dish forecasts are available yet.
+                </div>
+            {% endif %}
+
+            {% if dish_prediction.source != "real_sales" %}
+                <div class="info-box">
+                    Demo forecast: these predictions use synthetic demonstration data.
+                    They are not actual restaurant sales.
+                </div>
+            {% endif %}
+
+        {% else %}
+
+            <div class="error-box">
+                {{ dish_prediction.message|default:"Dish demand prediction is currently unavailable." }}
+            </div>
+
+        {% endif %}
+
+    </section>
+
+    <!-- INVENTORY FORECAST -->
+    <section class="panel">
+
+        <h2>Smart Inventory Forecast</h2>
+
+        <p class="panel-description">
+            Estimated ingredient requirements calculated using dish demand predictions
+            and the quantities saved in Recipe Management.
+        </p>
+
+        {% if inventory_forecast.success %}
+
+            <div class="info-box">
+                {{ inventory_forecast.message }}
+            </div>
+
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>INGREDIENT</th>
+                            <th>REQUIRED QUANTITY</th>
+                            <th>AVAILABLE STOCK</th>
+                            <th>SHORTAGE</th>
+                            <th>STOCK STATUS</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                    {% for ingredient in inventory_forecast.ingredients %}
+
+                        <tr>
+                            <td><strong>{{ ingredient.ingredient }}</strong></td>
+
+                            <td>
+                                {{ ingredient.required_quantity|floatformat:3 }}
+                                {{ ingredient.unit }}
+                            </td>
+
+                            <td>
+                                {{ ingredient.available_stock|floatformat:3 }}
+                                {{ ingredient.unit }}
+                            </td>
+
+                            <td>
+                                {{ ingredient.shortage|floatformat:3 }}
+                                {{ ingredient.unit }}
+                            </td>
+
+                            <td>
+                                {% if ingredient.status == "STOCK_SHORTAGE" %}
+                                    <span class="status shortage">Stock Shortage</span>
+                                {% else %}
+                                    <span class="status healthy">{{ ingredient.status }}</span>
+                                {% endif %}
+                            </td>
+                        </tr>
+
+                    {% empty %}
+
+                        <tr>
+                            <td colspan="5">
+                                No matching recipe ingredients found.
+                            </td>
+                        </tr>
+
+                    {% endfor %}
+
+                    </tbody>
+                </table>
+            </div>
+
+            {% if inventory_forecast.warning %}
+                <div class="info-box">
+                    {{ inventory_forecast.warning }}
+                </div>
+            {% endif %}
+
+            {% if inventory_forecast.source != "real_sales" %}
+                <div class="info-box">
+                    This is a recipe-based estimate using the available forecast data.
+                    It is not a confirmed purchase requirement. Actual inventory stock
+                    has not been changed.
+                </div>
+            {% endif %}
+
+        {% else %}
+
+            <div class="error-box">
+                {{ inventory_forecast.message|default:"Inventory forecast is currently unavailable." }}
+            </div>
+
+            <p class="panel-description">
+                Check that dish predictions are available and recipes are configured
+                correctly in Recipe Management.
+            </p>
+
+        {% endif %}
+
+    </section>
+
+    <!-- RECENT CUSTOMER ORDERS -->
+    <section class="panel">
+
+        <h2>Recent Customer Orders</h2>
+
+        <div class="table-wrap">
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>ORDER CODE</th>
+                        <th>CUSTOMER</th>
+                        <th>DATE</th>
+                        <th>AMOUNT</th>
+                        <th>STATUS</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                {% for order in recent_orders %}
+
+                    <tr>
+                        <td>{{ order.order_code }}</td>
+                        <td>{{ order.customer.username }}</td>
+                        <td>{{ order.created_at|date:"d M Y, h:i A" }}</td>
+                        <td>₹{{ order.total_amount|floatformat:2 }}</td>
+
+                        <td>
+                            {% if order.status == "COMPLETED" %}
+                                <span class="status completed">
+                                    {{ order.get_status_display }}
+                                </span>
+                            {% else %}
+                                <span class="status">
+                                    {{ order.get_status_display }}
+                                </span>
+                            {% endif %}
+                        </td>
+                    </tr>
+
+                {% empty %}
+
+                    <tr>
+                        <td colspan="5">No customer orders available yet.</td>
+                    </tr>
+
+                {% endfor %}
+
+                </tbody>
+
+            </table>
+        </div>
+
+    </section>
+
+</div>
+
+<footer>
+    VIYYALAVARI VINDHU | A Royal Restaurant Experience
+</footer>
+
+</body>
+</html>

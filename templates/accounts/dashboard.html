@@ -1,0 +1,914 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard | VIYYALAVARI VINDHU</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --green:#092b20;
+    --green-light:#124b36;
+    --green-deep:#061d16;
+    --gold:#d8b765;
+    --gold-light:#f2dfa4;
+    --cream:#f7f1e4;
+    --white:#fffdf8;
+    --red:#a83e3e;
+}
+
+* {
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body {
+    font-family:'Poppins',sans-serif;
+    color:#18372b;
+    min-height:100vh;
+    overflow-x:hidden;
+    background:
+        radial-gradient(circle at 10% 15%,#d9c58b66,transparent 30%),
+        radial-gradient(circle at 90% 80%,#7a9d7955,transparent 35%),
+        linear-gradient(135deg,#f8f3e8,#e9e3d2,#f8f3e8);
+    background-size:200% 200%;
+    animation:backgroundMove 16s ease infinite;
+}
+
+@keyframes backgroundMove {
+    0%,100% {background-position:0% 50%}
+    50% {background-position:100% 50%}
+}
+
+/* Floating golden light effects */
+
+.glow {
+    position:fixed;
+    width:260px;
+    height:260px;
+    border-radius:50%;
+    background:#d8b76533;
+    filter:blur(75px);
+    pointer-events:none;
+    z-index:-1;
+    animation:floatGlow 9s ease-in-out infinite alternate;
+}
+
+.glow.one {
+    top:10%;
+    left:-100px;
+}
+
+.glow.two {
+    right:-100px;
+    bottom:8%;
+    background:#124b3633;
+    animation-delay:2s;
+}
+
+.glow.three {
+    top:50%;
+    left:45%;
+    width:180px;
+    height:180px;
+    animation-delay:4s;
+}
+
+@keyframes floatGlow {
+    from {transform:translateY(-30px) scale(.9)}
+    to {transform:translateY(50px) scale(1.25)}
+}
+
+/* Header */
+
+header {
+    position:relative;
+    background:linear-gradient(110deg,#061d16,#10402e,#09291f);
+    color:var(--gold-light);
+    padding:22px 6%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:15px;
+    border-bottom:2px solid var(--gold);
+    box-shadow:0 8px 30px #071c1640;
+    animation:headerReveal .8s ease both;
+}
+
+@keyframes headerReveal {
+    from {opacity:0;transform:translateY(-25px)}
+    to {opacity:1;transform:translateY(0)}
+}
+
+.brand {
+    display:flex;
+    align-items:center;
+    gap:14px;
+}
+
+.brand-icon {
+    width:50px;
+    height:50px;
+    border:1px solid var(--gold);
+    border-radius:50%;
+    display:grid;
+    place-items:center;
+    font-size:26px;
+    color:var(--gold);
+    animation:rotateGlow 5s ease-in-out infinite;
+}
+
+@keyframes rotateGlow {
+    0%,100% {
+        box-shadow:0 0 5px #d8b76544;
+        transform:rotate(0deg);
+    }
+    50% {
+        box-shadow:0 0 25px #d8b765bb;
+        transform:rotate(8deg);
+    }
+}
+
+.brand h2 {
+    font-family:'Cormorant Garamond',serif;
+    font-size:28px;
+    letter-spacing:2px;
+}
+
+.brand small {
+    display:block;
+    font-size:9px;
+    letter-spacing:3px;
+    color:#e3cf9c;
+}
+
+.header-right {
+    display:flex;
+    align-items:center;
+    gap:18px;
+    flex-wrap:wrap;
+}
+
+.user-label {
+    font-size:13px;
+    color:#f5e8c6;
+}
+
+.logout-form {
+    margin:0;
+}
+
+.logout {
+    padding:10px 20px;
+    border:1px solid var(--gold);
+    border-radius:30px;
+    color:var(--gold-light);
+    background:transparent;
+    font-family:'Poppins',sans-serif;
+    font-size:12px;
+    cursor:pointer;
+    transition:.35s;
+}
+
+.logout:hover {
+    background:var(--gold);
+    color:var(--green);
+    box-shadow:0 0 22px #d8b76599;
+    transform:translateY(-3px);
+}
+
+/* Main content */
+
+main {
+    max-width:1250px;
+    padding:45px 25px 70px;
+    margin:auto;
+}
+
+.welcome {
+    text-align:center;
+    margin-bottom:35px;
+    animation:reveal .9s ease both;
+}
+
+.welcome .eyebrow {
+    color:#96762e;
+    letter-spacing:4px;
+    font-size:11px;
+    font-weight:600;
+    text-transform:uppercase;
+}
+
+.welcome h1 {
+    font-family:'Cormorant Garamond',serif;
+    font-size:clamp(35px,5vw,55px);
+    color:var(--green);
+    margin:8px 0;
+}
+
+.welcome p {
+    color:#6b756d;
+    font-size:14px;
+}
+
+.gold-line {
+    width:100px;
+    height:3px;
+    background:linear-gradient(90deg,transparent,#b99a53,transparent);
+    margin:15px auto;
+    animation:lineGlow 3s ease-in-out infinite;
+}
+
+@keyframes lineGlow {
+    0%,100% {opacity:.55;transform:scaleX(.8)}
+    50% {opacity:1;transform:scaleX(1.2)}
+}
+
+.messages {
+    margin-bottom:20px;
+}
+
+.message {
+    background:#fffdf2;
+    border-left:4px solid var(--gold);
+    border-radius:8px;
+    padding:13px 18px;
+    margin:8px 0;
+    box-shadow:0 5px 18px #0000000c;
+    font-size:13px;
+    animation:reveal .5s ease both;
+}
+
+/* Glass dashboard panels */
+
+.panel {
+    position:relative;
+    background:#fffdf8e8;
+    backdrop-filter:blur(14px);
+    border:1px solid #d9c68dbb;
+    border-radius:19px;
+    padding:30px;
+    margin:25px 0;
+    box-shadow:0 12px 35px #193b2a12;
+    overflow:hidden;
+    animation:reveal .8s ease both;
+    transition:transform .35s,box-shadow .35s;
+}
+
+.panel:hover {
+    transform:translateY(-5px);
+    box-shadow:0 20px 45px #193b2a25;
+}
+
+.panel:before {
+    content:"";
+    position:absolute;
+    top:0;
+    left:-100%;
+    height:3px;
+    width:100%;
+    background:linear-gradient(90deg,transparent,var(--gold),transparent);
+    animation:goldSweep 5s ease-in-out infinite;
+}
+
+@keyframes goldSweep {
+    0% {left:-100%}
+    50%,100% {left:100%}
+}
+
+.panel h2 {
+    font-family:'Cormorant Garamond',serif;
+    color:var(--green);
+    font-size:30px;
+    margin-bottom:8px;
+}
+
+.panel-subtitle {
+    color:#7b827a;
+    font-size:13px;
+    margin-bottom:22px;
+}
+
+@keyframes reveal {
+    from {
+        opacity:0;
+        transform:translateY(25px);
+    }
+    to {
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* Approval cards */
+
+.approval-card {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:20px;
+    flex-wrap:wrap;
+    padding:20px;
+    margin:15px 0;
+    background:linear-gradient(120deg,#f8f5eb,#fffdf7);
+    border:1px solid #e5d8b6;
+    border-radius:13px;
+    transition:.35s;
+}
+
+.approval-card:hover {
+    border-color:var(--gold);
+    box-shadow:0 8px 22px #b99a5322;
+    transform:translateX(5px);
+}
+
+.person-name {
+    font-weight:600;
+    font-size:16px;
+    color:var(--green);
+}
+
+.person-details {
+    font-size:12px;
+    color:#777;
+    margin-top:5px;
+    line-height:1.8;
+}
+
+.role-pill {
+    display:inline-block;
+    margin-top:8px;
+    padding:5px 12px;
+    border-radius:20px;
+    background:#e9dfc2;
+    color:#725c27;
+    font-size:11px;
+    font-weight:600;
+}
+
+.actions {
+    display:flex;
+    gap:10px;
+}
+
+button {
+    font-family:'Poppins',sans-serif;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.action-btn {
+    padding:10px 18px;
+    border:none;
+    border-radius:7px;
+    font-size:12px;
+    font-weight:600;
+}
+
+.approve {
+    background:linear-gradient(135deg,#155b3c,#26764e);
+    color:white;
+}
+
+.approve:hover {
+    box-shadow:0 5px 18px #155b3c66;
+    transform:translateY(-3px);
+}
+
+.reject {
+    background:#a83e3e;
+    color:white;
+}
+
+.reject:hover {
+    background:#812d2d;
+    transform:translateY(-3px);
+}
+
+/* Account table */
+
+.table-wrap {
+    overflow-x:auto;
+}
+
+table {
+    width:100%;
+    border-collapse:collapse;
+    min-width:500px;
+}
+
+th {
+    background:var(--green);
+    color:var(--gold-light);
+    font-size:12px;
+    letter-spacing:1px;
+    text-align:left;
+    padding:15px;
+}
+
+th:first-child {border-radius:8px 0 0 0}
+th:last-child {border-radius:0 8px 0 0}
+
+td {
+    padding:14px 15px;
+    border-bottom:1px solid #eee6d4;
+    font-size:13px;
+}
+
+tr:hover td {
+    background:#f8f3e6;
+}
+
+.status {
+    display:inline-block;
+    padding:5px 11px;
+    border-radius:20px;
+    font-size:11px;
+    font-weight:600;
+}
+
+.active {background:#d9efdf;color:#21643b}
+.pending {background:#fff0c9;color:#8b6415}
+.rejected {background:#f7dddd;color:#9d3434}
+.inactive {background:#e9e9e9;color:#555}
+.super {background:#eee3c2;color:#74591b}
+
+.empty-state {
+    text-align:center;
+    padding:35px 10px;
+    color:#777;
+}
+
+.empty-state .symbol {
+    font-size:35px;
+    margin-bottom:10px;
+}
+
+/* Buttons */
+
+.workspace-note {
+    line-height:1.9;
+    color:#66736a;
+    font-size:13px;
+}
+
+.customer-actions {
+    display:flex;
+    flex-wrap:wrap;
+    gap:15px;
+    margin-top:25px;
+}
+
+.dashboard-btn,.btn {
+    display:inline-block;
+    padding:13px 24px;
+    background:linear-gradient(120deg,#b38c3e,#efd58c);
+    color:#092b20 !important;
+    border-radius:9px;
+    text-decoration:none;
+    font-size:13px;
+    font-weight:600;
+    transition:.35s;
+    border:1px solid #b28a35;
+    position:relative;
+    overflow:hidden;
+}
+
+.dashboard-btn:before,.btn:before {
+    content:"";
+    position:absolute;
+    top:0;
+    left:-120%;
+    width:70%;
+    height:100%;
+    background:linear-gradient(90deg,transparent,#ffffff66,transparent);
+    transform:skewX(-20deg);
+    transition:.6s;
+}
+
+.dashboard-btn:hover:before,.btn:hover:before {
+    left:150%;
+}
+
+.dashboard-btn:hover,.btn:hover {
+    transform:translateY(-4px);
+    box-shadow:0 9px 24px #d8b76577;
+}
+
+.dashboard-btn.secondary {
+    background:#124b36;
+    color:white !important;
+    border-color:#124b36;
+}
+
+.dashboard-btn.reward {
+    background:linear-gradient(120deg,#73501d,#d8b765,#f2dfa4);
+    border-color:#b28a35;
+}
+
+.dashboard-card {
+    background:linear-gradient(145deg,#ffffff,#f8f5ec);
+    padding:25px;
+    margin:20px 0;
+    border-radius:15px;
+    border:1px solid #e5d8b6;
+    border-left:5px solid #b28a35;
+    box-shadow:0 8px 25px rgba(23,72,50,.10);
+    transition:.35s;
+}
+
+.dashboard-card:hover {
+    transform:translateY(-6px) scale(1.01);
+    box-shadow:0 16px 32px rgba(23,72,50,.17);
+}
+
+.dashboard-card h2 {
+    color:#174832;
+    font-size:24px;
+}
+
+.dashboard-card p {
+    color:#666052;
+    font-size:14px;
+    line-height:1.7;
+    margin-top:8px;
+    margin-bottom:18px;
+}
+
+/* Footer */
+
+footer {
+    text-align:center;
+    padding:25px;
+    color:#8a8068;
+    font-size:11px;
+    letter-spacing:1px;
+}
+
+/* Mobile */
+
+@media(max-width:650px) {
+    header {
+        padding:18px 5%;
+    }
+
+    .brand h2 {
+        font-size:21px;
+    }
+
+    .brand-icon {
+        width:40px;
+        height:40px;
+    }
+
+    main {
+        padding:30px 15px 50px;
+    }
+
+    .panel {
+        padding:22px 17px;
+    }
+
+    .approval-card {
+        align-items:flex-start;
+        flex-direction:column;
+    }
+
+    .actions {
+        width:100%;
+    }
+
+    .actions form {
+        flex:1;
+    }
+
+    .actions button {
+        width:100%;
+    }
+
+    .customer-actions {
+        flex-direction:column;
+    }
+
+    .customer-actions a {
+        text-align:center;
+    }
+
+    .header-right {
+        width:100%;
+        justify-content:space-between;
+    }
+}
+
+@media(prefers-reduced-motion:reduce) {
+    *,*:before,*:after {
+        animation-duration:.01ms!important;
+        animation-iteration-count:1!important;
+        transition-duration:.01ms!important;
+        scroll-behavior:auto!important;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="glow one"></div>
+<div class="glow two"></div>
+<div class="glow three"></div>
+
+<header>
+    <div class="brand">
+        <div class="brand-icon">♛</div>
+        <div>
+            <h2>VIYYALAVARI VINDHU</h2>
+            <small>ROYAL TASTE • TIMELESS TRADITION</small>
+        </div>
+    </div>
+
+    <div class="header-right">
+        <span class="user-label">
+            Welcome, {{ request.user.first_name|default:request.user.username }}
+        </span>
+
+        <form class="logout-form" method="POST" action="{% url 'logout' %}">
+            {% csrf_token %}
+            <button type="submit" class="logout">Logout ↗</button>
+        </form>
+    </div>
+</header>
+
+<main>
+
+<section class="welcome">
+    <div class="eyebrow">A Royal Restaurant Experience</div>
+
+    <h1>
+        {% if request.user.is_superuser and request.user.role == 'SUPERUSER' %}
+            Superuser Dashboard
+        {% elif request.user.role == 'MANAGER' %}
+            Manager Dashboard
+        {% elif request.user.role == 'STAFF' %}
+            Kitchen Dashboard
+        {% else %}
+            Customer Dashboard
+        {% endif %}
+    </h1>
+
+    <div class="gold-line"></div>
+    <p>Welcome to your restaurant management workspace.</p>
+</section>
+
+{% if messages %}
+<div class="messages">
+    {% for message in messages %}
+        <div class="message">{{ message }}</div>
+    {% endfor %}
+</div>
+{% endif %}
+
+<!-- SUPERUSER DASHBOARD -->
+
+{% if request.user.is_superuser and request.user.role == 'SUPERUSER' %}
+
+<section class="panel">
+    <h2>Employee Approval Centre</h2>
+    <p class="panel-subtitle">
+        Review and approve new Manager and Kitchen Staff registrations.
+    </p>
+
+    {% for person in pending_users %}
+    <div class="approval-card">
+        <div>
+            <div class="person-name">
+                {{ person.first_name|default:person.username }}
+            </div>
+
+            <div class="person-details">
+                Username: {{ person.username }}<br>
+                Phone: {{ person.phone_number|default:"Not provided" }}
+            </div>
+
+            <span class="role-pill">{{ person.get_role_display }}</span>
+        </div>
+
+        <div class="actions">
+            <form method="POST" action="{% url 'approval_action' person.id %}">
+                {% csrf_token %}
+                <button class="action-btn approve" type="submit" name="action" value="approve">
+                    ✓ Approve
+                </button>
+            </form>
+
+            <form method="POST" action="{% url 'approval_action' person.id %}"
+                  onsubmit="return confirm('Are you sure you want to reject this registration?');">
+                {% csrf_token %}
+                <button class="action-btn reject" type="submit" name="action" value="reject">
+                    ✕ Reject
+                </button>
+            </form>
+        </div>
+    </div>
+
+    {% empty %}
+    <div class="empty-state">
+        <div class="symbol">✦</div>
+        <strong>All caught up!</strong>
+        <p>There are no pending employee registrations.</p>
+    </div>
+    {% endfor %}
+</section>
+
+<section class="panel">
+    <h2>Restaurant Account Directory</h2>
+    <p class="panel-subtitle">
+        Overview of all registered accounts and their access status.
+    </p>
+
+    <div class="table-wrap">
+        <table>
+            <thead>
+                <tr>
+                    <th>USERNAME</th>
+                    <th>ROLE</th>
+                    <th>ACCESS STATUS</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                {% for person in all_users %}
+                <tr>
+                    <td>{{ person.username }}</td>
+                    <td>{{ person.get_role_display }}</td>
+                    <td>
+                        {% if person.is_superuser %}
+                            <span class="status super">Superuser</span>
+                        {% elif person.approval_status == 'PENDING' %}
+                            <span class="status pending">Pending</span>
+                        {% elif person.approval_status == 'REJECTED' %}
+                            <span class="status rejected">Rejected</span>
+                        {% elif person.is_active %}
+                            <span class="status active">Active</span>
+                        {% else %}
+                            <span class="status inactive">Inactive</span>
+                        {% endif %}
+                    </td>
+                </tr>
+                {% empty %}
+                <tr>
+                    <td colspan="3">No registered accounts found.</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+</section>
+
+<!-- MANAGER DASHBOARD -->
+
+{% elif request.user.role == 'MANAGER' %}
+
+<section class="panel">
+    <h2>Restaurant Operations</h2>
+
+    <p class="panel-subtitle">
+        Manage restaurant performance and business operations.
+    </p>
+
+    <p class="workspace-note">
+        Monitor orders, revenue, inventory, customer visits,
+        staff communication and restaurant performance.
+    </p>
+
+    <div class="customer-actions">
+
+        <a href="{% url 'manager_dashboard' %}" class="dashboard-btn">
+            📊 Manager Dashboard →
+        </a>
+
+        <a href="{% url 'inventory_dashboard' %}" class="dashboard-btn secondary">
+            📦 Manage Inventory →
+        </a>
+
+        <a href="{% url 'manager_visits' %}" class="dashboard-btn reward">
+            👑 Customer Visits & Rewards →
+        </a>
+
+        <a href="{% url 'staff_manager_chat' %}" class="dashboard-btn secondary">
+            💬 Staff Messages →
+        </a>
+
+    </div>
+</section>
+
+<!-- STAFF DASHBOARD -->
+
+{% elif request.user.role == 'STAFF' %}
+
+<section class="panel">
+    <h2>Kitchen Workspace</h2>
+
+    <p class="panel-subtitle">
+        Your food preparation and kitchen operations workspace.
+    </p>
+
+    <p class="workspace-note">
+        View incoming customer orders, manage food preparation
+        and communicate directly with the Manager.
+    </p>
+
+    <div class="dashboard-card">
+        <h2>🍳 Kitchen Dashboard</h2>
+
+        <p>
+            View customer orders, prepare food and update order status.
+        </p>
+
+        <a href="{% url 'staff_orders' %}" class="btn">
+            Open Kitchen Dashboard →
+        </a>
+    </div>
+
+    <div class="dashboard-card">
+        <h2>💬 Manager Communication</h2>
+
+        <p>
+            Send messages to the Manager regarding kitchen operations,
+            food preparation and restaurant requirements.
+        </p>
+
+        <a href="{% url 'staff_manager_chat' %}" class="btn">
+            Message Manager →
+        </a>
+    </div>
+</section>
+
+<!-- CUSTOMER DASHBOARD -->
+
+{% elif request.user.role == 'CUSTOMER' %}
+
+<section class="panel">
+    <h2>
+        Welcome, {{ request.user.first_name|default:request.user.username }}!
+    </h2>
+
+    <p class="panel-subtitle">
+        Your personal VIYYALAVARI VINDHU experience starts here.
+    </p>
+
+    <p class="workspace-note">
+        Discover delicious dishes, get personalized AI food recommendations
+        and enjoy your royal dining experience.
+    </p>
+
+    <div class="customer-actions">
+
+        <a href="{% url 'menu' %}" class="dashboard-btn">
+            🍽 Browse Food Menu →
+        </a>
+
+        <a href="{% url 'my_orders' %}" class="dashboard-btn secondary">
+            📦 My Orders →
+        </a>
+
+        <a href="{% url 'my_rewards' %}" class="dashboard-btn reward">
+            👑 My Royal Rewards →
+        </a>
+
+        <a href="{% url 'smart_assistant' %}" class="dashboard-btn secondary">
+            🤖 Smart Assistant →
+        </a>
+
+    </div>
+</section>
+
+{% include "menu/gemini_chat_widget.html" %}
+
+{% else %}
+
+<section class="panel">
+    <h2>Account Access</h2>
+
+    <p class="workspace-note">
+        Your account role is not configured correctly.
+        Please contact the Superuser.
+    </p>
+</section>
+
+{% endif %}
+
+</main>
+
+<footer>
+    ✦ VIYYALAVARI VINDHU ✦
+    <br><br>
+    A Royal Taste • A Memorable Experience
+</footer>
+
+</body>
+</html>

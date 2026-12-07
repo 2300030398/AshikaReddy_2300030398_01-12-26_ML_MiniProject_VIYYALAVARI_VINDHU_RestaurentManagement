@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Orders | VIYYALAVARI VINDHU</title>
+    <style>
+        body{background:#f5f1e8;color:#174832;font-family:Arial;padding:30px}
+        .container{max-width:850px;margin:auto}
+        .card{background:white;padding:22px;margin:15px 0;border-radius:13px;box-shadow:0 5px 18px #0001}
+        .code{color:#a17b25;font-weight:bold}
+        a{color:#174832}
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1>My Orders</h1>
+    <a href="{% url 'menu' %}">← Browse Menu</a>
+
+    {% for order in orders %}
+    <div class="card">
+        <h3 class="code">{{ order.order_code }}</h3>
+        <p>Date: {{ order.created_at|date:"d M Y, h:i A" }}</p>
+        <p>Total: ₹{{ order.total_amount }}</p>
+        <p>Status: <strong>{{ order.get_status_display }}</strong></p>
+        <h4>Items</h4>
+        {% for item in order.items.all %}
+            <p>{{ item.item_name }} × {{ item.quantity }}</p>
+        {% endfor %}
+    </div>
+    {% empty %}
+    <div class="card">
+        <h3>You haven't placed any orders yet.</h3>
+        <a href="{% url 'menu' %}">Explore Food Menu</a>
+    </div>
+    {% endfor %}
+</div>
+</body>
+</html>

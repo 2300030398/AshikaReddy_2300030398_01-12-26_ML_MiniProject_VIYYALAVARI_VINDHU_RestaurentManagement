@@ -1,0 +1,1981 @@
+﻿date,dish_name,quantity,data_source
+2026-06-10,Chicken Biryani,4,synthetic_demo
+2026-06-10,Veg Biryani,6,synthetic_demo
+2026-06-10,Paneer Butter Masala,0,synthetic_demo
+2026-06-10,Butter Naan,1,synthetic_demo
+2026-06-10,Masala Dosa,2,synthetic_demo
+2026-06-10,Idli,2,synthetic_demo
+2026-06-10,Gulab Jamun,3,synthetic_demo
+2026-06-10,Fresh Lime Juice,2,synthetic_demo
+2026-06-11,Chicken Biryani,3,synthetic_demo
+2026-06-11,Veg Biryani,0,synthetic_demo
+2026-06-11,Paneer Butter Masala,9,synthetic_demo
+2026-06-11,Butter Naan,1,synthetic_demo
+2026-06-11,Masala Dosa,8,synthetic_demo
+2026-06-11,Idli,11,synthetic_demo
+2026-06-11,Gulab Jamun,8,synthetic_demo
+2026-06-11,Fresh Lime Juice,3,synthetic_demo
+2026-06-12,Chicken Biryani,3,synthetic_demo
+2026-06-12,Veg Biryani,4,synthetic_demo
+2026-06-12,Paneer Butter Masala,1,synthetic_demo
+2026-06-12,Butter Naan,6,synthetic_demo
+2026-06-12,Masala Dosa,0,synthetic_demo
+2026-06-12,Idli,2,synthetic_demo
+2026-06-12,Gulab Jamun,5,synthetic_demo
+2026-06-12,Fresh Lime Juice,0,synthetic_demo
+2026-06-13,Chicken Biryani,2,synthetic_demo
+2026-06-13,Veg Biryani,1,synthetic_demo
+2026-06-13,Paneer Butter Masala,0,synthetic_demo
+2026-06-13,Butter Naan,2,synthetic_demo
+2026-06-13,Masala Dosa,3,synthetic_demo
+2026-06-13,Idli,2,synthetic_demo
+2026-06-13,Gulab Jamun,3,synthetic_demo
+2026-06-13,Fresh Lime Juice,0,synthetic_demo
+2026-06-14,Chicken Biryani,3,synthetic_demo
+2026-06-14,Veg Biryani,2,synthetic_demo
+2026-06-14,Paneer Butter Masala,4,synthetic_demo
+2026-06-14,Butter Naan,0,synthetic_demo
+2026-06-14,Masala Dosa,9,synthetic_demo
+2026-06-14,Idli,4,synthetic_demo
+2026-06-14,Gulab Jamun,7,synthetic_demo
+2026-06-14,Fresh Lime Juice,0,synthetic_demo
+2026-06-15,Chicken Biryani,0,synthetic_demo
+2026-06-15,Veg Biryani,0,synthetic_demo
+2026-06-15,Paneer Butter Masala,0,synthetic_demo
+2026-06-15,Butter Naan,9,synthetic_demo
+2026-06-15,Masala Dosa,1,synthetic_demo
+2026-06-15,Idli,3,synthetic_demo
+2026-06-15,Gulab Jamun,0,synthetic_demo
+2026-06-15,Fresh Lime Juice,3,synthetic_demo
+2026-06-16,Chicken Biryani,8,synthetic_demo
+2026-06-16,Veg Biryani,4,synthetic_demo
+2026-06-16,Paneer Butter Masala,6,synthetic_demo
+2026-06-16,Butter Naan,2,synthetic_demo
+2026-06-16,Masala Dosa,3,synthetic_demo
+2026-06-16,Idli,5,synthetic_demo
+2026-06-16,Gulab Jamun,6,synthetic_demo
+2026-06-16,Fresh Lime Juice,7,synthetic_demo
+2026-06-17,Chicken Biryani,1,synthetic_demo
+2026-06-17,Veg Biryani,3,synthetic_demo
+2026-06-17,Paneer Butter Masala,2,synthetic_demo
+2026-06-17,Butter Naan,0,synthetic_demo
+2026-06-17,Masala Dosa,1,synthetic_demo
+2026-06-17,Idli,8,synthetic_demo
+2026-06-17,Gulab Jamun,3,synthetic_demo
+2026-06-17,Fresh Lime Juice,1,synthetic_demo
+2026-06-18,Chicken Biryani,6,synthetic_demo
+2026-06-18,Veg Biryani,9,synthetic_demo
+2026-06-18,Paneer Butter Masala,1,synthetic_demo
+2026-06-18,Butter Naan,5,synthetic_demo
+2026-06-18,Masala Dosa,4,synthetic_demo
+2026-06-18,Idli,7,synthetic_demo
+2026-06-18,Gulab Jamun,3,synthetic_demo
+2026-06-18,Fresh Lime Juice,2,synthetic_demo
+2026-06-19,Chicken Biryani,5,synthetic_demo
+2026-06-19,Veg Biryani,2,synthetic_demo
+2026-06-19,Paneer Butter Masala,8,synthetic_demo
+2026-06-19,Butter Naan,0,synthetic_demo
+2026-06-19,Masala Dosa,3,synthetic_demo
+2026-06-19,Idli,1,synthetic_demo
+2026-06-19,Gulab Jamun,1,synthetic_demo
+2026-06-19,Fresh Lime Juice,0,synthetic_demo
+2026-06-20,Chicken Biryani,9,synthetic_demo
+2026-06-20,Veg Biryani,1,synthetic_demo
+2026-06-20,Paneer Butter Masala,5,synthetic_demo
+2026-06-20,Butter Naan,3,synthetic_demo
+2026-06-20,Masala Dosa,0,synthetic_demo
+2026-06-20,Idli,2,synthetic_demo
+2026-06-20,Gulab Jamun,3,synthetic_demo
+2026-06-20,Fresh Lime Juice,0,synthetic_demo
+2026-06-21,Chicken Biryani,6,synthetic_demo
+2026-06-21,Veg Biryani,7,synthetic_demo
+2026-06-21,Paneer Butter Masala,10,synthetic_demo
+2026-06-21,Butter Naan,12,synthetic_demo
+2026-06-21,Masala Dosa,6,synthetic_demo
+2026-06-21,Idli,1,synthetic_demo
+2026-06-21,Gulab Jamun,4,synthetic_demo
+2026-06-21,Fresh Lime Juice,1,synthetic_demo
+2026-06-22,Chicken Biryani,0,synthetic_demo
+2026-06-22,Veg Biryani,8,synthetic_demo
+2026-06-22,Paneer Butter Masala,6,synthetic_demo
+2026-06-22,Butter Naan,2,synthetic_demo
+2026-06-22,Masala Dosa,14,synthetic_demo
+2026-06-22,Idli,3,synthetic_demo
+2026-06-22,Gulab Jamun,4,synthetic_demo
+2026-06-22,Fresh Lime Juice,6,synthetic_demo
+2026-06-23,Chicken Biryani,0,synthetic_demo
+2026-06-23,Veg Biryani,7,synthetic_demo
+2026-06-23,Paneer Butter Masala,7,synthetic_demo
+2026-06-23,Butter Naan,10,synthetic_demo
+2026-06-23,Masala Dosa,1,synthetic_demo
+2026-06-23,Idli,4,synthetic_demo
+2026-06-23,Gulab Jamun,3,synthetic_demo
+2026-06-23,Fresh Lime Juice,10,synthetic_demo
+2026-06-24,Chicken Biryani,2,synthetic_demo
+2026-06-24,Veg Biryani,6,synthetic_demo
+2026-06-24,Paneer Butter Masala,1,synthetic_demo
+2026-06-24,Butter Naan,0,synthetic_demo
+2026-06-24,Masala Dosa,3,synthetic_demo
+2026-06-24,Idli,6,synthetic_demo
+2026-06-24,Gulab Jamun,2,synthetic_demo
+2026-06-24,Fresh Lime Juice,3,synthetic_demo
+2026-06-25,Chicken Biryani,5,synthetic_demo
+2026-06-25,Veg Biryani,3,synthetic_demo
+2026-06-25,Paneer Butter Masala,2,synthetic_demo
+2026-06-25,Butter Naan,2,synthetic_demo
+2026-06-25,Masala Dosa,1,synthetic_demo
+2026-06-25,Idli,3,synthetic_demo
+2026-06-25,Gulab Jamun,1,synthetic_demo
+2026-06-25,Fresh Lime Juice,2,synthetic_demo
+2026-06-26,Chicken Biryani,0,synthetic_demo
+2026-06-26,Veg Biryani,8,synthetic_demo
+2026-06-26,Paneer Butter Masala,8,synthetic_demo
+2026-06-26,Butter Naan,6,synthetic_demo
+2026-06-26,Masala Dosa,4,synthetic_demo
+2026-06-26,Idli,0,synthetic_demo
+2026-06-26,Gulab Jamun,1,synthetic_demo
+2026-06-26,Fresh Lime Juice,5,synthetic_demo
+2026-06-27,Chicken Biryani,11,synthetic_demo
+2026-06-27,Veg Biryani,7,synthetic_demo
+2026-06-27,Paneer Butter Masala,4,synthetic_demo
+2026-06-27,Butter Naan,2,synthetic_demo
+2026-06-27,Masala Dosa,5,synthetic_demo
+2026-06-27,Idli,2,synthetic_demo
+2026-06-27,Gulab Jamun,2,synthetic_demo
+2026-06-27,Fresh Lime Juice,4,synthetic_demo
+2026-06-28,Chicken Biryani,0,synthetic_demo
+2026-06-28,Veg Biryani,0,synthetic_demo
+2026-06-28,Paneer Butter Masala,2,synthetic_demo
+2026-06-28,Butter Naan,8,synthetic_demo
+2026-06-28,Masala Dosa,0,synthetic_demo
+2026-06-28,Idli,1,synthetic_demo
+2026-06-28,Gulab Jamun,1,synthetic_demo
+2026-06-28,Fresh Lime Juice,5,synthetic_demo
+2026-06-29,Chicken Biryani,1,synthetic_demo
+2026-06-29,Veg Biryani,0,synthetic_demo
+2026-06-29,Paneer Butter Masala,1,synthetic_demo
+2026-06-29,Butter Naan,1,synthetic_demo
+2026-06-29,Masala Dosa,2,synthetic_demo
+2026-06-29,Idli,7,synthetic_demo
+2026-06-29,Gulab Jamun,12,synthetic_demo
+2026-06-29,Fresh Lime Juice,3,synthetic_demo
+2026-06-30,Chicken Biryani,6,synthetic_demo
+2026-06-30,Veg Biryani,8,synthetic_demo
+2026-06-30,Paneer Butter Masala,0,synthetic_demo
+2026-06-30,Butter Naan,6,synthetic_demo
+2026-06-30,Masala Dosa,0,synthetic_demo
+2026-06-30,Idli,0,synthetic_demo
+2026-06-30,Gulab Jamun,2,synthetic_demo
+2026-06-30,Fresh Lime Juice,1,synthetic_demo
+2026-07-01,Chicken Biryani,3,synthetic_demo
+2026-07-01,Veg Biryani,1,synthetic_demo
+2026-07-01,Paneer Butter Masala,9,synthetic_demo
+2026-07-01,Butter Naan,5,synthetic_demo
+2026-07-01,Masala Dosa,4,synthetic_demo
+2026-07-01,Idli,2,synthetic_demo
+2026-07-01,Gulab Jamun,4,synthetic_demo
+2026-07-01,Fresh Lime Juice,2,synthetic_demo
+2026-07-02,Chicken Biryani,6,synthetic_demo
+2026-07-02,Veg Biryani,0,synthetic_demo
+2026-07-02,Paneer Butter Masala,6,synthetic_demo
+2026-07-02,Butter Naan,2,synthetic_demo
+2026-07-02,Masala Dosa,4,synthetic_demo
+2026-07-02,Idli,3,synthetic_demo
+2026-07-02,Gulab Jamun,4,synthetic_demo
+2026-07-02,Fresh Lime Juice,1,synthetic_demo
+2026-07-03,Chicken Biryani,5,synthetic_demo
+2026-07-03,Veg Biryani,9,synthetic_demo
+2026-07-03,Paneer Butter Masala,5,synthetic_demo
+2026-07-03,Butter Naan,2,synthetic_demo
+2026-07-03,Masala Dosa,6,synthetic_demo
+2026-07-03,Idli,3,synthetic_demo
+2026-07-03,Gulab Jamun,6,synthetic_demo
+2026-07-03,Fresh Lime Juice,1,synthetic_demo
+2026-07-04,Chicken Biryani,3,synthetic_demo
+2026-07-04,Veg Biryani,6,synthetic_demo
+2026-07-04,Paneer Butter Masala,0,synthetic_demo
+2026-07-04,Butter Naan,6,synthetic_demo
+2026-07-04,Masala Dosa,4,synthetic_demo
+2026-07-04,Idli,5,synthetic_demo
+2026-07-04,Gulab Jamun,4,synthetic_demo
+2026-07-04,Fresh Lime Juice,4,synthetic_demo
+2026-07-05,Chicken Biryani,7,synthetic_demo
+2026-07-05,Veg Biryani,6,synthetic_demo
+2026-07-05,Paneer Butter Masala,4,synthetic_demo
+2026-07-05,Butter Naan,7,synthetic_demo
+2026-07-05,Masala Dosa,3,synthetic_demo
+2026-07-05,Idli,5,synthetic_demo
+2026-07-05,Gulab Jamun,3,synthetic_demo
+2026-07-05,Fresh Lime Juice,1,synthetic_demo
+2026-07-06,Chicken Biryani,4,synthetic_demo
+2026-07-06,Veg Biryani,2,synthetic_demo
+2026-07-06,Paneer Butter Masala,0,synthetic_demo
+2026-07-06,Butter Naan,0,synthetic_demo
+2026-07-06,Masala Dosa,0,synthetic_demo
+2026-07-06,Idli,3,synthetic_demo
+2026-07-06,Gulab Jamun,0,synthetic_demo
+2026-07-06,Fresh Lime Juice,3,synthetic_demo
+2026-07-07,Chicken Biryani,6,synthetic_demo
+2026-07-07,Veg Biryani,2,synthetic_demo
+2026-07-07,Paneer Butter Masala,0,synthetic_demo
+2026-07-07,Butter Naan,6,synthetic_demo
+2026-07-07,Masala Dosa,9,synthetic_demo
+2026-07-07,Idli,2,synthetic_demo
+2026-07-07,Gulab Jamun,6,synthetic_demo
+2026-07-07,Fresh Lime Juice,0,synthetic_demo
+2026-07-08,Chicken Biryani,5,synthetic_demo
+2026-07-08,Veg Biryani,8,synthetic_demo
+2026-07-08,Paneer Butter Masala,5,synthetic_demo
+2026-07-08,Butter Naan,0,synthetic_demo
+2026-07-08,Masala Dosa,6,synthetic_demo
+2026-07-08,Idli,3,synthetic_demo
+2026-07-08,Gulab Jamun,1,synthetic_demo
+2026-07-08,Fresh Lime Juice,3,synthetic_demo
+2026-07-09,Chicken Biryani,9,synthetic_demo
+2026-07-09,Veg Biryani,5,synthetic_demo
+2026-07-09,Paneer Butter Masala,7,synthetic_demo
+2026-07-09,Butter Naan,2,synthetic_demo
+2026-07-09,Masala Dosa,3,synthetic_demo
+2026-07-09,Idli,5,synthetic_demo
+2026-07-09,Gulab Jamun,4,synthetic_demo
+2026-07-09,Fresh Lime Juice,1,synthetic_demo
+2026-07-10,Chicken Biryani,3,synthetic_demo
+2026-07-10,Veg Biryani,0,synthetic_demo
+2026-07-10,Paneer Butter Masala,3,synthetic_demo
+2026-07-10,Butter Naan,5,synthetic_demo
+2026-07-10,Masala Dosa,1,synthetic_demo
+2026-07-10,Idli,7,synthetic_demo
+2026-07-10,Gulab Jamun,3,synthetic_demo
+2026-07-10,Fresh Lime Juice,2,synthetic_demo
+2026-07-11,Chicken Biryani,2,synthetic_demo
+2026-07-11,Veg Biryani,9,synthetic_demo
+2026-07-11,Paneer Butter Masala,8,synthetic_demo
+2026-07-11,Butter Naan,10,synthetic_demo
+2026-07-11,Masala Dosa,8,synthetic_demo
+2026-07-11,Idli,2,synthetic_demo
+2026-07-11,Gulab Jamun,2,synthetic_demo
+2026-07-11,Fresh Lime Juice,0,synthetic_demo
+2026-07-12,Chicken Biryani,0,synthetic_demo
+2026-07-12,Veg Biryani,0,synthetic_demo
+2026-07-12,Paneer Butter Masala,3,synthetic_demo
+2026-07-12,Butter Naan,1,synthetic_demo
+2026-07-12,Masala Dosa,0,synthetic_demo
+2026-07-12,Idli,5,synthetic_demo
+2026-07-12,Gulab Jamun,3,synthetic_demo
+2026-07-12,Fresh Lime Juice,5,synthetic_demo
+2026-07-13,Chicken Biryani,5,synthetic_demo
+2026-07-13,Veg Biryani,2,synthetic_demo
+2026-07-13,Paneer Butter Masala,2,synthetic_demo
+2026-07-13,Butter Naan,0,synthetic_demo
+2026-07-13,Masala Dosa,0,synthetic_demo
+2026-07-13,Idli,8,synthetic_demo
+2026-07-13,Gulab Jamun,4,synthetic_demo
+2026-07-13,Fresh Lime Juice,1,synthetic_demo
+2026-07-14,Chicken Biryani,1,synthetic_demo
+2026-07-14,Veg Biryani,3,synthetic_demo
+2026-07-14,Paneer Butter Masala,4,synthetic_demo
+2026-07-14,Butter Naan,2,synthetic_demo
+2026-07-14,Masala Dosa,0,synthetic_demo
+2026-07-14,Idli,0,synthetic_demo
+2026-07-14,Gulab Jamun,1,synthetic_demo
+2026-07-14,Fresh Lime Juice,6,synthetic_demo
+2026-07-15,Chicken Biryani,3,synthetic_demo
+2026-07-15,Veg Biryani,0,synthetic_demo
+2026-07-15,Paneer Butter Masala,0,synthetic_demo
+2026-07-15,Butter Naan,0,synthetic_demo
+2026-07-15,Masala Dosa,5,synthetic_demo
+2026-07-15,Idli,0,synthetic_demo
+2026-07-15,Gulab Jamun,1,synthetic_demo
+2026-07-15,Fresh Lime Juice,3,synthetic_demo
+2026-07-16,Chicken Biryani,6,synthetic_demo
+2026-07-16,Veg Biryani,2,synthetic_demo
+2026-07-16,Paneer Butter Masala,3,synthetic_demo
+2026-07-16,Butter Naan,8,synthetic_demo
+2026-07-16,Masala Dosa,5,synthetic_demo
+2026-07-16,Idli,1,synthetic_demo
+2026-07-16,Gulab Jamun,2,synthetic_demo
+2026-07-16,Fresh Lime Juice,3,synthetic_demo
+2026-07-17,Chicken Biryani,1,synthetic_demo
+2026-07-17,Veg Biryani,1,synthetic_demo
+2026-07-17,Paneer Butter Masala,4,synthetic_demo
+2026-07-17,Butter Naan,1,synthetic_demo
+2026-07-17,Masala Dosa,0,synthetic_demo
+2026-07-17,Idli,6,synthetic_demo
+2026-07-17,Gulab Jamun,0,synthetic_demo
+2026-07-17,Fresh Lime Juice,0,synthetic_demo
+2026-07-18,Chicken Biryani,6,synthetic_demo
+2026-07-18,Veg Biryani,8,synthetic_demo
+2026-07-18,Paneer Butter Masala,8,synthetic_demo
+2026-07-18,Butter Naan,9,synthetic_demo
+2026-07-18,Masala Dosa,2,synthetic_demo
+2026-07-18,Idli,6,synthetic_demo
+2026-07-18,Gulab Jamun,0,synthetic_demo
+2026-07-18,Fresh Lime Juice,5,synthetic_demo
+2026-07-19,Chicken Biryani,4,synthetic_demo
+2026-07-19,Veg Biryani,0,synthetic_demo
+2026-07-19,Paneer Butter Masala,7,synthetic_demo
+2026-07-19,Butter Naan,3,synthetic_demo
+2026-07-19,Masala Dosa,2,synthetic_demo
+2026-07-19,Idli,3,synthetic_demo
+2026-07-19,Gulab Jamun,0,synthetic_demo
+2026-07-19,Fresh Lime Juice,1,synthetic_demo
+2026-07-20,Chicken Biryani,4,synthetic_demo
+2026-07-20,Veg Biryani,7,synthetic_demo
+2026-07-20,Paneer Butter Masala,4,synthetic_demo
+2026-07-20,Butter Naan,2,synthetic_demo
+2026-07-20,Masala Dosa,2,synthetic_demo
+2026-07-20,Idli,0,synthetic_demo
+2026-07-20,Gulab Jamun,0,synthetic_demo
+2026-07-20,Fresh Lime Juice,4,synthetic_demo
+2026-07-21,Chicken Biryani,3,synthetic_demo
+2026-07-21,Veg Biryani,0,synthetic_demo
+2026-07-21,Paneer Butter Masala,3,synthetic_demo
+2026-07-21,Butter Naan,3,synthetic_demo
+2026-07-21,Masala Dosa,1,synthetic_demo
+2026-07-21,Idli,1,synthetic_demo
+2026-07-21,Gulab Jamun,2,synthetic_demo
+2026-07-21,Fresh Lime Juice,9,synthetic_demo
+2026-07-22,Chicken Biryani,3,synthetic_demo
+2026-07-22,Veg Biryani,2,synthetic_demo
+2026-07-22,Paneer Butter Masala,6,synthetic_demo
+2026-07-22,Butter Naan,2,synthetic_demo
+2026-07-22,Masala Dosa,2,synthetic_demo
+2026-07-22,Idli,7,synthetic_demo
+2026-07-22,Gulab Jamun,7,synthetic_demo
+2026-07-22,Fresh Lime Juice,7,synthetic_demo
+2026-07-23,Chicken Biryani,5,synthetic_demo
+2026-07-23,Veg Biryani,0,synthetic_demo
+2026-07-23,Paneer Butter Masala,3,synthetic_demo
+2026-07-23,Butter Naan,9,synthetic_demo
+2026-07-23,Masala Dosa,6,synthetic_demo
+2026-07-23,Idli,4,synthetic_demo
+2026-07-23,Gulab Jamun,3,synthetic_demo
+2026-07-23,Fresh Lime Juice,5,synthetic_demo
+2026-07-24,Chicken Biryani,2,synthetic_demo
+2026-07-24,Veg Biryani,12,synthetic_demo
+2026-07-24,Paneer Butter Masala,2,synthetic_demo
+2026-07-24,Butter Naan,6,synthetic_demo
+2026-07-24,Masala Dosa,0,synthetic_demo
+2026-07-24,Idli,2,synthetic_demo
+2026-07-24,Gulab Jamun,2,synthetic_demo
+2026-07-24,Fresh Lime Juice,11,synthetic_demo
+2026-07-25,Chicken Biryani,1,synthetic_demo
+2026-07-25,Veg Biryani,1,synthetic_demo
+2026-07-25,Paneer Butter Masala,1,synthetic_demo
+2026-07-25,Butter Naan,9,synthetic_demo
+2026-07-25,Masala Dosa,4,synthetic_demo
+2026-07-25,Idli,12,synthetic_demo
+2026-07-25,Gulab Jamun,1,synthetic_demo
+2026-07-25,Fresh Lime Juice,8,synthetic_demo
+2026-07-26,Chicken Biryani,2,synthetic_demo
+2026-07-26,Veg Biryani,5,synthetic_demo
+2026-07-26,Paneer Butter Masala,5,synthetic_demo
+2026-07-26,Butter Naan,0,synthetic_demo
+2026-07-26,Masala Dosa,1,synthetic_demo
+2026-07-26,Idli,1,synthetic_demo
+2026-07-26,Gulab Jamun,0,synthetic_demo
+2026-07-26,Fresh Lime Juice,0,synthetic_demo
+2026-07-27,Chicken Biryani,5,synthetic_demo
+2026-07-27,Veg Biryani,0,synthetic_demo
+2026-07-27,Paneer Butter Masala,3,synthetic_demo
+2026-07-27,Butter Naan,6,synthetic_demo
+2026-07-27,Masala Dosa,4,synthetic_demo
+2026-07-27,Idli,0,synthetic_demo
+2026-07-27,Gulab Jamun,4,synthetic_demo
+2026-07-27,Fresh Lime Juice,3,synthetic_demo
+2026-07-28,Chicken Biryani,0,synthetic_demo
+2026-07-28,Veg Biryani,6,synthetic_demo
+2026-07-28,Paneer Butter Masala,3,synthetic_demo
+2026-07-28,Butter Naan,6,synthetic_demo
+2026-07-28,Masala Dosa,4,synthetic_demo
+2026-07-28,Idli,1,synthetic_demo
+2026-07-28,Gulab Jamun,1,synthetic_demo
+2026-07-28,Fresh Lime Juice,3,synthetic_demo
+2026-07-29,Chicken Biryani,0,synthetic_demo
+2026-07-29,Veg Biryani,4,synthetic_demo
+2026-07-29,Paneer Butter Masala,0,synthetic_demo
+2026-07-29,Butter Naan,3,synthetic_demo
+2026-07-29,Masala Dosa,3,synthetic_demo
+2026-07-29,Idli,0,synthetic_demo
+2026-07-29,Gulab Jamun,3,synthetic_demo
+2026-07-29,Fresh Lime Juice,5,synthetic_demo
+2026-07-30,Chicken Biryani,2,synthetic_demo
+2026-07-30,Veg Biryani,0,synthetic_demo
+2026-07-30,Paneer Butter Masala,0,synthetic_demo
+2026-07-30,Butter Naan,2,synthetic_demo
+2026-07-30,Masala Dosa,0,synthetic_demo
+2026-07-30,Idli,0,synthetic_demo
+2026-07-30,Gulab Jamun,1,synthetic_demo
+2026-07-30,Fresh Lime Juice,4,synthetic_demo
+2026-07-31,Chicken Biryani,3,synthetic_demo
+2026-07-31,Veg Biryani,0,synthetic_demo
+2026-07-31,Paneer Butter Masala,7,synthetic_demo
+2026-07-31,Butter Naan,8,synthetic_demo
+2026-07-31,Masala Dosa,2,synthetic_demo
+2026-07-31,Idli,4,synthetic_demo
+2026-07-31,Gulab Jamun,1,synthetic_demo
+2026-07-31,Fresh Lime Juice,5,synthetic_demo
+2026-08-01,Chicken Biryani,3,synthetic_demo
+2026-08-01,Veg Biryani,2,synthetic_demo
+2026-08-01,Paneer Butter Masala,6,synthetic_demo
+2026-08-01,Butter Naan,4,synthetic_demo
+2026-08-01,Masala Dosa,0,synthetic_demo
+2026-08-01,Idli,4,synthetic_demo
+2026-08-01,Gulab Jamun,6,synthetic_demo
+2026-08-01,Fresh Lime Juice,4,synthetic_demo
+2026-08-02,Chicken Biryani,3,synthetic_demo
+2026-08-02,Veg Biryani,4,synthetic_demo
+2026-08-02,Paneer Butter Masala,3,synthetic_demo
+2026-08-02,Butter Naan,2,synthetic_demo
+2026-08-02,Masala Dosa,9,synthetic_demo
+2026-08-02,Idli,1,synthetic_demo
+2026-08-02,Gulab Jamun,0,synthetic_demo
+2026-08-02,Fresh Lime Juice,3,synthetic_demo
+2026-08-03,Chicken Biryani,0,synthetic_demo
+2026-08-03,Veg Biryani,1,synthetic_demo
+2026-08-03,Paneer Butter Masala,2,synthetic_demo
+2026-08-03,Butter Naan,0,synthetic_demo
+2026-08-03,Masala Dosa,1,synthetic_demo
+2026-08-03,Idli,6,synthetic_demo
+2026-08-03,Gulab Jamun,0,synthetic_demo
+2026-08-03,Fresh Lime Juice,4,synthetic_demo
+2026-08-04,Chicken Biryani,0,synthetic_demo
+2026-08-04,Veg Biryani,2,synthetic_demo
+2026-08-04,Paneer Butter Masala,3,synthetic_demo
+2026-08-04,Butter Naan,10,synthetic_demo
+2026-08-04,Masala Dosa,9,synthetic_demo
+2026-08-04,Idli,6,synthetic_demo
+2026-08-04,Gulab Jamun,10,synthetic_demo
+2026-08-04,Fresh Lime Juice,8,synthetic_demo
+2026-08-05,Chicken Biryani,4,synthetic_demo
+2026-08-05,Veg Biryani,8,synthetic_demo
+2026-08-05,Paneer Butter Masala,2,synthetic_demo
+2026-08-05,Butter Naan,4,synthetic_demo
+2026-08-05,Masala Dosa,3,synthetic_demo
+2026-08-05,Idli,9,synthetic_demo
+2026-08-05,Gulab Jamun,6,synthetic_demo
+2026-08-05,Fresh Lime Juice,1,synthetic_demo
+2026-08-06,Chicken Biryani,0,synthetic_demo
+2026-08-06,Veg Biryani,0,synthetic_demo
+2026-08-06,Paneer Butter Masala,2,synthetic_demo
+2026-08-06,Butter Naan,3,synthetic_demo
+2026-08-06,Masala Dosa,0,synthetic_demo
+2026-08-06,Idli,1,synthetic_demo
+2026-08-06,Gulab Jamun,0,synthetic_demo
+2026-08-06,Fresh Lime Juice,0,synthetic_demo
+2026-08-07,Chicken Biryani,6,synthetic_demo
+2026-08-07,Veg Biryani,0,synthetic_demo
+2026-08-07,Paneer Butter Masala,0,synthetic_demo
+2026-08-07,Butter Naan,3,synthetic_demo
+2026-08-07,Masala Dosa,2,synthetic_demo
+2026-08-07,Idli,1,synthetic_demo
+2026-08-07,Gulab Jamun,0,synthetic_demo
+2026-08-07,Fresh Lime Juice,2,synthetic_demo
+2026-08-08,Chicken Biryani,3,synthetic_demo
+2026-08-08,Veg Biryani,0,synthetic_demo
+2026-08-08,Paneer Butter Masala,2,synthetic_demo
+2026-08-08,Butter Naan,0,synthetic_demo
+2026-08-08,Masala Dosa,3,synthetic_demo
+2026-08-08,Idli,3,synthetic_demo
+2026-08-08,Gulab Jamun,2,synthetic_demo
+2026-08-08,Fresh Lime Juice,1,synthetic_demo
+2026-08-09,Chicken Biryani,0,synthetic_demo
+2026-08-09,Veg Biryani,7,synthetic_demo
+2026-08-09,Paneer Butter Masala,4,synthetic_demo
+2026-08-09,Butter Naan,7,synthetic_demo
+2026-08-09,Masala Dosa,5,synthetic_demo
+2026-08-09,Idli,2,synthetic_demo
+2026-08-09,Gulab Jamun,4,synthetic_demo
+2026-08-09,Fresh Lime Juice,0,synthetic_demo
+2026-08-10,Chicken Biryani,1,synthetic_demo
+2026-08-10,Veg Biryani,0,synthetic_demo
+2026-08-10,Paneer Butter Masala,4,synthetic_demo
+2026-08-10,Butter Naan,4,synthetic_demo
+2026-08-10,Masala Dosa,5,synthetic_demo
+2026-08-10,Idli,6,synthetic_demo
+2026-08-10,Gulab Jamun,1,synthetic_demo
+2026-08-10,Fresh Lime Juice,5,synthetic_demo
+2026-08-11,Chicken Biryani,2,synthetic_demo
+2026-08-11,Veg Biryani,1,synthetic_demo
+2026-08-11,Paneer Butter Masala,4,synthetic_demo
+2026-08-11,Butter Naan,3,synthetic_demo
+2026-08-11,Masala Dosa,0,synthetic_demo
+2026-08-11,Idli,3,synthetic_demo
+2026-08-11,Gulab Jamun,9,synthetic_demo
+2026-08-11,Fresh Lime Juice,1,synthetic_demo
+2026-08-12,Chicken Biryani,0,synthetic_demo
+2026-08-12,Veg Biryani,0,synthetic_demo
+2026-08-12,Paneer Butter Masala,0,synthetic_demo
+2026-08-12,Butter Naan,3,synthetic_demo
+2026-08-12,Masala Dosa,0,synthetic_demo
+2026-08-12,Idli,7,synthetic_demo
+2026-08-12,Gulab Jamun,11,synthetic_demo
+2026-08-12,Fresh Lime Juice,1,synthetic_demo
+2026-08-13,Chicken Biryani,5,synthetic_demo
+2026-08-13,Veg Biryani,6,synthetic_demo
+2026-08-13,Paneer Butter Masala,1,synthetic_demo
+2026-08-13,Butter Naan,3,synthetic_demo
+2026-08-13,Masala Dosa,4,synthetic_demo
+2026-08-13,Idli,6,synthetic_demo
+2026-08-13,Gulab Jamun,3,synthetic_demo
+2026-08-13,Fresh Lime Juice,6,synthetic_demo
+2026-08-14,Chicken Biryani,2,synthetic_demo
+2026-08-14,Veg Biryani,4,synthetic_demo
+2026-08-14,Paneer Butter Masala,1,synthetic_demo
+2026-08-14,Butter Naan,2,synthetic_demo
+2026-08-14,Masala Dosa,0,synthetic_demo
+2026-08-14,Idli,6,synthetic_demo
+2026-08-14,Gulab Jamun,2,synthetic_demo
+2026-08-14,Fresh Lime Juice,2,synthetic_demo
+2026-08-15,Chicken Biryani,4,synthetic_demo
+2026-08-15,Veg Biryani,3,synthetic_demo
+2026-08-15,Paneer Butter Masala,0,synthetic_demo
+2026-08-15,Butter Naan,3,synthetic_demo
+2026-08-15,Masala Dosa,5,synthetic_demo
+2026-08-15,Idli,8,synthetic_demo
+2026-08-15,Gulab Jamun,2,synthetic_demo
+2026-08-15,Fresh Lime Juice,3,synthetic_demo
+2026-08-16,Chicken Biryani,4,synthetic_demo
+2026-08-16,Veg Biryani,0,synthetic_demo
+2026-08-16,Paneer Butter Masala,2,synthetic_demo
+2026-08-16,Butter Naan,1,synthetic_demo
+2026-08-16,Masala Dosa,5,synthetic_demo
+2026-08-16,Idli,0,synthetic_demo
+2026-08-16,Gulab Jamun,2,synthetic_demo
+2026-08-16,Fresh Lime Juice,0,synthetic_demo
+2026-08-17,Chicken Biryani,1,synthetic_demo
+2026-08-17,Veg Biryani,4,synthetic_demo
+2026-08-17,Paneer Butter Masala,3,synthetic_demo
+2026-08-17,Butter Naan,0,synthetic_demo
+2026-08-17,Masala Dosa,4,synthetic_demo
+2026-08-17,Idli,4,synthetic_demo
+2026-08-17,Gulab Jamun,2,synthetic_demo
+2026-08-17,Fresh Lime Juice,3,synthetic_demo
+2026-08-18,Chicken Biryani,1,synthetic_demo
+2026-08-18,Veg Biryani,4,synthetic_demo
+2026-08-18,Paneer Butter Masala,0,synthetic_demo
+2026-08-18,Butter Naan,6,synthetic_demo
+2026-08-18,Masala Dosa,5,synthetic_demo
+2026-08-18,Idli,8,synthetic_demo
+2026-08-18,Gulab Jamun,7,synthetic_demo
+2026-08-18,Fresh Lime Juice,0,synthetic_demo
+2026-08-19,Chicken Biryani,2,synthetic_demo
+2026-08-19,Veg Biryani,4,synthetic_demo
+2026-08-19,Paneer Butter Masala,3,synthetic_demo
+2026-08-19,Butter Naan,0,synthetic_demo
+2026-08-19,Masala Dosa,0,synthetic_demo
+2026-08-19,Idli,0,synthetic_demo
+2026-08-19,Gulab Jamun,2,synthetic_demo
+2026-08-19,Fresh Lime Juice,0,synthetic_demo
+2026-08-20,Chicken Biryani,4,synthetic_demo
+2026-08-20,Veg Biryani,2,synthetic_demo
+2026-08-20,Paneer Butter Masala,5,synthetic_demo
+2026-08-20,Butter Naan,3,synthetic_demo
+2026-08-20,Masala Dosa,4,synthetic_demo
+2026-08-20,Idli,7,synthetic_demo
+2026-08-20,Gulab Jamun,5,synthetic_demo
+2026-08-20,Fresh Lime Juice,1,synthetic_demo
+2026-08-21,Chicken Biryani,0,synthetic_demo
+2026-08-21,Veg Biryani,4,synthetic_demo
+2026-08-21,Paneer Butter Masala,4,synthetic_demo
+2026-08-21,Butter Naan,3,synthetic_demo
+2026-08-21,Masala Dosa,3,synthetic_demo
+2026-08-21,Idli,3,synthetic_demo
+2026-08-21,Gulab Jamun,3,synthetic_demo
+2026-08-21,Fresh Lime Juice,9,synthetic_demo
+2026-08-22,Chicken Biryani,7,synthetic_demo
+2026-08-22,Veg Biryani,4,synthetic_demo
+2026-08-22,Paneer Butter Masala,5,synthetic_demo
+2026-08-22,Butter Naan,5,synthetic_demo
+2026-08-22,Masala Dosa,3,synthetic_demo
+2026-08-22,Idli,2,synthetic_demo
+2026-08-22,Gulab Jamun,2,synthetic_demo
+2026-08-22,Fresh Lime Juice,3,synthetic_demo
+2026-08-23,Chicken Biryani,3,synthetic_demo
+2026-08-23,Veg Biryani,7,synthetic_demo
+2026-08-23,Paneer Butter Masala,2,synthetic_demo
+2026-08-23,Butter Naan,0,synthetic_demo
+2026-08-23,Masala Dosa,7,synthetic_demo
+2026-08-23,Idli,0,synthetic_demo
+2026-08-23,Gulab Jamun,2,synthetic_demo
+2026-08-23,Fresh Lime Juice,4,synthetic_demo
+2026-08-24,Chicken Biryani,3,synthetic_demo
+2026-08-24,Veg Biryani,5,synthetic_demo
+2026-08-24,Paneer Butter Masala,1,synthetic_demo
+2026-08-24,Butter Naan,6,synthetic_demo
+2026-08-24,Masala Dosa,2,synthetic_demo
+2026-08-24,Idli,2,synthetic_demo
+2026-08-24,Gulab Jamun,0,synthetic_demo
+2026-08-24,Fresh Lime Juice,4,synthetic_demo
+2026-08-25,Chicken Biryani,2,synthetic_demo
+2026-08-25,Veg Biryani,2,synthetic_demo
+2026-08-25,Paneer Butter Masala,4,synthetic_demo
+2026-08-25,Butter Naan,2,synthetic_demo
+2026-08-25,Masala Dosa,1,synthetic_demo
+2026-08-25,Idli,0,synthetic_demo
+2026-08-25,Gulab Jamun,5,synthetic_demo
+2026-08-25,Fresh Lime Juice,3,synthetic_demo
+2026-08-26,Chicken Biryani,1,synthetic_demo
+2026-08-26,Veg Biryani,4,synthetic_demo
+2026-08-26,Paneer Butter Masala,1,synthetic_demo
+2026-08-26,Butter Naan,4,synthetic_demo
+2026-08-26,Masala Dosa,1,synthetic_demo
+2026-08-26,Idli,2,synthetic_demo
+2026-08-26,Gulab Jamun,4,synthetic_demo
+2026-08-26,Fresh Lime Juice,4,synthetic_demo
+2026-08-27,Chicken Biryani,2,synthetic_demo
+2026-08-27,Veg Biryani,3,synthetic_demo
+2026-08-27,Paneer Butter Masala,4,synthetic_demo
+2026-08-27,Butter Naan,1,synthetic_demo
+2026-08-27,Masala Dosa,2,synthetic_demo
+2026-08-27,Idli,0,synthetic_demo
+2026-08-27,Gulab Jamun,0,synthetic_demo
+2026-08-27,Fresh Lime Juice,0,synthetic_demo
+2026-08-28,Chicken Biryani,1,synthetic_demo
+2026-08-28,Veg Biryani,6,synthetic_demo
+2026-08-28,Paneer Butter Masala,6,synthetic_demo
+2026-08-28,Butter Naan,3,synthetic_demo
+2026-08-28,Masala Dosa,7,synthetic_demo
+2026-08-28,Idli,5,synthetic_demo
+2026-08-28,Gulab Jamun,2,synthetic_demo
+2026-08-28,Fresh Lime Juice,7,synthetic_demo
+2026-08-29,Chicken Biryani,7,synthetic_demo
+2026-08-29,Veg Biryani,2,synthetic_demo
+2026-08-29,Paneer Butter Masala,0,synthetic_demo
+2026-08-29,Butter Naan,7,synthetic_demo
+2026-08-29,Masala Dosa,6,synthetic_demo
+2026-08-29,Idli,2,synthetic_demo
+2026-08-29,Gulab Jamun,5,synthetic_demo
+2026-08-29,Fresh Lime Juice,3,synthetic_demo
+2026-08-30,Chicken Biryani,2,synthetic_demo
+2026-08-30,Veg Biryani,0,synthetic_demo
+2026-08-30,Paneer Butter Masala,3,synthetic_demo
+2026-08-30,Butter Naan,2,synthetic_demo
+2026-08-30,Masala Dosa,3,synthetic_demo
+2026-08-30,Idli,2,synthetic_demo
+2026-08-30,Gulab Jamun,2,synthetic_demo
+2026-08-30,Fresh Lime Juice,0,synthetic_demo
+2026-08-31,Chicken Biryani,1,synthetic_demo
+2026-08-31,Veg Biryani,2,synthetic_demo
+2026-08-31,Paneer Butter Masala,6,synthetic_demo
+2026-08-31,Butter Naan,2,synthetic_demo
+2026-08-31,Masala Dosa,4,synthetic_demo
+2026-08-31,Idli,5,synthetic_demo
+2026-08-31,Gulab Jamun,0,synthetic_demo
+2026-08-31,Fresh Lime Juice,0,synthetic_demo
+2026-09-01,Chicken Biryani,0,synthetic_demo
+2026-09-01,Veg Biryani,3,synthetic_demo
+2026-09-01,Paneer Butter Masala,2,synthetic_demo
+2026-09-01,Butter Naan,4,synthetic_demo
+2026-09-01,Masala Dosa,8,synthetic_demo
+2026-09-01,Idli,5,synthetic_demo
+2026-09-01,Gulab Jamun,2,synthetic_demo
+2026-09-01,Fresh Lime Juice,7,synthetic_demo
+2026-09-02,Chicken Biryani,2,synthetic_demo
+2026-09-02,Veg Biryani,3,synthetic_demo
+2026-09-02,Paneer Butter Masala,0,synthetic_demo
+2026-09-02,Butter Naan,1,synthetic_demo
+2026-09-02,Masala Dosa,0,synthetic_demo
+2026-09-02,Idli,3,synthetic_demo
+2026-09-02,Gulab Jamun,0,synthetic_demo
+2026-09-02,Fresh Lime Juice,3,synthetic_demo
+2026-09-03,Chicken Biryani,3,synthetic_demo
+2026-09-03,Veg Biryani,6,synthetic_demo
+2026-09-03,Paneer Butter Masala,0,synthetic_demo
+2026-09-03,Butter Naan,0,synthetic_demo
+2026-09-03,Masala Dosa,5,synthetic_demo
+2026-09-03,Idli,0,synthetic_demo
+2026-09-03,Gulab Jamun,7,synthetic_demo
+2026-09-03,Fresh Lime Juice,7,synthetic_demo
+2026-09-04,Chicken Biryani,2,synthetic_demo
+2026-09-04,Veg Biryani,5,synthetic_demo
+2026-09-04,Paneer Butter Masala,13,synthetic_demo
+2026-09-04,Butter Naan,1,synthetic_demo
+2026-09-04,Masala Dosa,5,synthetic_demo
+2026-09-04,Idli,5,synthetic_demo
+2026-09-04,Gulab Jamun,4,synthetic_demo
+2026-09-04,Fresh Lime Juice,1,synthetic_demo
+2026-09-05,Chicken Biryani,3,synthetic_demo
+2026-09-05,Veg Biryani,9,synthetic_demo
+2026-09-05,Paneer Butter Masala,10,synthetic_demo
+2026-09-05,Butter Naan,0,synthetic_demo
+2026-09-05,Masala Dosa,5,synthetic_demo
+2026-09-05,Idli,4,synthetic_demo
+2026-09-05,Gulab Jamun,3,synthetic_demo
+2026-09-05,Fresh Lime Juice,6,synthetic_demo
+2026-09-06,Chicken Biryani,3,synthetic_demo
+2026-09-06,Veg Biryani,1,synthetic_demo
+2026-09-06,Paneer Butter Masala,0,synthetic_demo
+2026-09-06,Butter Naan,3,synthetic_demo
+2026-09-06,Masala Dosa,4,synthetic_demo
+2026-09-06,Idli,7,synthetic_demo
+2026-09-06,Gulab Jamun,5,synthetic_demo
+2026-09-06,Fresh Lime Juice,0,synthetic_demo
+2026-09-07,Chicken Biryani,0,synthetic_demo
+2026-09-07,Veg Biryani,5,synthetic_demo
+2026-09-07,Paneer Butter Masala,3,synthetic_demo
+2026-09-07,Butter Naan,0,synthetic_demo
+2026-09-07,Masala Dosa,0,synthetic_demo
+2026-09-07,Idli,2,synthetic_demo
+2026-09-07,Gulab Jamun,5,synthetic_demo
+2026-09-07,Fresh Lime Juice,3,synthetic_demo
+2026-09-08,Chicken Biryani,0,synthetic_demo
+2026-09-08,Veg Biryani,0,synthetic_demo
+2026-09-08,Paneer Butter Masala,0,synthetic_demo
+2026-09-08,Butter Naan,1,synthetic_demo
+2026-09-08,Masala Dosa,0,synthetic_demo
+2026-09-08,Idli,0,synthetic_demo
+2026-09-08,Gulab Jamun,0,synthetic_demo
+2026-09-08,Fresh Lime Juice,0,synthetic_demo
+2026-09-09,Chicken Biryani,0,synthetic_demo
+2026-09-09,Veg Biryani,8,synthetic_demo
+2026-09-09,Paneer Butter Masala,0,synthetic_demo
+2026-09-09,Butter Naan,1,synthetic_demo
+2026-09-09,Masala Dosa,0,synthetic_demo
+2026-09-09,Idli,8,synthetic_demo
+2026-09-09,Gulab Jamun,5,synthetic_demo
+2026-09-09,Fresh Lime Juice,2,synthetic_demo
+2026-09-10,Chicken Biryani,3,synthetic_demo
+2026-09-10,Veg Biryani,5,synthetic_demo
+2026-09-10,Paneer Butter Masala,0,synthetic_demo
+2026-09-10,Butter Naan,4,synthetic_demo
+2026-09-10,Masala Dosa,0,synthetic_demo
+2026-09-10,Idli,3,synthetic_demo
+2026-09-10,Gulab Jamun,3,synthetic_demo
+2026-09-10,Fresh Lime Juice,4,synthetic_demo
+2026-09-11,Chicken Biryani,1,synthetic_demo
+2026-09-11,Veg Biryani,3,synthetic_demo
+2026-09-11,Paneer Butter Masala,5,synthetic_demo
+2026-09-11,Butter Naan,0,synthetic_demo
+2026-09-11,Masala Dosa,4,synthetic_demo
+2026-09-11,Idli,3,synthetic_demo
+2026-09-11,Gulab Jamun,3,synthetic_demo
+2026-09-11,Fresh Lime Juice,0,synthetic_demo
+2026-09-12,Chicken Biryani,5,synthetic_demo
+2026-09-12,Veg Biryani,9,synthetic_demo
+2026-09-12,Paneer Butter Masala,8,synthetic_demo
+2026-09-12,Butter Naan,4,synthetic_demo
+2026-09-12,Masala Dosa,4,synthetic_demo
+2026-09-12,Idli,11,synthetic_demo
+2026-09-12,Gulab Jamun,5,synthetic_demo
+2026-09-12,Fresh Lime Juice,1,synthetic_demo
+2026-09-13,Chicken Biryani,0,synthetic_demo
+2026-09-13,Veg Biryani,0,synthetic_demo
+2026-09-13,Paneer Butter Masala,2,synthetic_demo
+2026-09-13,Butter Naan,0,synthetic_demo
+2026-09-13,Masala Dosa,0,synthetic_demo
+2026-09-13,Idli,1,synthetic_demo
+2026-09-13,Gulab Jamun,1,synthetic_demo
+2026-09-13,Fresh Lime Juice,2,synthetic_demo
+2026-09-14,Chicken Biryani,4,synthetic_demo
+2026-09-14,Veg Biryani,7,synthetic_demo
+2026-09-14,Paneer Butter Masala,5,synthetic_demo
+2026-09-14,Butter Naan,7,synthetic_demo
+2026-09-14,Masala Dosa,10,synthetic_demo
+2026-09-14,Idli,5,synthetic_demo
+2026-09-14,Gulab Jamun,0,synthetic_demo
+2026-09-14,Fresh Lime Juice,2,synthetic_demo
+2026-09-15,Chicken Biryani,1,synthetic_demo
+2026-09-15,Veg Biryani,0,synthetic_demo
+2026-09-15,Paneer Butter Masala,5,synthetic_demo
+2026-09-15,Butter Naan,2,synthetic_demo
+2026-09-15,Masala Dosa,3,synthetic_demo
+2026-09-15,Idli,4,synthetic_demo
+2026-09-15,Gulab Jamun,4,synthetic_demo
+2026-09-15,Fresh Lime Juice,10,synthetic_demo
+2026-09-16,Chicken Biryani,1,synthetic_demo
+2026-09-16,Veg Biryani,0,synthetic_demo
+2026-09-16,Paneer Butter Masala,3,synthetic_demo
+2026-09-16,Butter Naan,1,synthetic_demo
+2026-09-16,Masala Dosa,1,synthetic_demo
+2026-09-16,Idli,4,synthetic_demo
+2026-09-16,Gulab Jamun,4,synthetic_demo
+2026-09-16,Fresh Lime Juice,5,synthetic_demo
+2026-09-17,Chicken Biryani,3,synthetic_demo
+2026-09-17,Veg Biryani,7,synthetic_demo
+2026-09-17,Paneer Butter Masala,5,synthetic_demo
+2026-09-17,Butter Naan,4,synthetic_demo
+2026-09-17,Masala Dosa,0,synthetic_demo
+2026-09-17,Idli,4,synthetic_demo
+2026-09-17,Gulab Jamun,2,synthetic_demo
+2026-09-17,Fresh Lime Juice,3,synthetic_demo
+2026-09-18,Chicken Biryani,0,synthetic_demo
+2026-09-18,Veg Biryani,1,synthetic_demo
+2026-09-18,Paneer Butter Masala,0,synthetic_demo
+2026-09-18,Butter Naan,5,synthetic_demo
+2026-09-18,Masala Dosa,4,synthetic_demo
+2026-09-18,Idli,0,synthetic_demo
+2026-09-18,Gulab Jamun,6,synthetic_demo
+2026-09-18,Fresh Lime Juice,0,synthetic_demo
+2026-09-19,Chicken Biryani,2,synthetic_demo
+2026-09-19,Veg Biryani,1,synthetic_demo
+2026-09-19,Paneer Butter Masala,4,synthetic_demo
+2026-09-19,Butter Naan,0,synthetic_demo
+2026-09-19,Masala Dosa,3,synthetic_demo
+2026-09-19,Idli,4,synthetic_demo
+2026-09-19,Gulab Jamun,3,synthetic_demo
+2026-09-19,Fresh Lime Juice,0,synthetic_demo
+2026-09-20,Chicken Biryani,1,synthetic_demo
+2026-09-20,Veg Biryani,8,synthetic_demo
+2026-09-20,Paneer Butter Masala,7,synthetic_demo
+2026-09-20,Butter Naan,0,synthetic_demo
+2026-09-20,Masala Dosa,2,synthetic_demo
+2026-09-20,Idli,1,synthetic_demo
+2026-09-20,Gulab Jamun,3,synthetic_demo
+2026-09-20,Fresh Lime Juice,4,synthetic_demo
+2026-09-21,Chicken Biryani,0,synthetic_demo
+2026-09-21,Veg Biryani,0,synthetic_demo
+2026-09-21,Paneer Butter Masala,0,synthetic_demo
+2026-09-21,Butter Naan,1,synthetic_demo
+2026-09-21,Masala Dosa,1,synthetic_demo
+2026-09-21,Idli,2,synthetic_demo
+2026-09-21,Gulab Jamun,0,synthetic_demo
+2026-09-21,Fresh Lime Juice,3,synthetic_demo
+2026-09-22,Chicken Biryani,0,synthetic_demo
+2026-09-22,Veg Biryani,5,synthetic_demo
+2026-09-22,Paneer Butter Masala,2,synthetic_demo
+2026-09-22,Butter Naan,4,synthetic_demo
+2026-09-22,Masala Dosa,3,synthetic_demo
+2026-09-22,Idli,0,synthetic_demo
+2026-09-22,Gulab Jamun,0,synthetic_demo
+2026-09-22,Fresh Lime Juice,4,synthetic_demo
+2026-09-23,Chicken Biryani,15,synthetic_demo
+2026-09-23,Veg Biryani,3,synthetic_demo
+2026-09-23,Paneer Butter Masala,0,synthetic_demo
+2026-09-23,Butter Naan,0,synthetic_demo
+2026-09-23,Masala Dosa,3,synthetic_demo
+2026-09-23,Idli,4,synthetic_demo
+2026-09-23,Gulab Jamun,3,synthetic_demo
+2026-09-23,Fresh Lime Juice,6,synthetic_demo
+2026-09-24,Chicken Biryani,5,synthetic_demo
+2026-09-24,Veg Biryani,2,synthetic_demo
+2026-09-24,Paneer Butter Masala,2,synthetic_demo
+2026-09-24,Butter Naan,5,synthetic_demo
+2026-09-24,Masala Dosa,3,synthetic_demo
+2026-09-24,Idli,1,synthetic_demo
+2026-09-24,Gulab Jamun,0,synthetic_demo
+2026-09-24,Fresh Lime Juice,0,synthetic_demo
+2026-09-25,Chicken Biryani,0,synthetic_demo
+2026-09-25,Veg Biryani,1,synthetic_demo
+2026-09-25,Paneer Butter Masala,1,synthetic_demo
+2026-09-25,Butter Naan,6,synthetic_demo
+2026-09-25,Masala Dosa,3,synthetic_demo
+2026-09-25,Idli,0,synthetic_demo
+2026-09-25,Gulab Jamun,0,synthetic_demo
+2026-09-25,Fresh Lime Juice,3,synthetic_demo
+2026-09-26,Chicken Biryani,2,synthetic_demo
+2026-09-26,Veg Biryani,6,synthetic_demo
+2026-09-26,Paneer Butter Masala,1,synthetic_demo
+2026-09-26,Butter Naan,11,synthetic_demo
+2026-09-26,Masala Dosa,3,synthetic_demo
+2026-09-26,Idli,5,synthetic_demo
+2026-09-26,Gulab Jamun,5,synthetic_demo
+2026-09-26,Fresh Lime Juice,4,synthetic_demo
+2026-09-27,Chicken Biryani,0,synthetic_demo
+2026-09-27,Veg Biryani,5,synthetic_demo
+2026-09-27,Paneer Butter Masala,4,synthetic_demo
+2026-09-27,Butter Naan,0,synthetic_demo
+2026-09-27,Masala Dosa,6,synthetic_demo
+2026-09-27,Idli,5,synthetic_demo
+2026-09-27,Gulab Jamun,0,synthetic_demo
+2026-09-27,Fresh Lime Juice,0,synthetic_demo
+2026-09-28,Chicken Biryani,0,synthetic_demo
+2026-09-28,Veg Biryani,3,synthetic_demo
+2026-09-28,Paneer Butter Masala,0,synthetic_demo
+2026-09-28,Butter Naan,1,synthetic_demo
+2026-09-28,Masala Dosa,0,synthetic_demo
+2026-09-28,Idli,4,synthetic_demo
+2026-09-28,Gulab Jamun,5,synthetic_demo
+2026-09-28,Fresh Lime Juice,0,synthetic_demo
+2026-09-29,Chicken Biryani,7,synthetic_demo
+2026-09-29,Veg Biryani,0,synthetic_demo
+2026-09-29,Paneer Butter Masala,4,synthetic_demo
+2026-09-29,Butter Naan,0,synthetic_demo
+2026-09-29,Masala Dosa,3,synthetic_demo
+2026-09-29,Idli,0,synthetic_demo
+2026-09-29,Gulab Jamun,0,synthetic_demo
+2026-09-29,Fresh Lime Juice,0,synthetic_demo
+2026-09-30,Chicken Biryani,0,synthetic_demo
+2026-09-30,Veg Biryani,0,synthetic_demo
+2026-09-30,Paneer Butter Masala,7,synthetic_demo
+2026-09-30,Butter Naan,3,synthetic_demo
+2026-09-30,Masala Dosa,4,synthetic_demo
+2026-09-30,Idli,6,synthetic_demo
+2026-09-30,Gulab Jamun,3,synthetic_demo
+2026-09-30,Fresh Lime Juice,0,synthetic_demo
+2026-10-01,Chicken Biryani,3,synthetic_demo
+2026-10-01,Veg Biryani,1,synthetic_demo
+2026-10-01,Paneer Butter Masala,2,synthetic_demo
+2026-10-01,Butter Naan,0,synthetic_demo
+2026-10-01,Masala Dosa,1,synthetic_demo
+2026-10-01,Idli,0,synthetic_demo
+2026-10-01,Gulab Jamun,0,synthetic_demo
+2026-10-01,Fresh Lime Juice,0,synthetic_demo
+2026-10-02,Chicken Biryani,0,synthetic_demo
+2026-10-02,Veg Biryani,12,synthetic_demo
+2026-10-02,Paneer Butter Masala,1,synthetic_demo
+2026-10-02,Butter Naan,9,synthetic_demo
+2026-10-02,Masala Dosa,4,synthetic_demo
+2026-10-02,Idli,7,synthetic_demo
+2026-10-02,Gulab Jamun,8,synthetic_demo
+2026-10-02,Fresh Lime Juice,3,synthetic_demo
+2026-10-03,Chicken Biryani,7,synthetic_demo
+2026-10-03,Veg Biryani,5,synthetic_demo
+2026-10-03,Paneer Butter Masala,0,synthetic_demo
+2026-10-03,Butter Naan,0,synthetic_demo
+2026-10-03,Masala Dosa,3,synthetic_demo
+2026-10-03,Idli,7,synthetic_demo
+2026-10-03,Gulab Jamun,2,synthetic_demo
+2026-10-03,Fresh Lime Juice,3,synthetic_demo
+2026-10-04,Chicken Biryani,7,synthetic_demo
+2026-10-04,Veg Biryani,6,synthetic_demo
+2026-10-04,Paneer Butter Masala,5,synthetic_demo
+2026-10-04,Butter Naan,3,synthetic_demo
+2026-10-04,Masala Dosa,0,synthetic_demo
+2026-10-04,Idli,3,synthetic_demo
+2026-10-04,Gulab Jamun,0,synthetic_demo
+2026-10-04,Fresh Lime Juice,1,synthetic_demo
+2026-10-05,Chicken Biryani,6,synthetic_demo
+2026-10-05,Veg Biryani,5,synthetic_demo
+2026-10-05,Paneer Butter Masala,4,synthetic_demo
+2026-10-05,Butter Naan,13,synthetic_demo
+2026-10-05,Masala Dosa,5,synthetic_demo
+2026-10-05,Idli,10,synthetic_demo
+2026-10-05,Gulab Jamun,0,synthetic_demo
+2026-10-05,Fresh Lime Juice,0,synthetic_demo
+2026-10-06,Chicken Biryani,3,synthetic_demo
+2026-10-06,Veg Biryani,8,synthetic_demo
+2026-10-06,Paneer Butter Masala,6,synthetic_demo
+2026-10-06,Butter Naan,7,synthetic_demo
+2026-10-06,Masala Dosa,3,synthetic_demo
+2026-10-06,Idli,3,synthetic_demo
+2026-10-06,Gulab Jamun,0,synthetic_demo
+2026-10-06,Fresh Lime Juice,5,synthetic_demo
+2026-10-07,Chicken Biryani,0,synthetic_demo
+2026-10-07,Veg Biryani,0,synthetic_demo
+2026-10-07,Paneer Butter Masala,3,synthetic_demo
+2026-10-07,Butter Naan,0,synthetic_demo
+2026-10-07,Masala Dosa,4,synthetic_demo
+2026-10-07,Idli,3,synthetic_demo
+2026-10-07,Gulab Jamun,5,synthetic_demo
+2026-10-07,Fresh Lime Juice,3,synthetic_demo
+2026-10-08,Chicken Biryani,2,synthetic_demo
+2026-10-08,Veg Biryani,4,synthetic_demo
+2026-10-08,Paneer Butter Masala,0,synthetic_demo
+2026-10-08,Butter Naan,4,synthetic_demo
+2026-10-08,Masala Dosa,0,synthetic_demo
+2026-10-08,Idli,4,synthetic_demo
+2026-10-08,Gulab Jamun,1,synthetic_demo
+2026-10-08,Fresh Lime Juice,2,synthetic_demo
+2026-10-09,Chicken Biryani,0,synthetic_demo
+2026-10-09,Veg Biryani,2,synthetic_demo
+2026-10-09,Paneer Butter Masala,5,synthetic_demo
+2026-10-09,Butter Naan,2,synthetic_demo
+2026-10-09,Masala Dosa,3,synthetic_demo
+2026-10-09,Idli,3,synthetic_demo
+2026-10-09,Gulab Jamun,2,synthetic_demo
+2026-10-09,Fresh Lime Juice,3,synthetic_demo
+2026-10-10,Chicken Biryani,3,synthetic_demo
+2026-10-10,Veg Biryani,0,synthetic_demo
+2026-10-10,Paneer Butter Masala,0,synthetic_demo
+2026-10-10,Butter Naan,3,synthetic_demo
+2026-10-10,Masala Dosa,3,synthetic_demo
+2026-10-10,Idli,8,synthetic_demo
+2026-10-10,Gulab Jamun,4,synthetic_demo
+2026-10-10,Fresh Lime Juice,1,synthetic_demo
+2026-10-11,Chicken Biryani,4,synthetic_demo
+2026-10-11,Veg Biryani,1,synthetic_demo
+2026-10-11,Paneer Butter Masala,0,synthetic_demo
+2026-10-11,Butter Naan,9,synthetic_demo
+2026-10-11,Masala Dosa,0,synthetic_demo
+2026-10-11,Idli,6,synthetic_demo
+2026-10-11,Gulab Jamun,0,synthetic_demo
+2026-10-11,Fresh Lime Juice,3,synthetic_demo
+2026-10-12,Chicken Biryani,7,synthetic_demo
+2026-10-12,Veg Biryani,4,synthetic_demo
+2026-10-12,Paneer Butter Masala,5,synthetic_demo
+2026-10-12,Butter Naan,4,synthetic_demo
+2026-10-12,Masala Dosa,11,synthetic_demo
+2026-10-12,Idli,2,synthetic_demo
+2026-10-12,Gulab Jamun,0,synthetic_demo
+2026-10-12,Fresh Lime Juice,1,synthetic_demo
+2026-10-13,Chicken Biryani,2,synthetic_demo
+2026-10-13,Veg Biryani,4,synthetic_demo
+2026-10-13,Paneer Butter Masala,0,synthetic_demo
+2026-10-13,Butter Naan,0,synthetic_demo
+2026-10-13,Masala Dosa,0,synthetic_demo
+2026-10-13,Idli,3,synthetic_demo
+2026-10-13,Gulab Jamun,0,synthetic_demo
+2026-10-13,Fresh Lime Juice,2,synthetic_demo
+2026-10-14,Chicken Biryani,1,synthetic_demo
+2026-10-14,Veg Biryani,0,synthetic_demo
+2026-10-14,Paneer Butter Masala,2,synthetic_demo
+2026-10-14,Butter Naan,0,synthetic_demo
+2026-10-14,Masala Dosa,0,synthetic_demo
+2026-10-14,Idli,2,synthetic_demo
+2026-10-14,Gulab Jamun,1,synthetic_demo
+2026-10-14,Fresh Lime Juice,0,synthetic_demo
+2026-10-15,Chicken Biryani,0,synthetic_demo
+2026-10-15,Veg Biryani,3,synthetic_demo
+2026-10-15,Paneer Butter Masala,3,synthetic_demo
+2026-10-15,Butter Naan,3,synthetic_demo
+2026-10-15,Masala Dosa,0,synthetic_demo
+2026-10-15,Idli,0,synthetic_demo
+2026-10-15,Gulab Jamun,0,synthetic_demo
+2026-10-15,Fresh Lime Juice,1,synthetic_demo
+2026-10-16,Chicken Biryani,3,synthetic_demo
+2026-10-16,Veg Biryani,2,synthetic_demo
+2026-10-16,Paneer Butter Masala,8,synthetic_demo
+2026-10-16,Butter Naan,1,synthetic_demo
+2026-10-16,Masala Dosa,0,synthetic_demo
+2026-10-16,Idli,1,synthetic_demo
+2026-10-16,Gulab Jamun,0,synthetic_demo
+2026-10-16,Fresh Lime Juice,6,synthetic_demo
+2026-10-17,Chicken Biryani,5,synthetic_demo
+2026-10-17,Veg Biryani,9,synthetic_demo
+2026-10-17,Paneer Butter Masala,3,synthetic_demo
+2026-10-17,Butter Naan,5,synthetic_demo
+2026-10-17,Masala Dosa,3,synthetic_demo
+2026-10-17,Idli,4,synthetic_demo
+2026-10-17,Gulab Jamun,11,synthetic_demo
+2026-10-17,Fresh Lime Juice,2,synthetic_demo
+2026-10-18,Chicken Biryani,7,synthetic_demo
+2026-10-18,Veg Biryani,0,synthetic_demo
+2026-10-18,Paneer Butter Masala,6,synthetic_demo
+2026-10-18,Butter Naan,3,synthetic_demo
+2026-10-18,Masala Dosa,6,synthetic_demo
+2026-10-18,Idli,0,synthetic_demo
+2026-10-18,Gulab Jamun,0,synthetic_demo
+2026-10-18,Fresh Lime Juice,4,synthetic_demo
+2026-10-19,Chicken Biryani,5,synthetic_demo
+2026-10-19,Veg Biryani,1,synthetic_demo
+2026-10-19,Paneer Butter Masala,1,synthetic_demo
+2026-10-19,Butter Naan,5,synthetic_demo
+2026-10-19,Masala Dosa,5,synthetic_demo
+2026-10-19,Idli,2,synthetic_demo
+2026-10-19,Gulab Jamun,3,synthetic_demo
+2026-10-19,Fresh Lime Juice,4,synthetic_demo
+2026-10-20,Chicken Biryani,0,synthetic_demo
+2026-10-20,Veg Biryani,2,synthetic_demo
+2026-10-20,Paneer Butter Masala,0,synthetic_demo
+2026-10-20,Butter Naan,0,synthetic_demo
+2026-10-20,Masala Dosa,1,synthetic_demo
+2026-10-20,Idli,0,synthetic_demo
+2026-10-20,Gulab Jamun,2,synthetic_demo
+2026-10-20,Fresh Lime Juice,3,synthetic_demo
+2026-10-21,Chicken Biryani,4,synthetic_demo
+2026-10-21,Veg Biryani,4,synthetic_demo
+2026-10-21,Paneer Butter Masala,2,synthetic_demo
+2026-10-21,Butter Naan,3,synthetic_demo
+2026-10-21,Masala Dosa,3,synthetic_demo
+2026-10-21,Idli,5,synthetic_demo
+2026-10-21,Gulab Jamun,3,synthetic_demo
+2026-10-21,Fresh Lime Juice,6,synthetic_demo
+2026-10-22,Chicken Biryani,0,synthetic_demo
+2026-10-22,Veg Biryani,0,synthetic_demo
+2026-10-22,Paneer Butter Masala,2,synthetic_demo
+2026-10-22,Butter Naan,1,synthetic_demo
+2026-10-22,Masala Dosa,3,synthetic_demo
+2026-10-22,Idli,0,synthetic_demo
+2026-10-22,Gulab Jamun,0,synthetic_demo
+2026-10-22,Fresh Lime Juice,0,synthetic_demo
+2026-10-23,Chicken Biryani,6,synthetic_demo
+2026-10-23,Veg Biryani,4,synthetic_demo
+2026-10-23,Paneer Butter Masala,0,synthetic_demo
+2026-10-23,Butter Naan,6,synthetic_demo
+2026-10-23,Masala Dosa,3,synthetic_demo
+2026-10-23,Idli,2,synthetic_demo
+2026-10-23,Gulab Jamun,3,synthetic_demo
+2026-10-23,Fresh Lime Juice,3,synthetic_demo
+2026-10-24,Chicken Biryani,10,synthetic_demo
+2026-10-24,Veg Biryani,2,synthetic_demo
+2026-10-24,Paneer Butter Masala,7,synthetic_demo
+2026-10-24,Butter Naan,5,synthetic_demo
+2026-10-24,Masala Dosa,0,synthetic_demo
+2026-10-24,Idli,4,synthetic_demo
+2026-10-24,Gulab Jamun,2,synthetic_demo
+2026-10-24,Fresh Lime Juice,1,synthetic_demo
+2026-10-25,Chicken Biryani,4,synthetic_demo
+2026-10-25,Veg Biryani,0,synthetic_demo
+2026-10-25,Paneer Butter Masala,1,synthetic_demo
+2026-10-25,Butter Naan,2,synthetic_demo
+2026-10-25,Masala Dosa,7,synthetic_demo
+2026-10-25,Idli,6,synthetic_demo
+2026-10-25,Gulab Jamun,2,synthetic_demo
+2026-10-25,Fresh Lime Juice,1,synthetic_demo
+2026-10-26,Chicken Biryani,3,synthetic_demo
+2026-10-26,Veg Biryani,3,synthetic_demo
+2026-10-26,Paneer Butter Masala,1,synthetic_demo
+2026-10-26,Butter Naan,0,synthetic_demo
+2026-10-26,Masala Dosa,0,synthetic_demo
+2026-10-26,Idli,5,synthetic_demo
+2026-10-26,Gulab Jamun,3,synthetic_demo
+2026-10-26,Fresh Lime Juice,0,synthetic_demo
+2026-10-27,Chicken Biryani,2,synthetic_demo
+2026-10-27,Veg Biryani,1,synthetic_demo
+2026-10-27,Paneer Butter Masala,1,synthetic_demo
+2026-10-27,Butter Naan,2,synthetic_demo
+2026-10-27,Masala Dosa,0,synthetic_demo
+2026-10-27,Idli,1,synthetic_demo
+2026-10-27,Gulab Jamun,3,synthetic_demo
+2026-10-27,Fresh Lime Juice,2,synthetic_demo
+2026-10-28,Chicken Biryani,2,synthetic_demo
+2026-10-28,Veg Biryani,5,synthetic_demo
+2026-10-28,Paneer Butter Masala,0,synthetic_demo
+2026-10-28,Butter Naan,1,synthetic_demo
+2026-10-28,Masala Dosa,0,synthetic_demo
+2026-10-28,Idli,1,synthetic_demo
+2026-10-28,Gulab Jamun,3,synthetic_demo
+2026-10-28,Fresh Lime Juice,2,synthetic_demo
+2026-10-29,Chicken Biryani,1,synthetic_demo
+2026-10-29,Veg Biryani,4,synthetic_demo
+2026-10-29,Paneer Butter Masala,0,synthetic_demo
+2026-10-29,Butter Naan,0,synthetic_demo
+2026-10-29,Masala Dosa,0,synthetic_demo
+2026-10-29,Idli,2,synthetic_demo
+2026-10-29,Gulab Jamun,3,synthetic_demo
+2026-10-29,Fresh Lime Juice,0,synthetic_demo
+2026-10-30,Chicken Biryani,2,synthetic_demo
+2026-10-30,Veg Biryani,2,synthetic_demo
+2026-10-30,Paneer Butter Masala,4,synthetic_demo
+2026-10-30,Butter Naan,4,synthetic_demo
+2026-10-30,Masala Dosa,2,synthetic_demo
+2026-10-30,Idli,0,synthetic_demo
+2026-10-30,Gulab Jamun,5,synthetic_demo
+2026-10-30,Fresh Lime Juice,2,synthetic_demo
+2026-10-31,Chicken Biryani,7,synthetic_demo
+2026-10-31,Veg Biryani,0,synthetic_demo
+2026-10-31,Paneer Butter Masala,3,synthetic_demo
+2026-10-31,Butter Naan,0,synthetic_demo
+2026-10-31,Masala Dosa,3,synthetic_demo
+2026-10-31,Idli,3,synthetic_demo
+2026-10-31,Gulab Jamun,3,synthetic_demo
+2026-10-31,Fresh Lime Juice,4,synthetic_demo
+2026-11-01,Chicken Biryani,0,synthetic_demo
+2026-11-01,Veg Biryani,0,synthetic_demo
+2026-11-01,Paneer Butter Masala,5,synthetic_demo
+2026-11-01,Butter Naan,0,synthetic_demo
+2026-11-01,Masala Dosa,3,synthetic_demo
+2026-11-01,Idli,1,synthetic_demo
+2026-11-01,Gulab Jamun,0,synthetic_demo
+2026-11-01,Fresh Lime Juice,1,synthetic_demo
+2026-11-02,Chicken Biryani,2,synthetic_demo
+2026-11-02,Veg Biryani,2,synthetic_demo
+2026-11-02,Paneer Butter Masala,0,synthetic_demo
+2026-11-02,Butter Naan,3,synthetic_demo
+2026-11-02,Masala Dosa,1,synthetic_demo
+2026-11-02,Idli,1,synthetic_demo
+2026-11-02,Gulab Jamun,3,synthetic_demo
+2026-11-02,Fresh Lime Juice,1,synthetic_demo
+2026-11-03,Chicken Biryani,1,synthetic_demo
+2026-11-03,Veg Biryani,6,synthetic_demo
+2026-11-03,Paneer Butter Masala,3,synthetic_demo
+2026-11-03,Butter Naan,3,synthetic_demo
+2026-11-03,Masala Dosa,2,synthetic_demo
+2026-11-03,Idli,1,synthetic_demo
+2026-11-03,Gulab Jamun,8,synthetic_demo
+2026-11-03,Fresh Lime Juice,6,synthetic_demo
+2026-11-04,Chicken Biryani,2,synthetic_demo
+2026-11-04,Veg Biryani,0,synthetic_demo
+2026-11-04,Paneer Butter Masala,0,synthetic_demo
+2026-11-04,Butter Naan,0,synthetic_demo
+2026-11-04,Masala Dosa,0,synthetic_demo
+2026-11-04,Idli,2,synthetic_demo
+2026-11-04,Gulab Jamun,2,synthetic_demo
+2026-11-04,Fresh Lime Juice,6,synthetic_demo
+2026-11-05,Chicken Biryani,6,synthetic_demo
+2026-11-05,Veg Biryani,0,synthetic_demo
+2026-11-05,Paneer Butter Masala,4,synthetic_demo
+2026-11-05,Butter Naan,3,synthetic_demo
+2026-11-05,Masala Dosa,3,synthetic_demo
+2026-11-05,Idli,0,synthetic_demo
+2026-11-05,Gulab Jamun,0,synthetic_demo
+2026-11-05,Fresh Lime Juice,3,synthetic_demo
+2026-11-06,Chicken Biryani,1,synthetic_demo
+2026-11-06,Veg Biryani,2,synthetic_demo
+2026-11-06,Paneer Butter Masala,2,synthetic_demo
+2026-11-06,Butter Naan,2,synthetic_demo
+2026-11-06,Masala Dosa,0,synthetic_demo
+2026-11-06,Idli,0,synthetic_demo
+2026-11-06,Gulab Jamun,2,synthetic_demo
+2026-11-06,Fresh Lime Juice,0,synthetic_demo
+2026-11-07,Chicken Biryani,3,synthetic_demo
+2026-11-07,Veg Biryani,2,synthetic_demo
+2026-11-07,Paneer Butter Masala,3,synthetic_demo
+2026-11-07,Butter Naan,0,synthetic_demo
+2026-11-07,Masala Dosa,4,synthetic_demo
+2026-11-07,Idli,0,synthetic_demo
+2026-11-07,Gulab Jamun,3,synthetic_demo
+2026-11-07,Fresh Lime Juice,0,synthetic_demo
+2026-11-08,Chicken Biryani,0,synthetic_demo
+2026-11-08,Veg Biryani,2,synthetic_demo
+2026-11-08,Paneer Butter Masala,0,synthetic_demo
+2026-11-08,Butter Naan,4,synthetic_demo
+2026-11-08,Masala Dosa,0,synthetic_demo
+2026-11-08,Idli,0,synthetic_demo
+2026-11-08,Gulab Jamun,2,synthetic_demo
+2026-11-08,Fresh Lime Juice,4,synthetic_demo
+2026-11-09,Chicken Biryani,2,synthetic_demo
+2026-11-09,Veg Biryani,4,synthetic_demo
+2026-11-09,Paneer Butter Masala,2,synthetic_demo
+2026-11-09,Butter Naan,2,synthetic_demo
+2026-11-09,Masala Dosa,0,synthetic_demo
+2026-11-09,Idli,2,synthetic_demo
+2026-11-09,Gulab Jamun,0,synthetic_demo
+2026-11-09,Fresh Lime Juice,6,synthetic_demo
+2026-11-10,Chicken Biryani,2,synthetic_demo
+2026-11-10,Veg Biryani,1,synthetic_demo
+2026-11-10,Paneer Butter Masala,1,synthetic_demo
+2026-11-10,Butter Naan,3,synthetic_demo
+2026-11-10,Masala Dosa,4,synthetic_demo
+2026-11-10,Idli,8,synthetic_demo
+2026-11-10,Gulab Jamun,0,synthetic_demo
+2026-11-10,Fresh Lime Juice,1,synthetic_demo
+2026-11-11,Chicken Biryani,3,synthetic_demo
+2026-11-11,Veg Biryani,3,synthetic_demo
+2026-11-11,Paneer Butter Masala,6,synthetic_demo
+2026-11-11,Butter Naan,1,synthetic_demo
+2026-11-11,Masala Dosa,4,synthetic_demo
+2026-11-11,Idli,0,synthetic_demo
+2026-11-11,Gulab Jamun,1,synthetic_demo
+2026-11-11,Fresh Lime Juice,0,synthetic_demo
+2026-11-12,Chicken Biryani,3,synthetic_demo
+2026-11-12,Veg Biryani,3,synthetic_demo
+2026-11-12,Paneer Butter Masala,1,synthetic_demo
+2026-11-12,Butter Naan,1,synthetic_demo
+2026-11-12,Masala Dosa,1,synthetic_demo
+2026-11-12,Idli,3,synthetic_demo
+2026-11-12,Gulab Jamun,1,synthetic_demo
+2026-11-12,Fresh Lime Juice,0,synthetic_demo
+2026-11-13,Chicken Biryani,4,synthetic_demo
+2026-11-13,Veg Biryani,2,synthetic_demo
+2026-11-13,Paneer Butter Masala,0,synthetic_demo
+2026-11-13,Butter Naan,2,synthetic_demo
+2026-11-13,Masala Dosa,4,synthetic_demo
+2026-11-13,Idli,3,synthetic_demo
+2026-11-13,Gulab Jamun,5,synthetic_demo
+2026-11-13,Fresh Lime Juice,3,synthetic_demo
+2026-11-14,Chicken Biryani,5,synthetic_demo
+2026-11-14,Veg Biryani,11,synthetic_demo
+2026-11-14,Paneer Butter Masala,3,synthetic_demo
+2026-11-14,Butter Naan,3,synthetic_demo
+2026-11-14,Masala Dosa,3,synthetic_demo
+2026-11-14,Idli,1,synthetic_demo
+2026-11-14,Gulab Jamun,0,synthetic_demo
+2026-11-14,Fresh Lime Juice,4,synthetic_demo
+2026-11-15,Chicken Biryani,2,synthetic_demo
+2026-11-15,Veg Biryani,2,synthetic_demo
+2026-11-15,Paneer Butter Masala,1,synthetic_demo
+2026-11-15,Butter Naan,4,synthetic_demo
+2026-11-15,Masala Dosa,2,synthetic_demo
+2026-11-15,Idli,4,synthetic_demo
+2026-11-15,Gulab Jamun,2,synthetic_demo
+2026-11-15,Fresh Lime Juice,2,synthetic_demo
+2026-11-16,Chicken Biryani,4,synthetic_demo
+2026-11-16,Veg Biryani,6,synthetic_demo
+2026-11-16,Paneer Butter Masala,5,synthetic_demo
+2026-11-16,Butter Naan,3,synthetic_demo
+2026-11-16,Masala Dosa,1,synthetic_demo
+2026-11-16,Idli,2,synthetic_demo
+2026-11-16,Gulab Jamun,3,synthetic_demo
+2026-11-16,Fresh Lime Juice,0,synthetic_demo
+2026-11-17,Chicken Biryani,0,synthetic_demo
+2026-11-17,Veg Biryani,6,synthetic_demo
+2026-11-17,Paneer Butter Masala,6,synthetic_demo
+2026-11-17,Butter Naan,0,synthetic_demo
+2026-11-17,Masala Dosa,1,synthetic_demo
+2026-11-17,Idli,3,synthetic_demo
+2026-11-17,Gulab Jamun,3,synthetic_demo
+2026-11-17,Fresh Lime Juice,0,synthetic_demo
+2026-11-18,Chicken Biryani,0,synthetic_demo
+2026-11-18,Veg Biryani,8,synthetic_demo
+2026-11-18,Paneer Butter Masala,3,synthetic_demo
+2026-11-18,Butter Naan,7,synthetic_demo
+2026-11-18,Masala Dosa,5,synthetic_demo
+2026-11-18,Idli,4,synthetic_demo
+2026-11-18,Gulab Jamun,6,synthetic_demo
+2026-11-18,Fresh Lime Juice,2,synthetic_demo
+2026-11-19,Chicken Biryani,2,synthetic_demo
+2026-11-19,Veg Biryani,2,synthetic_demo
+2026-11-19,Paneer Butter Masala,1,synthetic_demo
+2026-11-19,Butter Naan,0,synthetic_demo
+2026-11-19,Masala Dosa,1,synthetic_demo
+2026-11-19,Idli,2,synthetic_demo
+2026-11-19,Gulab Jamun,0,synthetic_demo
+2026-11-19,Fresh Lime Juice,1,synthetic_demo
+2026-11-20,Chicken Biryani,0,synthetic_demo
+2026-11-20,Veg Biryani,2,synthetic_demo
+2026-11-20,Paneer Butter Masala,0,synthetic_demo
+2026-11-20,Butter Naan,3,synthetic_demo
+2026-11-20,Masala Dosa,6,synthetic_demo
+2026-11-20,Idli,0,synthetic_demo
+2026-11-20,Gulab Jamun,5,synthetic_demo
+2026-11-20,Fresh Lime Juice,0,synthetic_demo
+2026-11-21,Chicken Biryani,4,synthetic_demo
+2026-11-21,Veg Biryani,0,synthetic_demo
+2026-11-21,Paneer Butter Masala,3,synthetic_demo
+2026-11-21,Butter Naan,0,synthetic_demo
+2026-11-21,Masala Dosa,1,synthetic_demo
+2026-11-21,Idli,0,synthetic_demo
+2026-11-21,Gulab Jamun,6,synthetic_demo
+2026-11-21,Fresh Lime Juice,0,synthetic_demo
+2026-11-22,Chicken Biryani,3,synthetic_demo
+2026-11-22,Veg Biryani,2,synthetic_demo
+2026-11-22,Paneer Butter Masala,2,synthetic_demo
+2026-11-22,Butter Naan,0,synthetic_demo
+2026-11-22,Masala Dosa,0,synthetic_demo
+2026-11-22,Idli,4,synthetic_demo
+2026-11-22,Gulab Jamun,5,synthetic_demo
+2026-11-22,Fresh Lime Juice,4,synthetic_demo
+2026-11-23,Chicken Biryani,5,synthetic_demo
+2026-11-23,Veg Biryani,0,synthetic_demo
+2026-11-23,Paneer Butter Masala,4,synthetic_demo
+2026-11-23,Butter Naan,2,synthetic_demo
+2026-11-23,Masala Dosa,1,synthetic_demo
+2026-11-23,Idli,3,synthetic_demo
+2026-11-23,Gulab Jamun,2,synthetic_demo
+2026-11-23,Fresh Lime Juice,0,synthetic_demo
+2026-11-24,Chicken Biryani,3,synthetic_demo
+2026-11-24,Veg Biryani,0,synthetic_demo
+2026-11-24,Paneer Butter Masala,5,synthetic_demo
+2026-11-24,Butter Naan,0,synthetic_demo
+2026-11-24,Masala Dosa,0,synthetic_demo
+2026-11-24,Idli,5,synthetic_demo
+2026-11-24,Gulab Jamun,2,synthetic_demo
+2026-11-24,Fresh Lime Juice,3,synthetic_demo
+2026-11-25,Chicken Biryani,4,synthetic_demo
+2026-11-25,Veg Biryani,2,synthetic_demo
+2026-11-25,Paneer Butter Masala,2,synthetic_demo
+2026-11-25,Butter Naan,12,synthetic_demo
+2026-11-25,Masala Dosa,1,synthetic_demo
+2026-11-25,Idli,2,synthetic_demo
+2026-11-25,Gulab Jamun,9,synthetic_demo
+2026-11-25,Fresh Lime Juice,1,synthetic_demo
+2026-11-26,Chicken Biryani,3,synthetic_demo
+2026-11-26,Veg Biryani,0,synthetic_demo
+2026-11-26,Paneer Butter Masala,2,synthetic_demo
+2026-11-26,Butter Naan,0,synthetic_demo
+2026-11-26,Masala Dosa,3,synthetic_demo
+2026-11-26,Idli,3,synthetic_demo
+2026-11-26,Gulab Jamun,0,synthetic_demo
+2026-11-26,Fresh Lime Juice,1,synthetic_demo
+2026-11-27,Chicken Biryani,2,synthetic_demo
+2026-11-27,Veg Biryani,0,synthetic_demo
+2026-11-27,Paneer Butter Masala,7,synthetic_demo
+2026-11-27,Butter Naan,0,synthetic_demo
+2026-11-27,Masala Dosa,5,synthetic_demo
+2026-11-27,Idli,2,synthetic_demo
+2026-11-27,Gulab Jamun,1,synthetic_demo
+2026-11-27,Fresh Lime Juice,4,synthetic_demo
+2026-11-28,Chicken Biryani,0,synthetic_demo
+2026-11-28,Veg Biryani,2,synthetic_demo
+2026-11-28,Paneer Butter Masala,2,synthetic_demo
+2026-11-28,Butter Naan,7,synthetic_demo
+2026-11-28,Masala Dosa,3,synthetic_demo
+2026-11-28,Idli,4,synthetic_demo
+2026-11-28,Gulab Jamun,0,synthetic_demo
+2026-11-28,Fresh Lime Juice,4,synthetic_demo
+2026-11-29,Chicken Biryani,4,synthetic_demo
+2026-11-29,Veg Biryani,0,synthetic_demo
+2026-11-29,Paneer Butter Masala,0,synthetic_demo
+2026-11-29,Butter Naan,5,synthetic_demo
+2026-11-29,Masala Dosa,5,synthetic_demo
+2026-11-29,Idli,0,synthetic_demo
+2026-11-29,Gulab Jamun,7,synthetic_demo
+2026-11-29,Fresh Lime Juice,4,synthetic_demo
+2026-11-30,Chicken Biryani,0,synthetic_demo
+2026-11-30,Veg Biryani,1,synthetic_demo
+2026-11-30,Paneer Butter Masala,2,synthetic_demo
+2026-11-30,Butter Naan,2,synthetic_demo
+2026-11-30,Masala Dosa,1,synthetic_demo
+2026-11-30,Idli,0,synthetic_demo
+2026-11-30,Gulab Jamun,3,synthetic_demo
+2026-11-30,Fresh Lime Juice,11,synthetic_demo
+2026-12-01,Chicken Biryani,0,synthetic_demo
+2026-12-01,Veg Biryani,0,synthetic_demo
+2026-12-01,Paneer Butter Masala,0,synthetic_demo
+2026-12-01,Butter Naan,1,synthetic_demo
+2026-12-01,Masala Dosa,0,synthetic_demo
+2026-12-01,Idli,0,synthetic_demo
+2026-12-01,Gulab Jamun,0,synthetic_demo
+2026-12-01,Fresh Lime Juice,0,synthetic_demo
+2026-12-02,Chicken Biryani,6,synthetic_demo
+2026-12-02,Veg Biryani,7,synthetic_demo
+2026-12-02,Paneer Butter Masala,5,synthetic_demo
+2026-12-02,Butter Naan,0,synthetic_demo
+2026-12-02,Masala Dosa,0,synthetic_demo
+2026-12-02,Idli,3,synthetic_demo
+2026-12-02,Gulab Jamun,5,synthetic_demo
+2026-12-02,Fresh Lime Juice,5,synthetic_demo
+2026-12-03,Chicken Biryani,4,synthetic_demo
+2026-12-03,Veg Biryani,2,synthetic_demo
+2026-12-03,Paneer Butter Masala,0,synthetic_demo
+2026-12-03,Butter Naan,0,synthetic_demo
+2026-12-03,Masala Dosa,8,synthetic_demo
+2026-12-03,Idli,8,synthetic_demo
+2026-12-03,Gulab Jamun,5,synthetic_demo
+2026-12-03,Fresh Lime Juice,0,synthetic_demo
+2026-12-04,Chicken Biryani,9,synthetic_demo
+2026-12-04,Veg Biryani,0,synthetic_demo
+2026-12-04,Paneer Butter Masala,0,synthetic_demo
+2026-12-04,Butter Naan,2,synthetic_demo
+2026-12-04,Masala Dosa,3,synthetic_demo
+2026-12-04,Idli,0,synthetic_demo
+2026-12-04,Gulab Jamun,3,synthetic_demo
+2026-12-04,Fresh Lime Juice,1,synthetic_demo
+2026-12-05,Chicken Biryani,0,synthetic_demo
+2026-12-05,Veg Biryani,6,synthetic_demo
+2026-12-05,Paneer Butter Masala,7,synthetic_demo
+2026-12-05,Butter Naan,1,synthetic_demo
+2026-12-05,Masala Dosa,0,synthetic_demo
+2026-12-05,Idli,2,synthetic_demo
+2026-12-05,Gulab Jamun,10,synthetic_demo
+2026-12-05,Fresh Lime Juice,6,synthetic_demo
+2026-12-06,Chicken Biryani,7,synthetic_demo
+2026-12-06,Veg Biryani,4,synthetic_demo
+2026-12-06,Paneer Butter Masala,8,synthetic_demo
+2026-12-06,Butter Naan,2,synthetic_demo
+2026-12-06,Masala Dosa,9,synthetic_demo
+2026-12-06,Idli,2,synthetic_demo
+2026-12-06,Gulab Jamun,6,synthetic_demo
+2026-12-06,Fresh Lime Juice,3,synthetic_demo
+2026-06-10,Aloo Paratha,16,synthetic_demo
+2026-06-11,Aloo Paratha,20,synthetic_demo
+2026-06-12,Aloo Paratha,19,synthetic_demo
+2026-06-13,Aloo Paratha,25,synthetic_demo
+2026-06-14,Aloo Paratha,22,synthetic_demo
+2026-06-15,Aloo Paratha,14,synthetic_demo
+2026-06-16,Aloo Paratha,17,synthetic_demo
+2026-06-17,Aloo Paratha,18,synthetic_demo
+2026-06-18,Aloo Paratha,17,synthetic_demo
+2026-06-19,Aloo Paratha,21,synthetic_demo
+2026-06-20,Aloo Paratha,22,synthetic_demo
+2026-06-21,Aloo Paratha,19,synthetic_demo
+2026-06-22,Aloo Paratha,16,synthetic_demo
+2026-06-23,Aloo Paratha,16,synthetic_demo
+2026-06-24,Aloo Paratha,20,synthetic_demo
+2026-06-25,Aloo Paratha,19,synthetic_demo
+2026-06-26,Aloo Paratha,19,synthetic_demo
+2026-06-27,Aloo Paratha,24,synthetic_demo
+2026-06-28,Aloo Paratha,22,synthetic_demo
+2026-06-29,Aloo Paratha,14,synthetic_demo
+2026-06-30,Aloo Paratha,17,synthetic_demo
+2026-07-01,Aloo Paratha,18,synthetic_demo
+2026-07-02,Aloo Paratha,17,synthetic_demo
+2026-07-03,Aloo Paratha,21,synthetic_demo
+2026-07-04,Aloo Paratha,22,synthetic_demo
+2026-07-05,Aloo Paratha,24,synthetic_demo
+2026-07-06,Aloo Paratha,16,synthetic_demo
+2026-07-07,Aloo Paratha,15,synthetic_demo
+2026-07-08,Aloo Paratha,19,synthetic_demo
+2026-07-09,Aloo Paratha,19,synthetic_demo
+2026-07-10,Aloo Paratha,18,synthetic_demo
+2026-07-11,Aloo Paratha,24,synthetic_demo
+2026-07-12,Aloo Paratha,21,synthetic_demo
+2026-07-13,Aloo Paratha,14,synthetic_demo
+2026-07-14,Aloo Paratha,17,synthetic_demo
+2026-07-15,Aloo Paratha,17,synthetic_demo
+2026-07-16,Aloo Paratha,21,synthetic_demo
+2026-07-17,Aloo Paratha,20,synthetic_demo
+2026-07-18,Aloo Paratha,21,synthetic_demo
+2026-07-19,Aloo Paratha,23,synthetic_demo
+2026-07-20,Aloo Paratha,15,synthetic_demo
+2026-07-21,Aloo Paratha,15,synthetic_demo
+2026-07-22,Aloo Paratha,19,synthetic_demo
+2026-07-23,Aloo Paratha,19,synthetic_demo
+2026-07-24,Aloo Paratha,18,synthetic_demo
+2026-07-25,Aloo Paratha,23,synthetic_demo
+2026-07-26,Aloo Paratha,21,synthetic_demo
+2026-07-27,Aloo Paratha,17,synthetic_demo
+2026-07-28,Aloo Paratha,17,synthetic_demo
+2026-07-29,Aloo Paratha,17,synthetic_demo
+2026-07-30,Aloo Paratha,20,synthetic_demo
+2026-07-31,Aloo Paratha,20,synthetic_demo
+2026-08-01,Aloo Paratha,21,synthetic_demo
+2026-08-02,Aloo Paratha,23,synthetic_demo
+2026-08-03,Aloo Paratha,15,synthetic_demo
+2026-08-04,Aloo Paratha,15,synthetic_demo
+2026-08-05,Aloo Paratha,19,synthetic_demo
+2026-08-06,Aloo Paratha,18,synthetic_demo
+2026-08-07,Aloo Paratha,22,synthetic_demo
+2026-08-08,Aloo Paratha,23,synthetic_demo
+2026-08-09,Aloo Paratha,20,synthetic_demo
+2026-08-10,Aloo Paratha,17,synthetic_demo
+2026-08-11,Aloo Paratha,16,synthetic_demo
+2026-08-12,Aloo Paratha,17,synthetic_demo
+2026-08-13,Aloo Paratha,20,synthetic_demo
+2026-08-14,Aloo Paratha,19,synthetic_demo
+2026-08-15,Aloo Paratha,20,synthetic_demo
+2026-08-16,Aloo Paratha,22,synthetic_demo
+2026-08-17,Aloo Paratha,15,synthetic_demo
+2026-08-18,Aloo Paratha,18,synthetic_demo
+2026-08-19,Aloo Paratha,18,synthetic_demo
+2026-08-20,Aloo Paratha,18,synthetic_demo
+2026-08-21,Aloo Paratha,21,synthetic_demo
+2026-08-22,Aloo Paratha,22,synthetic_demo
+2026-08-23,Aloo Paratha,20,synthetic_demo
+2026-08-24,Aloo Paratha,16,synthetic_demo
+2026-08-25,Aloo Paratha,16,synthetic_demo
+2026-08-26,Aloo Paratha,16,synthetic_demo
+2026-08-27,Aloo Paratha,20,synthetic_demo
+2026-08-28,Aloo Paratha,19,synthetic_demo
+2026-08-29,Aloo Paratha,25,synthetic_demo
+2026-08-30,Aloo Paratha,22,synthetic_demo
+2026-08-31,Aloo Paratha,14,synthetic_demo
+2026-09-01,Aloo Paratha,17,synthetic_demo
+2026-09-02,Aloo Paratha,18,synthetic_demo
+2026-09-03,Aloo Paratha,17,synthetic_demo
+2026-09-04,Aloo Paratha,21,synthetic_demo
+2026-09-05,Aloo Paratha,22,synthetic_demo
+2026-09-06,Aloo Paratha,19,synthetic_demo
+2026-09-07,Aloo Paratha,16,synthetic_demo
+2026-09-08,Aloo Paratha,16,synthetic_demo
+2026-09-09,Aloo Paratha,20,synthetic_demo
+2026-09-10,Aloo Paratha,19,synthetic_demo
+2026-09-11,Aloo Paratha,19,synthetic_demo
+2026-09-12,Aloo Paratha,24,synthetic_demo
+2026-09-13,Aloo Paratha,22,synthetic_demo
+2026-09-14,Aloo Paratha,14,synthetic_demo
+2026-09-15,Aloo Paratha,17,synthetic_demo
+2026-09-16,Aloo Paratha,18,synthetic_demo
+2026-09-17,Aloo Paratha,17,synthetic_demo
+2026-09-18,Aloo Paratha,21,synthetic_demo
+2026-09-19,Aloo Paratha,22,synthetic_demo
+2026-09-20,Aloo Paratha,24,synthetic_demo
+2026-09-21,Aloo Paratha,16,synthetic_demo
+2026-09-22,Aloo Paratha,15,synthetic_demo
+2026-09-23,Aloo Paratha,19,synthetic_demo
+2026-09-24,Aloo Paratha,19,synthetic_demo
+2026-09-25,Aloo Paratha,18,synthetic_demo
+2026-09-26,Aloo Paratha,24,synthetic_demo
+2026-09-27,Aloo Paratha,21,synthetic_demo
+2026-09-28,Aloo Paratha,14,synthetic_demo
+2026-09-29,Aloo Paratha,17,synthetic_demo
+2026-09-30,Aloo Paratha,17,synthetic_demo
+2026-10-01,Aloo Paratha,21,synthetic_demo
+2026-10-02,Aloo Paratha,20,synthetic_demo
+2026-10-03,Aloo Paratha,21,synthetic_demo
+2026-10-04,Aloo Paratha,23,synthetic_demo
+2026-10-05,Aloo Paratha,15,synthetic_demo
+2026-10-06,Aloo Paratha,15,synthetic_demo
+2026-10-07,Aloo Paratha,19,synthetic_demo
+2026-10-08,Aloo Paratha,19,synthetic_demo
+2026-10-09,Aloo Paratha,18,synthetic_demo
+2026-10-10,Aloo Paratha,23,synthetic_demo
+2026-10-11,Aloo Paratha,21,synthetic_demo
+2026-10-12,Aloo Paratha,17,synthetic_demo
+2026-10-13,Aloo Paratha,17,synthetic_demo
+2026-10-14,Aloo Paratha,17,synthetic_demo
+2026-10-15,Aloo Paratha,20,synthetic_demo
+2026-10-16,Aloo Paratha,20,synthetic_demo
+2026-10-17,Aloo Paratha,21,synthetic_demo
+2026-10-18,Aloo Paratha,23,synthetic_demo
+2026-10-19,Aloo Paratha,15,synthetic_demo
+2026-10-20,Aloo Paratha,15,synthetic_demo
+2026-10-21,Aloo Paratha,19,synthetic_demo
+2026-10-22,Aloo Paratha,18,synthetic_demo
+2026-10-23,Aloo Paratha,22,synthetic_demo
+2026-10-24,Aloo Paratha,23,synthetic_demo
+2026-10-25,Aloo Paratha,20,synthetic_demo
+2026-10-26,Aloo Paratha,17,synthetic_demo
+2026-10-27,Aloo Paratha,16,synthetic_demo
+2026-10-28,Aloo Paratha,17,synthetic_demo
+2026-10-29,Aloo Paratha,20,synthetic_demo
+2026-10-30,Aloo Paratha,19,synthetic_demo
+2026-10-31,Aloo Paratha,20,synthetic_demo
+2026-11-01,Aloo Paratha,22,synthetic_demo
+2026-11-02,Aloo Paratha,15,synthetic_demo
+2026-11-03,Aloo Paratha,18,synthetic_demo
+2026-11-04,Aloo Paratha,18,synthetic_demo
+2026-11-05,Aloo Paratha,18,synthetic_demo
+2026-11-06,Aloo Paratha,21,synthetic_demo
+2026-11-07,Aloo Paratha,22,synthetic_demo
+2026-11-08,Aloo Paratha,20,synthetic_demo
+2026-11-09,Aloo Paratha,16,synthetic_demo
+2026-11-10,Aloo Paratha,16,synthetic_demo
+2026-11-11,Aloo Paratha,16,synthetic_demo
+2026-11-12,Aloo Paratha,20,synthetic_demo
+2026-11-13,Aloo Paratha,19,synthetic_demo
+2026-11-14,Aloo Paratha,25,synthetic_demo
+2026-11-15,Aloo Paratha,22,synthetic_demo
+2026-11-16,Aloo Paratha,14,synthetic_demo
+2026-11-17,Aloo Paratha,17,synthetic_demo
+2026-11-18,Aloo Paratha,18,synthetic_demo
+2026-11-19,Aloo Paratha,17,synthetic_demo
+2026-11-20,Aloo Paratha,21,synthetic_demo
+2026-11-21,Aloo Paratha,22,synthetic_demo
+2026-11-22,Aloo Paratha,19,synthetic_demo
+2026-11-23,Aloo Paratha,16,synthetic_demo
+2026-11-24,Aloo Paratha,16,synthetic_demo
+2026-11-25,Aloo Paratha,20,synthetic_demo
+2026-11-26,Aloo Paratha,19,synthetic_demo
+2026-11-27,Aloo Paratha,19,synthetic_demo
+2026-11-28,Aloo Paratha,24,synthetic_demo
+2026-11-29,Aloo Paratha,22,synthetic_demo
+2026-11-30,Aloo Paratha,14,synthetic_demo
+2026-12-01,Aloo Paratha,17,synthetic_demo
+2026-12-02,Aloo Paratha,18,synthetic_demo
+2026-12-03,Aloo Paratha,17,synthetic_demo
+2026-12-04,Aloo Paratha,21,synthetic_demo
+2026-12-05,Aloo Paratha,22,synthetic_demo
+2026-12-06,Aloo Paratha,24,synthetic_demo
+2026-06-10,Andhra Chicken Fry,13,synthetic_demo
+2026-06-11,Andhra Chicken Fry,16,synthetic_demo
+2026-06-12,Andhra Chicken Fry,16,synthetic_demo
+2026-06-13,Andhra Chicken Fry,16,synthetic_demo
+2026-06-14,Andhra Chicken Fry,18,synthetic_demo
+2026-06-15,Andhra Chicken Fry,12,synthetic_demo
+2026-06-16,Andhra Chicken Fry,12,synthetic_demo
+2026-06-17,Andhra Chicken Fry,15,synthetic_demo
+2026-06-18,Andhra Chicken Fry,14,synthetic_demo
+2026-06-19,Andhra Chicken Fry,14,synthetic_demo
+2026-06-20,Andhra Chicken Fry,18,synthetic_demo
+2026-06-21,Andhra Chicken Fry,16,synthetic_demo
+2026-06-22,Andhra Chicken Fry,13,synthetic_demo
+2026-06-23,Andhra Chicken Fry,13,synthetic_demo
+2026-06-24,Andhra Chicken Fry,13,synthetic_demo
+2026-06-25,Andhra Chicken Fry,16,synthetic_demo
+2026-06-26,Andhra Chicken Fry,15,synthetic_demo
+2026-06-27,Andhra Chicken Fry,16,synthetic_demo
+2026-06-28,Andhra Chicken Fry,18,synthetic_demo
+2026-06-29,Andhra Chicken Fry,12,synthetic_demo
+2026-06-30,Andhra Chicken Fry,11,synthetic_demo
+2026-07-01,Andhra Chicken Fry,15,synthetic_demo
+2026-07-02,Andhra Chicken Fry,14,synthetic_demo
+2026-07-03,Andhra Chicken Fry,17,synthetic_demo
+2026-07-04,Andhra Chicken Fry,18,synthetic_demo
+2026-07-05,Andhra Chicken Fry,16,synthetic_demo
+2026-07-06,Andhra Chicken Fry,13,synthetic_demo
+2026-07-07,Andhra Chicken Fry,13,synthetic_demo
+2026-07-08,Andhra Chicken Fry,13,synthetic_demo
+2026-07-09,Andhra Chicken Fry,16,synthetic_demo
+2026-07-10,Andhra Chicken Fry,15,synthetic_demo
+2026-07-11,Andhra Chicken Fry,16,synthetic_demo
+2026-07-12,Andhra Chicken Fry,17,synthetic_demo
+2026-07-13,Andhra Chicken Fry,11,synthetic_demo
+2026-07-14,Andhra Chicken Fry,14,synthetic_demo
+2026-07-15,Andhra Chicken Fry,14,synthetic_demo
+2026-07-16,Andhra Chicken Fry,14,synthetic_demo
+2026-07-17,Andhra Chicken Fry,17,synthetic_demo
+2026-07-18,Andhra Chicken Fry,18,synthetic_demo
+2026-07-19,Andhra Chicken Fry,15,synthetic_demo
+2026-07-20,Andhra Chicken Fry,13,synthetic_demo
+2026-07-21,Andhra Chicken Fry,12,synthetic_demo
+2026-07-22,Andhra Chicken Fry,13,synthetic_demo
+2026-07-23,Andhra Chicken Fry,15,synthetic_demo
+2026-07-24,Andhra Chicken Fry,15,synthetic_demo
+2026-07-25,Andhra Chicken Fry,19,synthetic_demo
+2026-07-26,Andhra Chicken Fry,17,synthetic_demo
+2026-07-27,Andhra Chicken Fry,11,synthetic_demo
+2026-07-28,Andhra Chicken Fry,14,synthetic_demo
+2026-07-29,Andhra Chicken Fry,14,synthetic_demo
+2026-07-30,Andhra Chicken Fry,14,synthetic_demo
+2026-07-31,Andhra Chicken Fry,16,synthetic_demo
+2026-08-01,Andhra Chicken Fry,17,synthetic_demo
+2026-08-02,Andhra Chicken Fry,15,synthetic_demo
+2026-08-03,Andhra Chicken Fry,12,synthetic_demo
+2026-08-04,Andhra Chicken Fry,12,synthetic_demo
+2026-08-05,Andhra Chicken Fry,15,synthetic_demo
+2026-08-06,Andhra Chicken Fry,15,synthetic_demo
+2026-08-07,Andhra Chicken Fry,14,synthetic_demo
+2026-08-08,Andhra Chicken Fry,19,synthetic_demo
+2026-08-09,Andhra Chicken Fry,17,synthetic_demo
+2026-08-10,Andhra Chicken Fry,11,synthetic_demo
+2026-08-11,Andhra Chicken Fry,13,synthetic_demo
+2026-08-12,Andhra Chicken Fry,14,synthetic_demo
+2026-08-13,Andhra Chicken Fry,13,synthetic_demo
+2026-08-14,Andhra Chicken Fry,16,synthetic_demo
+2026-08-15,Andhra Chicken Fry,17,synthetic_demo
+2026-08-16,Andhra Chicken Fry,18,synthetic_demo
+2026-08-17,Andhra Chicken Fry,12,synthetic_demo
+2026-08-18,Andhra Chicken Fry,12,synthetic_demo
+2026-08-19,Andhra Chicken Fry,15,synthetic_demo
+2026-08-20,Andhra Chicken Fry,15,synthetic_demo
+2026-08-21,Andhra Chicken Fry,14,synthetic_demo
+2026-08-22,Andhra Chicken Fry,19,synthetic_demo
+2026-08-23,Andhra Chicken Fry,16,synthetic_demo
+2026-08-24,Andhra Chicken Fry,11,synthetic_demo
+2026-08-25,Andhra Chicken Fry,13,synthetic_demo
+2026-08-26,Andhra Chicken Fry,13,synthetic_demo
+2026-08-27,Andhra Chicken Fry,16,synthetic_demo
+2026-08-28,Andhra Chicken Fry,16,synthetic_demo
+2026-08-29,Andhra Chicken Fry,16,synthetic_demo
+2026-08-30,Andhra Chicken Fry,18,synthetic_demo
+2026-08-31,Andhra Chicken Fry,12,synthetic_demo
+2026-09-01,Andhra Chicken Fry,12,synthetic_demo
+2026-09-02,Andhra Chicken Fry,15,synthetic_demo
+2026-09-03,Andhra Chicken Fry,14,synthetic_demo
+2026-09-04,Andhra Chicken Fry,14,synthetic_demo
+2026-09-05,Andhra Chicken Fry,18,synthetic_demo
+2026-09-06,Andhra Chicken Fry,16,synthetic_demo
+2026-09-07,Andhra Chicken Fry,13,synthetic_demo
+2026-09-08,Andhra Chicken Fry,13,synthetic_demo
+2026-09-09,Andhra Chicken Fry,13,synthetic_demo
+2026-09-10,Andhra Chicken Fry,16,synthetic_demo
+2026-09-11,Andhra Chicken Fry,15,synthetic_demo
+2026-09-12,Andhra Chicken Fry,16,synthetic_demo
+2026-09-13,Andhra Chicken Fry,18,synthetic_demo
+2026-09-14,Andhra Chicken Fry,12,synthetic_demo
+2026-09-15,Andhra Chicken Fry,11,synthetic_demo
+2026-09-16,Andhra Chicken Fry,15,synthetic_demo
+2026-09-17,Andhra Chicken Fry,14,synthetic_demo
+2026-09-18,Andhra Chicken Fry,17,synthetic_demo
+2026-09-19,Andhra Chicken Fry,18,synthetic_demo
+2026-09-20,Andhra Chicken Fry,16,synthetic_demo
+2026-09-21,Andhra Chicken Fry,13,synthetic_demo
+2026-09-22,Andhra Chicken Fry,13,synthetic_demo
+2026-09-23,Andhra Chicken Fry,13,synthetic_demo
+2026-09-24,Andhra Chicken Fry,16,synthetic_demo
+2026-09-25,Andhra Chicken Fry,15,synthetic_demo
+2026-09-26,Andhra Chicken Fry,16,synthetic_demo
+2026-09-27,Andhra Chicken Fry,17,synthetic_demo
+2026-09-28,Andhra Chicken Fry,11,synthetic_demo
+2026-09-29,Andhra Chicken Fry,14,synthetic_demo
+2026-09-30,Andhra Chicken Fry,14,synthetic_demo
+2026-10-01,Andhra Chicken Fry,14,synthetic_demo
+2026-10-02,Andhra Chicken Fry,17,synthetic_demo
+2026-10-03,Andhra Chicken Fry,18,synthetic_demo
+2026-10-04,Andhra Chicken Fry,15,synthetic_demo
+2026-10-05,Andhra Chicken Fry,13,synthetic_demo
+2026-10-06,Andhra Chicken Fry,12,synthetic_demo
+2026-10-07,Andhra Chicken Fry,13,synthetic_demo
+2026-10-08,Andhra Chicken Fry,15,synthetic_demo
+2026-10-09,Andhra Chicken Fry,15,synthetic_demo
+2026-10-10,Andhra Chicken Fry,19,synthetic_demo
+2026-10-11,Andhra Chicken Fry,17,synthetic_demo
+2026-10-12,Andhra Chicken Fry,11,synthetic_demo
+2026-10-13,Andhra Chicken Fry,14,synthetic_demo
+2026-10-14,Andhra Chicken Fry,14,synthetic_demo
+2026-10-15,Andhra Chicken Fry,14,synthetic_demo
+2026-10-16,Andhra Chicken Fry,16,synthetic_demo
+2026-10-17,Andhra Chicken Fry,17,synthetic_demo
+2026-10-18,Andhra Chicken Fry,15,synthetic_demo
+2026-10-19,Andhra Chicken Fry,12,synthetic_demo
+2026-10-20,Andhra Chicken Fry,12,synthetic_demo
+2026-10-21,Andhra Chicken Fry,15,synthetic_demo
+2026-10-22,Andhra Chicken Fry,15,synthetic_demo
+2026-10-23,Andhra Chicken Fry,14,synthetic_demo
+2026-10-24,Andhra Chicken Fry,19,synthetic_demo
+2026-10-25,Andhra Chicken Fry,17,synthetic_demo
+2026-10-26,Andhra Chicken Fry,11,synthetic_demo
+2026-10-27,Andhra Chicken Fry,13,synthetic_demo
+2026-10-28,Andhra Chicken Fry,14,synthetic_demo
+2026-10-29,Andhra Chicken Fry,13,synthetic_demo
+2026-10-30,Andhra Chicken Fry,16,synthetic_demo
+2026-10-31,Andhra Chicken Fry,17,synthetic_demo
+2026-11-01,Andhra Chicken Fry,18,synthetic_demo
+2026-11-02,Andhra Chicken Fry,12,synthetic_demo
+2026-11-03,Andhra Chicken Fry,12,synthetic_demo
+2026-11-04,Andhra Chicken Fry,15,synthetic_demo
+2026-11-05,Andhra Chicken Fry,15,synthetic_demo
+2026-11-06,Andhra Chicken Fry,14,synthetic_demo
+2026-11-07,Andhra Chicken Fry,19,synthetic_demo
+2026-11-08,Andhra Chicken Fry,16,synthetic_demo
+2026-11-09,Andhra Chicken Fry,11,synthetic_demo
+2026-11-10,Andhra Chicken Fry,13,synthetic_demo
+2026-11-11,Andhra Chicken Fry,13,synthetic_demo
+2026-11-12,Andhra Chicken Fry,16,synthetic_demo
+2026-11-13,Andhra Chicken Fry,16,synthetic_demo
+2026-11-14,Andhra Chicken Fry,16,synthetic_demo
+2026-11-15,Andhra Chicken Fry,18,synthetic_demo
+2026-11-16,Andhra Chicken Fry,12,synthetic_demo
+2026-11-17,Andhra Chicken Fry,12,synthetic_demo
+2026-11-18,Andhra Chicken Fry,15,synthetic_demo
+2026-11-19,Andhra Chicken Fry,14,synthetic_demo
+2026-11-20,Andhra Chicken Fry,14,synthetic_demo
+2026-11-21,Andhra Chicken Fry,18,synthetic_demo
+2026-11-22,Andhra Chicken Fry,16,synthetic_demo
+2026-11-23,Andhra Chicken Fry,13,synthetic_demo
+2026-11-24,Andhra Chicken Fry,13,synthetic_demo
+2026-11-25,Andhra Chicken Fry,13,synthetic_demo
+2026-11-26,Andhra Chicken Fry,16,synthetic_demo
+2026-11-27,Andhra Chicken Fry,15,synthetic_demo
+2026-11-28,Andhra Chicken Fry,16,synthetic_demo
+2026-11-29,Andhra Chicken Fry,18,synthetic_demo
+2026-11-30,Andhra Chicken Fry,12,synthetic_demo
+2026-12-01,Andhra Chicken Fry,11,synthetic_demo
+2026-12-02,Andhra Chicken Fry,15,synthetic_demo
+2026-12-03,Andhra Chicken Fry,14,synthetic_demo
+2026-12-04,Andhra Chicken Fry,17,synthetic_demo
+2026-12-05,Andhra Chicken Fry,18,synthetic_demo
+2026-12-06,Andhra Chicken Fry,16,synthetic_demo
+2026-06-10,Chicken Dum Biryani,22,synthetic_demo
+2026-06-11,Chicken Dum Biryani,22,synthetic_demo
+2026-06-12,Chicken Dum Biryani,26,synthetic_demo
+2026-06-13,Chicken Dum Biryani,28,synthetic_demo
+2026-06-14,Chicken Dum Biryani,24,synthetic_demo
+2026-06-15,Chicken Dum Biryani,20,synthetic_demo
+2026-06-16,Chicken Dum Biryani,19,synthetic_demo
+2026-06-17,Chicken Dum Biryani,20,synthetic_demo
+2026-06-18,Chicken Dum Biryani,24,synthetic_demo
+2026-06-19,Chicken Dum Biryani,23,synthetic_demo
+2026-06-20,Chicken Dum Biryani,30,synthetic_demo
+2026-06-21,Chicken Dum Biryani,27,synthetic_demo
+2026-06-22,Chicken Dum Biryani,18,synthetic_demo
+2026-06-23,Chicken Dum Biryani,21,synthetic_demo
+2026-06-24,Chicken Dum Biryani,22,synthetic_demo
+2026-06-25,Chicken Dum Biryani,21,synthetic_demo
+2026-06-26,Chicken Dum Biryani,26,synthetic_demo
+2026-06-27,Chicken Dum Biryani,27,synthetic_demo
+2026-06-28,Chicken Dum Biryani,24,synthetic_demo
+2026-06-29,Chicken Dum Biryani,19,synthetic_demo
+2026-06-30,Chicken Dum Biryani,19,synthetic_demo
+2026-07-01,Chicken Dum Biryani,24,synthetic_demo
+2026-07-02,Chicken Dum Biryani,24,synthetic_demo
+2026-07-03,Chicken Dum Biryani,23,synthetic_demo
+2026-07-04,Chicken Dum Biryani,30,synthetic_demo
+2026-07-05,Chicken Dum Biryani,26,synthetic_demo
+2026-07-06,Chicken Dum Biryani,17,synthetic_demo
+2026-07-07,Chicken Dum Biryani,21,synthetic_demo
+2026-07-08,Chicken Dum Biryani,22,synthetic_demo
+2026-07-09,Chicken Dum Biryani,21,synthetic_demo
+2026-07-10,Chicken Dum Biryani,25,synthetic_demo
+2026-07-11,Chicken Dum Biryani,26,synthetic_demo
+2026-07-12,Chicken Dum Biryani,29,synthetic_demo
+2026-07-13,Chicken Dum Biryani,19,synthetic_demo
+2026-07-14,Chicken Dum Biryani,19,synthetic_demo
+2026-07-15,Chicken Dum Biryani,24,synthetic_demo
+2026-07-16,Chicken Dum Biryani,23,synthetic_demo
+2026-07-17,Chicken Dum Biryani,22,synthetic_demo
+2026-07-18,Chicken Dum Biryani,29,synthetic_demo
+2026-07-19,Chicken Dum Biryani,26,synthetic_demo
+2026-07-20,Chicken Dum Biryani,17,synthetic_demo
+2026-07-21,Chicken Dum Biryani,21,synthetic_demo
+2026-07-22,Chicken Dum Biryani,21,synthetic_demo
+2026-07-23,Chicken Dum Biryani,25,synthetic_demo
+2026-07-24,Chicken Dum Biryani,25,synthetic_demo
+2026-07-25,Chicken Dum Biryani,26,synthetic_demo
+2026-07-26,Chicken Dum Biryani,29,synthetic_demo
+2026-07-27,Chicken Dum Biryani,19,synthetic_demo
+2026-07-28,Chicken Dum Biryani,18,synthetic_demo
+2026-07-29,Chicken Dum Biryani,23,synthetic_demo
+2026-07-30,Chicken Dum Biryani,23,synthetic_demo
+2026-07-31,Chicken Dum Biryani,22,synthetic_demo
+2026-08-01,Chicken Dum Biryani,29,synthetic_demo
+2026-08-02,Chicken Dum Biryani,25,synthetic_demo
+2026-08-03,Chicken Dum Biryani,21,synthetic_demo
+2026-08-04,Chicken Dum Biryani,20,synthetic_demo
+2026-08-05,Chicken Dum Biryani,21,synthetic_demo
+2026-08-06,Chicken Dum Biryani,25,synthetic_demo
+2026-08-07,Chicken Dum Biryani,24,synthetic_demo
+2026-08-08,Chicken Dum Biryani,25,synthetic_demo
+2026-08-09,Chicken Dum Biryani,28,synthetic_demo
+2026-08-10,Chicken Dum Biryani,18,synthetic_demo
+2026-08-11,Chicken Dum Biryani,18,synthetic_demo
+2026-08-12,Chicken Dum Biryani,23,synthetic_demo
+2026-08-13,Chicken Dum Biryani,22,synthetic_demo
+2026-08-14,Chicken Dum Biryani,27,synthetic_demo
+2026-08-15,Chicken Dum Biryani,28,synthetic_demo
+2026-08-16,Chicken Dum Biryani,25,synthetic_demo
+2026-08-17,Chicken Dum Biryani,20,synthetic_demo
+2026-08-18,Chicken Dum Biryani,20,synthetic_demo
+2026-08-19,Chicken Dum Biryani,20,synthetic_demo
+2026-08-20,Chicken Dum Biryani,24,synthetic_demo
+2026-08-21,Chicken Dum Biryani,24,synthetic_demo
+2026-08-22,Chicken Dum Biryani,25,synthetic_demo
+2026-08-23,Chicken Dum Biryani,27,synthetic_demo
+2026-08-24,Chicken Dum Biryani,18,synthetic_demo
+2026-08-25,Chicken Dum Biryani,22,synthetic_demo
+2026-08-26,Chicken Dum Biryani,22,synthetic_demo
+2026-08-27,Chicken Dum Biryani,22,synthetic_demo
+2026-08-28,Chicken Dum Biryani,26,synthetic_demo
+2026-08-29,Chicken Dum Biryani,28,synthetic_demo
+2026-08-30,Chicken Dum Biryani,24,synthetic_demo
+2026-08-31,Chicken Dum Biryani,20,synthetic_demo
+2026-09-01,Chicken Dum Biryani,19,synthetic_demo
+2026-09-02,Chicken Dum Biryani,20,synthetic_demo
+2026-09-03,Chicken Dum Biryani,24,synthetic_demo
+2026-09-04,Chicken Dum Biryani,23,synthetic_demo
+2026-09-05,Chicken Dum Biryani,30,synthetic_demo
+2026-09-06,Chicken Dum Biryani,27,synthetic_demo
+2026-09-07,Chicken Dum Biryani,18,synthetic_demo
+2026-09-08,Chicken Dum Biryani,21,synthetic_demo
+2026-09-09,Chicken Dum Biryani,22,synthetic_demo
+2026-09-10,Chicken Dum Biryani,21,synthetic_demo
+2026-09-11,Chicken Dum Biryani,26,synthetic_demo
+2026-09-12,Chicken Dum Biryani,27,synthetic_demo
+2026-09-13,Chicken Dum Biryani,24,synthetic_demo
+2026-09-14,Chicken Dum Biryani,19,synthetic_demo
+2026-09-15,Chicken Dum Biryani,19,synthetic_demo
+2026-09-16,Chicken Dum Biryani,24,synthetic_demo
+2026-09-17,Chicken Dum Biryani,24,synthetic_demo
+2026-09-18,Chicken Dum Biryani,23,synthetic_demo
+2026-09-19,Chicken Dum Biryani,30,synthetic_demo
+2026-09-20,Chicken Dum Biryani,26,synthetic_demo
+2026-09-21,Chicken Dum Biryani,17,synthetic_demo
+2026-09-22,Chicken Dum Biryani,21,synthetic_demo
+2026-09-23,Chicken Dum Biryani,22,synthetic_demo
+2026-09-24,Chicken Dum Biryani,21,synthetic_demo
+2026-09-25,Chicken Dum Biryani,25,synthetic_demo
+2026-09-26,Chicken Dum Biryani,26,synthetic_demo
+2026-09-27,Chicken Dum Biryani,29,synthetic_demo
+2026-09-28,Chicken Dum Biryani,19,synthetic_demo
+2026-09-29,Chicken Dum Biryani,19,synthetic_demo
+2026-09-30,Chicken Dum Biryani,24,synthetic_demo
+2026-10-01,Chicken Dum Biryani,23,synthetic_demo
+2026-10-02,Chicken Dum Biryani,22,synthetic_demo
+2026-10-03,Chicken Dum Biryani,29,synthetic_demo
+2026-10-04,Chicken Dum Biryani,26,synthetic_demo
+2026-10-05,Chicken Dum Biryani,17,synthetic_demo
+2026-10-06,Chicken Dum Biryani,21,synthetic_demo
+2026-10-07,Chicken Dum Biryani,21,synthetic_demo
+2026-10-08,Chicken Dum Biryani,25,synthetic_demo
+2026-10-09,Chicken Dum Biryani,25,synthetic_demo
+2026-10-10,Chicken Dum Biryani,26,synthetic_demo
+2026-10-11,Chicken Dum Biryani,29,synthetic_demo
+2026-10-12,Chicken Dum Biryani,19,synthetic_demo
+2026-10-13,Chicken Dum Biryani,18,synthetic_demo
+2026-10-14,Chicken Dum Biryani,23,synthetic_demo
+2026-10-15,Chicken Dum Biryani,23,synthetic_demo
+2026-10-16,Chicken Dum Biryani,22,synthetic_demo
+2026-10-17,Chicken Dum Biryani,29,synthetic_demo
+2026-10-18,Chicken Dum Biryani,25,synthetic_demo
+2026-10-19,Chicken Dum Biryani,21,synthetic_demo
+2026-10-20,Chicken Dum Biryani,20,synthetic_demo
+2026-10-21,Chicken Dum Biryani,21,synthetic_demo
+2026-10-22,Chicken Dum Biryani,25,synthetic_demo
+2026-10-23,Chicken Dum Biryani,24,synthetic_demo
+2026-10-24,Chicken Dum Biryani,25,synthetic_demo
+2026-10-25,Chicken Dum Biryani,28,synthetic_demo
+2026-10-26,Chicken Dum Biryani,18,synthetic_demo
+2026-10-27,Chicken Dum Biryani,18,synthetic_demo
+2026-10-28,Chicken Dum Biryani,23,synthetic_demo
+2026-10-29,Chicken Dum Biryani,22,synthetic_demo
+2026-10-30,Chicken Dum Biryani,27,synthetic_demo
+2026-10-31,Chicken Dum Biryani,28,synthetic_demo
+2026-11-01,Chicken Dum Biryani,25,synthetic_demo
+2026-11-02,Chicken Dum Biryani,20,synthetic_demo
+2026-11-03,Chicken Dum Biryani,20,synthetic_demo
+2026-11-04,Chicken Dum Biryani,20,synthetic_demo
+2026-11-05,Chicken Dum Biryani,24,synthetic_demo
+2026-11-06,Chicken Dum Biryani,24,synthetic_demo
+2026-11-07,Chicken Dum Biryani,25,synthetic_demo
+2026-11-08,Chicken Dum Biryani,27,synthetic_demo
+2026-11-09,Chicken Dum Biryani,18,synthetic_demo
+2026-11-10,Chicken Dum Biryani,22,synthetic_demo
+2026-11-11,Chicken Dum Biryani,22,synthetic_demo
+2026-11-12,Chicken Dum Biryani,22,synthetic_demo
+2026-11-13,Chicken Dum Biryani,26,synthetic_demo
+2026-11-14,Chicken Dum Biryani,28,synthetic_demo
+2026-11-15,Chicken Dum Biryani,24,synthetic_demo
+2026-11-16,Chicken Dum Biryani,20,synthetic_demo
+2026-11-17,Chicken Dum Biryani,19,synthetic_demo
+2026-11-18,Chicken Dum Biryani,20,synthetic_demo
+2026-11-19,Chicken Dum Biryani,24,synthetic_demo
+2026-11-20,Chicken Dum Biryani,23,synthetic_demo
+2026-11-21,Chicken Dum Biryani,30,synthetic_demo
+2026-11-22,Chicken Dum Biryani,27,synthetic_demo
+2026-11-23,Chicken Dum Biryani,18,synthetic_demo
+2026-11-24,Chicken Dum Biryani,21,synthetic_demo
+2026-11-25,Chicken Dum Biryani,22,synthetic_demo
+2026-11-26,Chicken Dum Biryani,21,synthetic_demo
+2026-11-27,Chicken Dum Biryani,26,synthetic_demo
+2026-11-28,Chicken Dum Biryani,27,synthetic_demo
+2026-11-29,Chicken Dum Biryani,24,synthetic_demo
+2026-11-30,Chicken Dum Biryani,19,synthetic_demo
+2026-12-01,Chicken Dum Biryani,19,synthetic_demo
+2026-12-02,Chicken Dum Biryani,24,synthetic_demo
+2026-12-03,Chicken Dum Biryani,24,synthetic_demo
+2026-12-04,Chicken Dum Biryani,23,synthetic_demo
+2026-12-05,Chicken Dum Biryani,30,synthetic_demo
+2026-12-06,Chicken Dum Biryani,26,synthetic_demo

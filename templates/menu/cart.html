@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Cart | VIYYALAVARI VINDHU</title>
+    <style>
+        body{margin:0;background:#f5f1e8;color:#183b2b;font-family:Arial,sans-serif;padding:30px}
+        .container{max-width:950px;margin:auto}
+        h1{color:#174832}
+        .card{background:white;padding:22px;margin:15px 0;border-radius:14px;box-shadow:0 5px 18px #0001}
+        .item{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
+        button,.btn{background:#174832;color:white;border:0;padding:11px 18px;border-radius:8px;text-decoration:none;cursor:pointer}
+        .danger{background:#9b3434}
+        input{width:55px;padding:8px}
+        .total{font-size:24px;font-weight:bold;color:#a17b25}
+        a{color:#174832}
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1>Your Shopping Cart</h1>
+    <a href="{% url 'menu' %}">← Continue Shopping</a>
+
+    {% for item in cart_items %}
+    <div class="card item">
+        <div>
+            <h3>{{ item.dish.name }}</h3>
+            <p>₹{{ item.dish.price }} × {{ item.quantity }}</p>
+            <strong>Subtotal: ₹{{ item.item_total }}</strong>
+        </div>
+
+        <form method="post" action="{% url 'update_cart' item.dish.id %}">
+            {% csrf_token %}
+            <input type="number" name="quantity" min="0" max="99" value="{{ item.quantity }}">
+            <button type="submit">Update</button>
+        </form>
+
+        <form method="post" action="{% url 'remove_from_cart' item.dish.id %}">
+            {% csrf_token %}
+            <button class="danger" type="submit">Remove</button>
+        </form>
+    </div>
+    {% empty %}
+    <div class="card">
+        <h3>Your cart is empty.</h3>
+        <a class="btn" href="{% url 'menu' %}">Browse Menu</a>
+    </div>
+    {% endfor %}
+
+    {% if cart_items %}
+    <div class="card">
+        <p>Total items: {{ total_quantity }}</p>
+        <p class="total">Total Bill: ₹{{ total }}</p>
+        <a class="btn" href="{% url 'checkout' %}">Proceed to Checkout</a>
+        <form method="post" action="{% url 'clear_cart' %}" style="display:inline">
+            {% csrf_token %}
+            <button class="danger" type="submit">Clear Cart</button>
+        </form>
+    </div>
+    {% endif %}
+</div>
+</body>
+</html>

@@ -1,0 +1,274 @@
+
+<style>
+    #vv-gemini-launcher {
+        position: fixed;
+        right: 24px;
+        bottom: 24px;
+        width: 62px;
+        height: 62px;
+        border: none;
+        border-radius: 50%;
+        background: linear-gradient(135deg, #075b43, #c49a45);
+        color: white;
+        font-size: 27px;
+        cursor: pointer;
+        z-index: 9998;
+        box-shadow: 0 6px 25px rgba(0,0,0,.28);
+    }
+
+    #vv-gemini-panel {
+        display: none;
+        position: fixed;
+        right: 24px;
+        bottom: 100px;
+        width: 350px;
+        max-width: calc(100vw - 30px);
+        height: 480px;
+        max-height: calc(100vh - 125px);
+        background: #fffdf6;
+        border: 1px solid #c49a45;
+        border-radius: 18px;
+        overflow: hidden;
+        z-index: 9999;
+        box-shadow: 0 12px 40px rgba(0,0,0,.25);
+        flex-direction: column;
+        font-family: Arial, sans-serif;
+    }
+
+    #vv-gemini-panel.open {
+        display: flex;
+    }
+
+    .vv-gemini-header {
+        background: linear-gradient(120deg, #064b38, #087354);
+        color: white;
+        padding: 16px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .vv-gemini-header strong {
+        font-size: 16px;
+    }
+
+    .vv-gemini-header small {
+        display: block;
+        margin-top: 4px;
+        color: #e8dfc2;
+    }
+
+    #vv-gemini-close {
+        background: transparent;
+        border: none;
+        color: white;
+        font-size: 24px;
+        cursor: pointer;
+    }
+
+    #vv-gemini-messages {
+        flex: 1;
+        overflow-y: auto;
+        padding: 14px;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .vv-gemini-message {
+        max-width: 85%;
+        padding: 11px 13px;
+        border-radius: 13px;
+        font-size: 14px;
+        line-height: 1.5;
+        overflow-wrap: anywhere;
+        white-space: pre-wrap;
+    }
+
+    .vv-gemini-bot {
+        background: #e9f2eb;
+        color: #173d2e;
+        align-self: flex-start;
+    }
+
+    .vv-gemini-user {
+        background: #075b43;
+        color: white;
+        align-self: flex-end;
+    }
+
+    #vv-gemini-status {
+        padding: 0 14px 8px;
+        color: #806b42;
+        font-size: 12px;
+    }
+
+    #vv-gemini-form {
+        display: flex;
+        gap: 8px;
+        padding: 12px;
+        border-top: 1px solid #e8dfc2;
+        background: white;
+    }
+
+    #vv-gemini-input {
+        flex: 1;
+        min-width: 0;
+        padding: 11px;
+        border: 1px solid #d6c69b;
+        border-radius: 10px;
+        outline: none;
+        font-size: 14px;
+    }
+
+    #vv-gemini-send {
+        padding: 0 16px;
+        border: none;
+        border-radius: 10px;
+        background: #075b43;
+        color: white;
+        cursor: pointer;
+    }
+
+    #vv-gemini-send:disabled {
+        opacity: .5;
+        cursor: not-allowed;
+    }
+
+    @media(max-width: 480px) {
+        #vv-gemini-panel {
+            right: 15px;
+            bottom: 88px;
+            width: calc(100vw - 30px);
+            height: 65vh;
+        }
+
+        #vv-gemini-launcher {
+            right: 18px;
+            bottom: 18px;
+        }
+    }
+</style>
+
+<button id="vv-gemini-launcher" type="button"
+        aria-label="Open AI food assistant">✦</button>
+
+<section id="vv-gemini-panel" aria-label="Gemini food assistant">
+    <header class="vv-gemini-header">
+        <div>
+            <strong>✦ Viyyala Vari Vindhu AI</strong>
+            <small>Your Telugu & English food assistant</small>
+        </div>
+        <button id="vv-gemini-close" type="button"
+                aria-label="Close chat">×</button>
+    </header>
+
+    <div id="vv-gemini-messages" aria-live="polite">
+        <div class="vv-gemini-message vv-gemini-bot">
+            Namaskaram! 🙏 Welcome!
+            Mee food preferences or budget cheppandi.
+            I'll help you choose delicious dishes!
+        </div>
+    </div>
+
+    <div id="vv-gemini-status"></div>
+
+    <form id="vv-gemini-form" method="post">
+        {% csrf_token %}
+        <input id="vv-gemini-input"
+               type="text"
+               name="message"
+               maxlength="300"
+               placeholder="Ask me about food..."
+               autocomplete="off"
+               required>
+        <button id="vv-gemini-send" type="submit">Send</button>
+    </form>
+</section>
+
+<script>
+(function () {
+    const launcher = document.getElementById("vv-gemini-launcher");
+    const panel = document.getElementById("vv-gemini-panel");
+    const closeButton = document.getElementById("vv-gemini-close");
+    const form = document.getElementById("vv-gemini-form");
+    const input = document.getElementById("vv-gemini-input");
+    const messages = document.getElementById("vv-gemini-messages");
+    const status = document.getElementById("vv-gemini-status");
+    const sendButton = document.getElementById("vv-gemini-send");
+
+    if (!launcher || !panel || !form) return;
+
+    launcher.addEventListener("click", function () {
+        panel.classList.add("open");
+        input.focus();
+    });
+
+    closeButton.addEventListener("click", function () {
+        panel.classList.remove("open");
+    });
+
+    function addMessage(text, type) {
+        const bubble = document.createElement("div");
+        bubble.className = "vv-gemini-message " +
+            (type === "user" ? "vv-gemini-user" : "vv-gemini-bot");
+        bubble.textContent = text;
+        messages.appendChild(bubble);
+        messages.scrollTop = messages.scrollHeight;
+    }
+
+    form.addEventListener("submit", async function (event) {
+        event.preventDefault();
+
+        const message = input.value.trim();
+        if (!message || sendButton.disabled) return;
+
+        addMessage(message, "user");
+        input.value = "";
+        sendButton.disabled = true;
+        status.textContent = "Gemini is thinking...";
+
+        try {
+            const response = await fetch(
+                "{% url 'gemini_chat_api' %}",
+                {
+                    method: "POST",
+                    body: new FormData(form),
+                    credentials: "same-origin",
+                    headers: {
+                        "X-Requested-With": "XMLHttpRequest"
+                    }
+                }
+            );
+
+            const data = await response.json();
+
+            if (!response.ok) {
+                throw new Error(data.error || "Unable to get a reply.");
+            }
+
+            addMessage(data.reply || "Sorry, please try again.", "bot");
+
+            if (Array.isArray(data.recommendations) &&
+                data.recommendations.length) {
+                const names = data.recommendations.map(function (item) {
+                    return item.name + " - ₹" + item.price;
+                }).join("\n");
+
+                addMessage("Recommended dishes:\n" + names, "bot");
+            }
+
+        } catch (error) {
+            addMessage(
+                error.message || "Something went wrong. Please try again.",
+                "bot"
+            );
+        } finally {
+            status.textContent = "";
+            sendButton.disabled = false;
+            input.focus();
+        }
+    });
+})();
+</script>
+

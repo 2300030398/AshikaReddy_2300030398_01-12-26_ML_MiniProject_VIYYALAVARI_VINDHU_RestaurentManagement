@@ -1,0 +1,150 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Viyyala Vari Vindhu | Royal South Indian Dining</title>
+    <meta name="description" content="Experience the royal taste of tradition at Viyyala Vari Vindhu. Discover authentic South Indian cuisine with a modern dining experience.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+<header class="navbar" id="navbar">
+    <div class="nav-container">
+        <a href="#home" class="logo">
+            <span class="logo-symbol">✦</span>
+            <span class="logo-text">VIYYALAVARI<small>VINDHU</small></span>
+        </a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+        <nav class="nav-links" id="navLinks">
+            <a href="#home" class="nav-link active">Home</a>
+            <a href="#about" class="nav-link">About</a>
+            <a href="#contact" class="nav-link">Contact</a>
+            <a href="/login/" class="login-btn">Login <span>↗</span></a>
+        </nav>
+    </div>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-background"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-decoration decoration-one">✦</div>
+    <div class="hero-decoration decoration-two">❋</div>
+    <div class="hero-content">
+        <div class="hero-label"><span></span>AUTHENTIC SOUTH INDIAN CUISINE<span></span></div>
+        <h1>Experience the<br><span>Royal Taste</span><br>of Tradition</h1>
+        <p>Where timeless South Indian recipes meet royal hospitality. Every meal tells a story, every flavour creates a memory.</p>
+        <div class="hero-buttons">
+            <a href="/login/" class="btn btn-gold">Begin Your Dining Experience <span>↗</span></a>
+            <a href="#about" class="btn btn-outline">Discover Our Story</a>
+        </div>
+        <div class="hero-bottom">
+            <div class="hero-stat"><strong>100%</strong><span>Authentic Taste</span></div>
+            <div class="hero-divider"></div>
+            <div class="hero-stat"><strong>Fresh</strong><span>Every Single Day</span></div>
+            <div class="hero-divider"></div>
+            <div class="hero-stat"><strong>Royal</strong><span>Dining Experience</span></div>
+        </div>
+    </div>
+    <a href="#about" class="scroll-indicator"><span>SCROLL TO EXPLORE</span><div class="scroll-line"></div></a>
+</section>
+
+<section class="intro-section">
+    <div class="intro-ornament">✦</div>
+    <p class="section-label">A CELEBRATION OF HERITAGE</p>
+    <h2>More Than a Meal,<br><span>A Tradition Served With Love.</span></h2>
+    <p class="intro-description">Inspired by the richness of Andhra cuisine, Viyyala Vari Vindhu brings together authentic recipes, aromatic spices and the warmth of traditional hospitality.</p>
+</section>
+
+<section class="about-section section-padding" id="about">
+    <div class="about-container">
+        <div class="about-images reveal">
+            <div class="about-main-image"></div>
+            <div class="about-small-image"></div>
+            <div class="about-experience"><span>✦</span><strong>Tradition</strong><small>In Every Bite</small></div>
+        </div>
+        <div class="about-content reveal">
+            <p class="section-label">OUR STORY</p>
+            <h2>Rooted in Tradition.<br><span>Crafted With Passion.</span></h2>
+            <p>Welcome to Viyyala Vari Vindhu, where food is not just prepared but celebrated. Our culinary philosophy is inspired by the traditional flavours of Andhra Pradesh and the richness of South Indian hospitality.</p>
+            <p>From carefully selected ingredients to the perfect blend of spices, every dish reflects our commitment to freshness, authenticity and unforgettable taste.</p>
+            <a href="#contact" class="text-link">Experience Our Hospitality <span>→</span></a>
+        </div>
+    </div>
+</section>
+
+<section class="special-section">
+    <div class="special-image"></div>
+    <div class="special-overlay"></div>
+    <div class="special-content reveal">
+        <p class="section-label">THE ART OF AUTHENTIC COOKING</p>
+        <h2>A Feast Fit<br><span>For Royalty.</span></h2>
+        <p>Experience the irresistible richness of traditional Andhra flavours, where every spice has a purpose and every recipe carries a legacy.</p>
+        <a href="/login/" class="btn btn-gold">Explore Our Restaurant <span>↗</span></a>
+    </div>
+</section>
+
+<section class="features-section section-padding">
+    <div class="section-heading reveal">
+        <p class="section-label">THE VIYYALA VARI PROMISE</p>
+        <h2>Why Dine <span>With Us?</span></h2>
+        <p>We believe great dining begins with great values.</p>
+    </div>
+    <div class="features-grid">
+        <div class="feature-card reveal"><div class="feature-icon">✦</div><h3>Authentic Recipes</h3><p>Traditional South Indian recipes prepared with authentic flavours and culinary passion.</p></div>
+        <div class="feature-card reveal"><div class="feature-icon">❋</div><h3>Fresh Ingredients</h3><p>Carefully selected ingredients to ensure freshness, quality and delicious taste.</p></div>
+        <div class="feature-card reveal"><div class="feature-icon">♛</div><h3>Royal Hospitality</h3><p>A welcoming dining atmosphere where every guest is treated with warmth and respect.</p></div>
+        <div class="feature-card reveal"><div class="feature-icon">◈</div><h3>Smart Experience</h3><p>A modern restaurant experience powered by intelligent management and technology.</p></div>
+    </div>
+</section>
+
+<section class="contact-section section-padding" id="contact">
+    <div class="contact-container">
+        <div class="contact-content reveal">
+            <p class="section-label">YOUR TABLE AWAITS</p>
+            <h2>Come Hungry.<br><span>Leave With Memories.</span></h2>
+            <p>Join us for a memorable dining experience. Discover authentic flavours and experience the warmth of traditional hospitality.</p>
+            <div class="contact-info">
+                <div><span class="contact-icon">⌖</span><p><strong>Visit Us</strong><small>Visit Viyyala Vari Vindhu</small></p></div>
+                <div><span class="contact-icon">✉</span><p><strong>Email Us</strong><small>info@viyy alavarivindhu.com</small></p></div>
+            </div>
+            <a href="mailto:info@viyy alavarivindhu.com" class="btn btn-gold">Get In Touch <span>↗</span></a>
+        </div>
+        <div class="contact-image reveal">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1000&q=85" alt="Elegant restaurant dining interior">
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="footer-main">
+        <div class="footer-brand">
+            <a href="#home" class="logo"><span class="logo-symbol">✦</span><span class="logo-text">VIYYALAVARI<small>VINDHU</small></span></a>
+            <p>Celebrating the timeless heritage of South Indian cuisine with royal flavours and heartfelt hospitality.</p>
+        </div>
+        <div class="footer-links">
+            <h4>Explore</h4>
+            <a href="#home">Home</a>
+            <a href="#about">Our Story</a>
+            <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-links">
+            <h4>Quick Access</h4>
+            <a href="/login/">Login</a>
+            <a href="#contact">Get In Touch</a>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>© 2026 Viyyala Vari Vindhu. All Rights Reserved.</p>
+        <p>Crafted with <span>♥</span> for the love of food.</p>
+    </div>
+</footer>
+<button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+<script src="{% static 'js/script.js' %}"></script>
+</body>
+</html>

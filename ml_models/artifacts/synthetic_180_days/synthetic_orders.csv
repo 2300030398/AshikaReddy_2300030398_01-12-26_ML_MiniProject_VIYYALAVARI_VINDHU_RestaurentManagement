@@ -1,0 +1,1988 @@
+﻿order_id,order_date,customer_id,dish_name,category,quantity,unit_price,line_total
+SYN-001-002,2026-06-10,2,Chicken Biryani,Main Course,1,220,220
+SYN-001-002,2026-06-10,2,Veg Biryani,Main Course,3,170,510
+SYN-001-002,2026-06-10,2,Fresh Lime Juice,Beverages,1,50,50
+SYN-001-010,2026-06-10,10,Veg Biryani,Main Course,3,170,510
+SYN-001-010,2026-06-10,10,Chicken Biryani,Main Course,2,220,440
+SYN-001-010,2026-06-10,10,Butter Naan,Bread,1,40,40
+SYN-001-029,2026-06-10,29,Fresh Lime Juice,Beverages,1,50,50
+SYN-001-029,2026-06-10,29,Masala Dosa,Breakfast,1,100,100
+SYN-001-029,2026-06-10,29,Gulab Jamun,Dessert,3,60,180
+SYN-001-049,2026-06-10,49,Masala Dosa,Breakfast,1,100,100
+SYN-001-049,2026-06-10,49,Idli,Breakfast,2,50,100
+SYN-001-049,2026-06-10,49,Chicken Biryani,Main Course,1,220,220
+SYN-002-005,2026-06-11,5,Gulab Jamun,Dessert,1,60,60
+SYN-002-005,2026-06-11,5,Fresh Lime Juice,Beverages,1,50,50
+SYN-002-005,2026-06-11,5,Paneer Butter Masala,Main Course,2,190,380
+SYN-002-009,2026-06-11,9,Paneer Butter Masala,Main Course,2,190,380
+SYN-002-009,2026-06-11,9,Masala Dosa,Breakfast,3,100,300
+SYN-002-009,2026-06-11,9,Chicken Biryani,Main Course,3,220,660
+SYN-002-014,2026-06-11,14,Gulab Jamun,Dessert,1,60,60
+SYN-002-014,2026-06-11,14,Masala Dosa,Breakfast,1,100,100
+SYN-002-014,2026-06-11,14,Idli,Breakfast,1,50,50
+SYN-002-016,2026-06-11,16,Idli,Breakfast,3,50,150
+SYN-002-016,2026-06-11,16,Gulab Jamun,Dessert,4,60,240
+SYN-002-016,2026-06-11,16,Butter Naan,Bread,1,40,40
+SYN-002-022,2026-06-11,22,Gulab Jamun,Dessert,2,60,120
+SYN-002-023,2026-06-11,23,Idli,Breakfast,4,50,200
+SYN-002-023,2026-06-11,23,Fresh Lime Juice,Beverages,2,50,100
+SYN-002-025,2026-06-11,25,Paneer Butter Masala,Main Course,2,190,380
+SYN-002-025,2026-06-11,25,Masala Dosa,Breakfast,1,100,100
+SYN-002-034,2026-06-11,34,Idli,Breakfast,3,50,150
+SYN-002-034,2026-06-11,34,Masala Dosa,Breakfast,2,100,200
+SYN-002-034,2026-06-11,34,Paneer Butter Masala,Main Course,3,190,570
+SYN-002-049,2026-06-11,49,Masala Dosa,Breakfast,1,100,100
+SYN-003-012,2026-06-12,12,Idli,Breakfast,2,50,100
+SYN-003-012,2026-06-12,12,Gulab Jamun,Dessert,4,60,240
+SYN-003-022,2026-06-12,22,Butter Naan,Bread,2,40,80
+SYN-003-041,2026-06-12,41,Gulab Jamun,Dessert,1,60,60
+SYN-003-041,2026-06-12,41,Veg Biryani,Main Course,1,170,170
+SYN-003-041,2026-06-12,41,Butter Naan,Bread,2,40,80
+SYN-003-046,2026-06-12,46,Chicken Biryani,Main Course,3,220,660
+SYN-003-046,2026-06-12,46,Paneer Butter Masala,Main Course,1,190,190
+SYN-003-046,2026-06-12,46,Veg Biryani,Main Course,3,170,510
+SYN-003-047,2026-06-12,47,Butter Naan,Bread,2,40,80
+SYN-004-014,2026-06-13,14,Idli,Breakfast,2,50,100
+SYN-004-014,2026-06-13,14,Chicken Biryani,Main Course,2,220,440
+SYN-004-014,2026-06-13,14,Butter Naan,Bread,2,40,80
+SYN-004-030,2026-06-13,30,Veg Biryani,Main Course,1,170,170
+SYN-004-034,2026-06-13,34,Gulab Jamun,Dessert,3,60,180
+SYN-004-049,2026-06-13,49,Masala Dosa,Breakfast,3,100,300
+SYN-005-001,2026-06-14,1,Masala Dosa,Breakfast,3,100,300
+SYN-005-004,2026-06-14,4,Gulab Jamun,Dessert,2,60,120
+SYN-005-006,2026-06-14,6,Masala Dosa,Breakfast,1,100,100
+SYN-005-006,2026-06-14,6,Chicken Biryani,Main Course,3,220,660
+SYN-005-006,2026-06-14,6,Veg Biryani,Main Course,2,170,340
+SYN-005-015,2026-06-14,15,Paneer Butter Masala,Main Course,1,190,190
+SYN-005-017,2026-06-14,17,Masala Dosa,Breakfast,2,100,200
+SYN-005-017,2026-06-14,17,Idli,Breakfast,2,50,100
+SYN-005-023,2026-06-14,23,Masala Dosa,Breakfast,3,100,300
+SYN-005-028,2026-06-14,28,Gulab Jamun,Dessert,3,60,180
+SYN-005-038,2026-06-14,38,Gulab Jamun,Dessert,2,60,120
+SYN-005-038,2026-06-14,38,Paneer Butter Masala,Main Course,3,190,570
+SYN-005-042,2026-06-14,42,Idli,Breakfast,2,50,100
+SYN-006-026,2026-06-15,26,Fresh Lime Juice,Beverages,2,50,100
+SYN-006-026,2026-06-15,26,Idli,Breakfast,3,50,150
+SYN-006-026,2026-06-15,26,Butter Naan,Bread,3,40,120
+SYN-006-040,2026-06-15,40,Butter Naan,Bread,3,40,120
+SYN-006-044,2026-06-15,44,Masala Dosa,Breakfast,1,100,100
+SYN-006-049,2026-06-15,49,Butter Naan,Bread,3,40,120
+SYN-006-049,2026-06-15,49,Fresh Lime Juice,Beverages,1,50,50
+SYN-007-011,2026-06-16,11,Gulab Jamun,Dessert,3,60,180
+SYN-007-011,2026-06-16,11,Paneer Butter Masala,Main Course,3,190,570
+SYN-007-011,2026-06-16,11,Chicken Biryani,Main Course,4,220,880
+SYN-007-019,2026-06-16,19,Chicken Biryani,Main Course,1,220,220
+SYN-007-019,2026-06-16,19,Paneer Butter Masala,Main Course,3,190,570
+SYN-007-019,2026-06-16,19,Butter Naan,Bread,2,40,80
+SYN-007-020,2026-06-16,20,Idli,Breakfast,2,50,100
+SYN-007-020,2026-06-16,20,Fresh Lime Juice,Beverages,1,50,50
+SYN-007-033,2026-06-16,33,Masala Dosa,Breakfast,2,100,200
+SYN-007-033,2026-06-16,33,Fresh Lime Juice,Beverages,3,50,150
+SYN-007-034,2026-06-16,34,Fresh Lime Juice,Beverages,1,50,50
+SYN-007-040,2026-06-16,40,Veg Biryani,Main Course,2,170,340
+SYN-007-040,2026-06-16,40,Chicken Biryani,Main Course,3,220,660
+SYN-007-044,2026-06-16,44,Veg Biryani,Main Course,2,170,340
+SYN-007-044,2026-06-16,44,Gulab Jamun,Dessert,3,60,180
+SYN-007-048,2026-06-16,48,Idli,Breakfast,3,50,150
+SYN-007-048,2026-06-16,48,Masala Dosa,Breakfast,1,100,100
+SYN-007-048,2026-06-16,48,Fresh Lime Juice,Beverages,2,50,100
+SYN-008-017,2026-06-17,17,Idli,Breakfast,4,50,200
+SYN-008-017,2026-06-17,17,Masala Dosa,Breakfast,1,100,100
+SYN-008-040,2026-06-17,40,Veg Biryani,Main Course,3,170,510
+SYN-008-044,2026-06-17,44,Gulab Jamun,Dessert,3,60,180
+SYN-008-044,2026-06-17,44,Fresh Lime Juice,Beverages,1,50,50
+SYN-008-048,2026-06-17,48,Idli,Breakfast,4,50,200
+SYN-008-048,2026-06-17,48,Chicken Biryani,Main Course,1,220,220
+SYN-008-048,2026-06-17,48,Paneer Butter Masala,Main Course,2,190,380
+SYN-009-001,2026-06-18,1,Masala Dosa,Breakfast,3,100,300
+SYN-009-001,2026-06-18,1,Chicken Biryani,Main Course,3,220,660
+SYN-009-001,2026-06-18,1,Veg Biryani,Main Course,2,170,340
+SYN-009-003,2026-06-18,3,Gulab Jamun,Dessert,3,60,180
+SYN-009-003,2026-06-18,3,Chicken Biryani,Main Course,3,220,660
+SYN-009-003,2026-06-18,3,Veg Biryani,Main Course,2,170,340
+SYN-009-014,2026-06-18,14,Fresh Lime Juice,Beverages,2,50,100
+SYN-009-014,2026-06-18,14,Masala Dosa,Breakfast,1,100,100
+SYN-009-014,2026-06-18,14,Idli,Breakfast,1,50,50
+SYN-009-024,2026-06-18,24,Idli,Breakfast,4,50,200
+SYN-009-032,2026-06-18,32,Idli,Breakfast,2,50,100
+SYN-009-032,2026-06-18,32,Veg Biryani,Main Course,1,170,170
+SYN-009-037,2026-06-18,37,Butter Naan,Bread,3,40,120
+SYN-009-037,2026-06-18,37,Veg Biryani,Main Course,2,170,340
+SYN-009-047,2026-06-18,47,Veg Biryani,Main Course,2,170,340
+SYN-009-047,2026-06-18,47,Paneer Butter Masala,Main Course,1,190,190
+SYN-009-047,2026-06-18,47,Butter Naan,Bread,2,40,80
+SYN-010-008,2026-06-19,8,Paneer Butter Masala,Main Course,3,190,570
+SYN-010-008,2026-06-19,8,Chicken Biryani,Main Course,2,220,440
+SYN-010-008,2026-06-19,8,Veg Biryani,Main Course,2,170,340
+SYN-010-012,2026-06-19,12,Idli,Breakfast,1,50,50
+SYN-010-012,2026-06-19,12,Chicken Biryani,Main Course,3,220,660
+SYN-010-012,2026-06-19,12,Paneer Butter Masala,Main Course,3,190,570
+SYN-010-024,2026-06-19,24,Gulab Jamun,Dessert,1,60,60
+SYN-010-024,2026-06-19,24,Masala Dosa,Breakfast,2,100,200
+SYN-010-024,2026-06-19,24,Paneer Butter Masala,Main Course,2,190,380
+SYN-010-027,2026-06-19,27,Masala Dosa,Breakfast,1,100,100
+SYN-011-007,2026-06-20,7,Chicken Biryani,Main Course,3,220,660
+SYN-011-013,2026-06-20,13,Chicken Biryani,Main Course,2,220,440
+SYN-011-014,2026-06-20,14,Gulab Jamun,Dessert,1,60,60
+SYN-011-014,2026-06-20,14,Chicken Biryani,Main Course,3,220,660
+SYN-011-014,2026-06-20,14,Paneer Butter Masala,Main Course,1,190,190
+SYN-011-018,2026-06-20,18,Butter Naan,Bread,2,40,80
+SYN-011-018,2026-06-20,18,Idli,Breakfast,2,50,100
+SYN-011-018,2026-06-20,18,Veg Biryani,Main Course,1,170,170
+SYN-011-035,2026-06-20,35,Chicken Biryani,Main Course,1,220,220
+SYN-011-035,2026-06-20,35,Paneer Butter Masala,Main Course,1,190,190
+SYN-011-039,2026-06-20,39,Butter Naan,Bread,1,40,40
+SYN-011-039,2026-06-20,39,Paneer Butter Masala,Main Course,3,190,570
+SYN-011-039,2026-06-20,39,Gulab Jamun,Dessert,2,60,120
+SYN-012-001,2026-06-21,1,Idli,Breakfast,1,50,50
+SYN-012-001,2026-06-21,1,Butter Naan,Bread,3,40,120
+SYN-012-009,2026-06-21,9,Butter Naan,Bread,3,40,120
+SYN-012-016,2026-06-21,16,Paneer Butter Masala,Main Course,2,190,380
+SYN-012-016,2026-06-21,16,Butter Naan,Bread,3,40,120
+SYN-012-016,2026-06-21,16,Masala Dosa,Breakfast,1,100,100
+SYN-012-020,2026-06-21,20,Fresh Lime Juice,Beverages,1,50,50
+SYN-012-024,2026-06-21,24,Masala Dosa,Breakfast,3,100,300
+SYN-012-024,2026-06-21,24,Paneer Butter Masala,Main Course,3,190,570
+SYN-012-024,2026-06-21,24,Veg Biryani,Main Course,3,170,510
+SYN-012-027,2026-06-21,27,Chicken Biryani,Main Course,3,220,660
+SYN-012-027,2026-06-21,27,Paneer Butter Masala,Main Course,3,190,570
+SYN-012-033,2026-06-21,33,Veg Biryani,Main Course,2,170,340
+SYN-012-033,2026-06-21,33,Butter Naan,Bread,3,40,120
+SYN-012-034,2026-06-21,34,Paneer Butter Masala,Main Course,2,190,380
+SYN-012-034,2026-06-21,34,Gulab Jamun,Dessert,3,60,180
+SYN-012-034,2026-06-21,34,Veg Biryani,Main Course,1,170,170
+SYN-012-037,2026-06-21,37,Masala Dosa,Breakfast,2,100,200
+SYN-012-037,2026-06-21,37,Gulab Jamun,Dessert,1,60,60
+SYN-012-037,2026-06-21,37,Chicken Biryani,Main Course,3,220,660
+SYN-012-044,2026-06-21,44,Veg Biryani,Main Course,1,170,170
+SYN-013-011,2026-06-22,11,Gulab Jamun,Dessert,1,60,60
+SYN-013-011,2026-06-22,11,Veg Biryani,Main Course,2,170,340
+SYN-013-018,2026-06-22,18,Fresh Lime Juice,Beverages,3,50,150
+SYN-013-018,2026-06-22,18,Masala Dosa,Breakfast,4,100,400
+SYN-013-037,2026-06-22,37,Masala Dosa,Breakfast,3,100,300
+SYN-013-037,2026-06-22,37,Fresh Lime Juice,Beverages,3,50,150
+SYN-013-037,2026-06-22,37,Paneer Butter Masala,Main Course,3,190,570
+SYN-013-039,2026-06-22,39,Veg Biryani,Main Course,3,170,510
+SYN-013-039,2026-06-22,39,Butter Naan,Bread,2,40,80
+SYN-013-041,2026-06-22,41,Masala Dosa,Breakfast,4,100,400
+SYN-013-041,2026-06-22,41,Idli,Breakfast,3,50,150
+SYN-013-042,2026-06-22,42,Paneer Butter Masala,Main Course,3,190,570
+SYN-013-042,2026-06-22,42,Masala Dosa,Breakfast,3,100,300
+SYN-013-046,2026-06-22,46,Gulab Jamun,Dessert,3,60,180
+SYN-013-046,2026-06-22,46,Veg Biryani,Main Course,3,170,510
+SYN-014-018,2026-06-23,18,Veg Biryani,Main Course,3,170,510
+SYN-014-018,2026-06-23,18,Paneer Butter Masala,Main Course,2,190,380
+SYN-014-018,2026-06-23,18,Butter Naan,Bread,3,40,120
+SYN-014-027,2026-06-23,27,Paneer Butter Masala,Main Course,2,190,380
+SYN-014-027,2026-06-23,27,Butter Naan,Bread,2,40,80
+SYN-014-027,2026-06-23,27,Idli,Breakfast,3,50,150
+SYN-014-030,2026-06-23,30,Butter Naan,Bread,3,40,120
+SYN-014-030,2026-06-23,30,Masala Dosa,Breakfast,1,100,100
+SYN-014-030,2026-06-23,30,Idli,Breakfast,1,50,50
+SYN-014-032,2026-06-23,32,Fresh Lime Juice,Beverages,4,50,200
+SYN-014-032,2026-06-23,32,Veg Biryani,Main Course,2,170,340
+SYN-014-033,2026-06-23,33,Veg Biryani,Main Course,2,170,340
+SYN-014-033,2026-06-23,33,Paneer Butter Masala,Main Course,3,190,570
+SYN-014-033,2026-06-23,33,Gulab Jamun,Dessert,3,60,180
+SYN-014-044,2026-06-23,44,Fresh Lime Juice,Beverages,2,50,100
+SYN-014-045,2026-06-23,45,Butter Naan,Bread,2,40,80
+SYN-014-045,2026-06-23,45,Fresh Lime Juice,Beverages,2,50,100
+SYN-014-048,2026-06-23,48,Fresh Lime Juice,Beverages,2,50,100
+SYN-015-019,2026-06-24,19,Gulab Jamun,Dessert,2,60,120
+SYN-015-033,2026-06-24,33,Paneer Butter Masala,Main Course,1,190,190
+SYN-015-033,2026-06-24,33,Idli,Breakfast,1,50,50
+SYN-015-033,2026-06-24,33,Fresh Lime Juice,Beverages,3,50,150
+SYN-015-034,2026-06-24,34,Chicken Biryani,Main Course,1,220,220
+SYN-015-038,2026-06-24,38,Veg Biryani,Main Course,1,170,170
+SYN-015-042,2026-06-24,42,Chicken Biryani,Main Course,1,220,220
+SYN-015-042,2026-06-24,42,Veg Biryani,Main Course,3,170,510
+SYN-015-042,2026-06-24,42,Idli,Breakfast,2,50,100
+SYN-015-044,2026-06-24,44,Masala Dosa,Breakfast,3,100,300
+SYN-015-044,2026-06-24,44,Veg Biryani,Main Course,2,170,340
+SYN-015-044,2026-06-24,44,Idli,Breakfast,3,50,150
+SYN-016-011,2026-06-25,11,Masala Dosa,Breakfast,1,100,100
+SYN-016-012,2026-06-25,12,Idli,Breakfast,3,50,150
+SYN-016-012,2026-06-25,12,Chicken Biryani,Main Course,3,220,660
+SYN-016-015,2026-06-25,15,Butter Naan,Bread,2,40,80
+SYN-016-015,2026-06-25,15,Fresh Lime Juice,Beverages,2,50,100
+SYN-016-015,2026-06-25,15,Veg Biryani,Main Course,2,170,340
+SYN-016-029,2026-06-25,29,Gulab Jamun,Dessert,1,60,60
+SYN-016-029,2026-06-25,29,Paneer Butter Masala,Main Course,2,190,380
+SYN-016-029,2026-06-25,29,Veg Biryani,Main Course,1,170,170
+SYN-016-039,2026-06-25,39,Chicken Biryani,Main Course,2,220,440
+SYN-017-001,2026-06-26,1,Paneer Butter Masala,Main Course,1,190,190
+SYN-017-011,2026-06-26,11,Veg Biryani,Main Course,2,170,340
+SYN-017-021,2026-06-26,21,Paneer Butter Masala,Main Course,3,190,570
+SYN-017-029,2026-06-26,29,Veg Biryani,Main Course,2,170,340
+SYN-017-038,2026-06-26,38,Paneer Butter Masala,Main Course,3,190,570
+SYN-017-038,2026-06-26,38,Butter Naan,Bread,4,40,160
+SYN-017-040,2026-06-26,40,Fresh Lime Juice,Beverages,2,50,100
+SYN-017-040,2026-06-26,40,Paneer Butter Masala,Main Course,1,190,190
+SYN-017-043,2026-06-26,43,Veg Biryani,Main Course,4,170,680
+SYN-017-043,2026-06-26,43,Masala Dosa,Breakfast,2,100,200
+SYN-017-044,2026-06-26,44,Gulab Jamun,Dessert,1,60,60
+SYN-017-044,2026-06-26,44,Fresh Lime Juice,Beverages,3,50,150
+SYN-017-049,2026-06-26,49,Masala Dosa,Breakfast,2,100,200
+SYN-017-049,2026-06-26,49,Butter Naan,Bread,2,40,80
+SYN-018-003,2026-06-27,3,Gulab Jamun,Dessert,2,60,120
+SYN-018-029,2026-06-27,29,Veg Biryani,Main Course,1,170,170
+SYN-018-029,2026-06-27,29,Chicken Biryani,Main Course,4,220,880
+SYN-018-030,2026-06-27,30,Chicken Biryani,Main Course,3,220,660
+SYN-018-030,2026-06-27,30,Masala Dosa,Breakfast,3,100,300
+SYN-018-030,2026-06-27,30,Idli,Breakfast,2,50,100
+SYN-018-032,2026-06-27,32,Masala Dosa,Breakfast,1,100,100
+SYN-018-038,2026-06-27,38,Veg Biryani,Main Course,3,170,510
+SYN-018-038,2026-06-27,38,Chicken Biryani,Main Course,1,220,220
+SYN-018-041,2026-06-27,41,Fresh Lime Juice,Beverages,2,50,100
+SYN-018-041,2026-06-27,41,Paneer Butter Masala,Main Course,1,190,190
+SYN-018-041,2026-06-27,41,Chicken Biryani,Main Course,3,220,660
+SYN-018-047,2026-06-27,47,Paneer Butter Masala,Main Course,3,190,570
+SYN-018-047,2026-06-27,47,Veg Biryani,Main Course,3,170,510
+SYN-018-048,2026-06-27,48,Butter Naan,Bread,2,40,80
+SYN-018-048,2026-06-27,48,Fresh Lime Juice,Beverages,2,50,100
+SYN-018-048,2026-06-27,48,Masala Dosa,Breakfast,1,100,100
+SYN-019-001,2026-06-28,1,Paneer Butter Masala,Main Course,1,190,190
+SYN-019-001,2026-06-28,1,Fresh Lime Juice,Beverages,2,50,100
+SYN-019-001,2026-06-28,1,Gulab Jamun,Dessert,1,60,60
+SYN-019-020,2026-06-28,20,Fresh Lime Juice,Beverages,3,50,150
+SYN-019-020,2026-06-28,20,Butter Naan,Bread,3,40,120
+SYN-019-022,2026-06-28,22,Butter Naan,Bread,2,40,80
+SYN-019-035,2026-06-28,35,Butter Naan,Bread,1,40,40
+SYN-019-038,2026-06-28,38,Butter Naan,Bread,2,40,80
+SYN-019-046,2026-06-28,46,Paneer Butter Masala,Main Course,1,190,190
+SYN-019-046,2026-06-28,46,Idli,Breakfast,1,50,50
+SYN-020-001,2026-06-29,1,Gulab Jamun,Dessert,3,60,180
+SYN-020-012,2026-06-29,12,Idli,Breakfast,1,50,50
+SYN-020-012,2026-06-29,12,Fresh Lime Juice,Beverages,1,50,50
+SYN-020-014,2026-06-29,14,Fresh Lime Juice,Beverages,2,50,100
+SYN-020-027,2026-06-29,27,Idli,Breakfast,2,50,100
+SYN-020-027,2026-06-29,27,Gulab Jamun,Dessert,4,60,240
+SYN-020-027,2026-06-29,27,Chicken Biryani,Main Course,1,220,220
+SYN-020-040,2026-06-29,40,Gulab Jamun,Dessert,2,60,120
+SYN-020-040,2026-06-29,40,Paneer Butter Masala,Main Course,1,190,190
+SYN-020-040,2026-06-29,40,Butter Naan,Bread,1,40,40
+SYN-020-041,2026-06-29,41,Masala Dosa,Breakfast,2,100,200
+SYN-020-041,2026-06-29,41,Gulab Jamun,Dessert,3,60,180
+SYN-020-041,2026-06-29,41,Idli,Breakfast,2,50,100
+SYN-020-047,2026-06-29,47,Idli,Breakfast,2,50,100
+SYN-021-002,2026-06-30,2,Butter Naan,Bread,1,40,40
+SYN-021-002,2026-06-30,2,Chicken Biryani,Main Course,2,220,440
+SYN-021-014,2026-06-30,14,Veg Biryani,Main Course,3,170,510
+SYN-021-014,2026-06-30,14,Butter Naan,Bread,3,40,120
+SYN-021-031,2026-06-30,31,Chicken Biryani,Main Course,1,220,220
+SYN-021-031,2026-06-30,31,Fresh Lime Juice,Beverages,1,50,50
+SYN-021-031,2026-06-30,31,Gulab Jamun,Dessert,2,60,120
+SYN-021-041,2026-06-30,41,Veg Biryani,Main Course,2,170,340
+SYN-021-041,2026-06-30,41,Butter Naan,Bread,2,40,80
+SYN-021-049,2026-06-30,49,Chicken Biryani,Main Course,3,220,660
+SYN-021-049,2026-06-30,49,Veg Biryani,Main Course,3,170,510
+SYN-022-007,2026-07-01,7,Gulab Jamun,Dessert,3,60,180
+SYN-022-019,2026-07-01,19,Fresh Lime Juice,Beverages,2,50,100
+SYN-022-019,2026-07-01,19,Paneer Butter Masala,Main Course,1,190,190
+SYN-022-022,2026-07-01,22,Masala Dosa,Breakfast,3,100,300
+SYN-022-023,2026-07-01,23,Paneer Butter Masala,Main Course,3,190,570
+SYN-022-023,2026-07-01,23,Chicken Biryani,Main Course,1,220,220
+SYN-022-029,2026-07-01,29,Veg Biryani,Main Course,1,170,170
+SYN-022-033,2026-07-01,33,Masala Dosa,Breakfast,1,100,100
+SYN-022-033,2026-07-01,33,Gulab Jamun,Dessert,1,60,60
+SYN-022-033,2026-07-01,33,Chicken Biryani,Main Course,2,220,440
+SYN-022-043,2026-07-01,43,Butter Naan,Bread,2,40,80
+SYN-022-043,2026-07-01,43,Idli,Breakfast,2,50,100
+SYN-022-043,2026-07-01,43,Paneer Butter Masala,Main Course,3,190,570
+SYN-022-044,2026-07-01,44,Paneer Butter Masala,Main Course,2,190,380
+SYN-022-044,2026-07-01,44,Butter Naan,Bread,3,40,120
+SYN-023-009,2026-07-02,9,Gulab Jamun,Dessert,2,60,120
+SYN-023-019,2026-07-02,19,Butter Naan,Bread,2,40,80
+SYN-023-019,2026-07-02,19,Chicken Biryani,Main Course,1,220,220
+SYN-023-019,2026-07-02,19,Masala Dosa,Breakfast,2,100,200
+SYN-023-023,2026-07-02,23,Paneer Butter Masala,Main Course,3,190,570
+SYN-023-023,2026-07-02,23,Gulab Jamun,Dessert,2,60,120
+SYN-023-023,2026-07-02,23,Chicken Biryani,Main Course,1,220,220
+SYN-023-034,2026-07-02,34,Chicken Biryani,Main Course,2,220,440
+SYN-023-034,2026-07-02,34,Idli,Breakfast,3,50,150
+SYN-023-034,2026-07-02,34,Masala Dosa,Breakfast,2,100,200
+SYN-023-037,2026-07-02,37,Paneer Butter Masala,Main Course,3,190,570
+SYN-023-037,2026-07-02,37,Fresh Lime Juice,Beverages,1,50,50
+SYN-023-044,2026-07-02,44,Chicken Biryani,Main Course,2,220,440
+SYN-024-002,2026-07-03,2,Veg Biryani,Main Course,3,170,510
+SYN-024-002,2026-07-03,2,Chicken Biryani,Main Course,1,220,220
+SYN-024-009,2026-07-03,9,Butter Naan,Bread,2,40,80
+SYN-024-009,2026-07-03,9,Veg Biryani,Main Course,3,170,510
+SYN-024-012,2026-07-03,12,Fresh Lime Juice,Beverages,1,50,50
+SYN-024-012,2026-07-03,12,Veg Biryani,Main Course,2,170,340
+SYN-024-015,2026-07-03,15,Paneer Butter Masala,Main Course,3,190,570
+SYN-024-016,2026-07-03,16,Masala Dosa,Breakfast,2,100,200
+SYN-024-024,2026-07-03,24,Idli,Breakfast,3,50,150
+SYN-024-024,2026-07-03,24,Gulab Jamun,Dessert,3,60,180
+SYN-024-024,2026-07-03,24,Masala Dosa,Breakfast,1,100,100
+SYN-024-029,2026-07-03,29,Chicken Biryani,Main Course,4,220,880
+SYN-024-029,2026-07-03,29,Masala Dosa,Breakfast,3,100,300
+SYN-024-029,2026-07-03,29,Gulab Jamun,Dessert,3,60,180
+SYN-024-030,2026-07-03,30,Paneer Butter Masala,Main Course,2,190,380
+SYN-024-030,2026-07-03,30,Veg Biryani,Main Course,1,170,170
+SYN-025-001,2026-07-04,1,Butter Naan,Bread,3,40,120
+SYN-025-001,2026-07-04,1,Chicken Biryani,Main Course,2,220,440
+SYN-025-014,2026-07-04,14,Gulab Jamun,Dessert,3,60,180
+SYN-025-014,2026-07-04,14,Veg Biryani,Main Course,3,170,510
+SYN-025-021,2026-07-04,21,Fresh Lime Juice,Beverages,2,50,100
+SYN-025-021,2026-07-04,21,Masala Dosa,Breakfast,1,100,100
+SYN-025-026,2026-07-04,26,Butter Naan,Bread,3,40,120
+SYN-025-026,2026-07-04,26,Gulab Jamun,Dessert,1,60,60
+SYN-025-026,2026-07-04,26,Veg Biryani,Main Course,3,170,510
+SYN-025-030,2026-07-04,30,Chicken Biryani,Main Course,1,220,220
+SYN-025-037,2026-07-04,37,Idli,Breakfast,3,50,150
+SYN-025-037,2026-07-04,37,Masala Dosa,Breakfast,3,100,300
+SYN-025-037,2026-07-04,37,Fresh Lime Juice,Beverages,2,50,100
+SYN-025-038,2026-07-04,38,Idli,Breakfast,2,50,100
+SYN-026-006,2026-07-05,6,Masala Dosa,Breakfast,3,100,300
+SYN-026-009,2026-07-05,9,Butter Naan,Bread,2,40,80
+SYN-026-009,2026-07-05,9,Idli,Breakfast,3,50,150
+SYN-026-014,2026-07-05,14,Veg Biryani,Main Course,3,170,510
+SYN-026-022,2026-07-05,22,Chicken Biryani,Main Course,3,220,660
+SYN-026-022,2026-07-05,22,Fresh Lime Juice,Beverages,1,50,50
+SYN-026-022,2026-07-05,22,Butter Naan,Bread,1,40,40
+SYN-026-027,2026-07-05,27,Butter Naan,Bread,1,40,40
+SYN-026-027,2026-07-05,27,Idli,Breakfast,2,50,100
+SYN-026-027,2026-07-05,27,Paneer Butter Masala,Main Course,3,190,570
+SYN-026-038,2026-07-05,38,Chicken Biryani,Main Course,1,220,220
+SYN-026-038,2026-07-05,38,Veg Biryani,Main Course,3,170,510
+SYN-026-046,2026-07-05,46,Gulab Jamun,Dessert,3,60,180
+SYN-026-048,2026-07-05,48,Chicken Biryani,Main Course,3,220,660
+SYN-026-048,2026-07-05,48,Paneer Butter Masala,Main Course,1,190,190
+SYN-026-048,2026-07-05,48,Butter Naan,Bread,3,40,120
+SYN-027-020,2026-07-06,20,Chicken Biryani,Main Course,1,220,220
+SYN-027-030,2026-07-06,30,Veg Biryani,Main Course,2,170,340
+SYN-027-038,2026-07-06,38,Idli,Breakfast,3,50,150
+SYN-027-038,2026-07-06,38,Chicken Biryani,Main Course,3,220,660
+SYN-027-038,2026-07-06,38,Fresh Lime Juice,Beverages,3,50,150
+SYN-028-008,2026-07-07,8,Chicken Biryani,Main Course,3,220,660
+SYN-028-008,2026-07-07,8,Masala Dosa,Breakfast,1,100,100
+SYN-028-029,2026-07-07,29,Veg Biryani,Main Course,2,170,340
+SYN-028-029,2026-07-07,29,Gulab Jamun,Dessert,3,60,180
+SYN-028-029,2026-07-07,29,Butter Naan,Bread,3,40,120
+SYN-028-030,2026-07-07,30,Chicken Biryani,Main Course,3,220,660
+SYN-028-030,2026-07-07,30,Masala Dosa,Breakfast,1,100,100
+SYN-028-035,2026-07-07,35,Idli,Breakfast,2,50,100
+SYN-028-035,2026-07-07,35,Masala Dosa,Breakfast,4,100,400
+SYN-028-035,2026-07-07,35,Butter Naan,Bread,3,40,120
+SYN-028-038,2026-07-07,38,Masala Dosa,Breakfast,3,100,300
+SYN-028-038,2026-07-07,38,Gulab Jamun,Dessert,3,60,180
+SYN-029-002,2026-07-08,2,Chicken Biryani,Main Course,3,220,660
+SYN-029-027,2026-07-08,27,Masala Dosa,Breakfast,1,100,100
+SYN-029-027,2026-07-08,27,Veg Biryani,Main Course,3,170,510
+SYN-029-028,2026-07-08,28,Paneer Butter Masala,Main Course,2,190,380
+SYN-029-028,2026-07-08,28,Chicken Biryani,Main Course,2,220,440
+SYN-029-032,2026-07-08,32,Idli,Breakfast,1,50,50
+SYN-029-032,2026-07-08,32,Masala Dosa,Breakfast,3,100,300
+SYN-029-032,2026-07-08,32,Veg Biryani,Main Course,1,170,170
+SYN-029-040,2026-07-08,40,Fresh Lime Juice,Beverages,3,50,150
+SYN-029-040,2026-07-08,40,Veg Biryani,Main Course,4,170,680
+SYN-029-045,2026-07-08,45,Idli,Breakfast,2,50,100
+SYN-029-045,2026-07-08,45,Masala Dosa,Breakfast,2,100,200
+SYN-029-045,2026-07-08,45,Gulab Jamun,Dessert,1,60,60
+SYN-029-047,2026-07-08,47,Paneer Butter Masala,Main Course,3,190,570
+SYN-030-004,2026-07-09,4,Paneer Butter Masala,Main Course,3,190,570
+SYN-030-004,2026-07-09,4,Chicken Biryani,Main Course,2,220,440
+SYN-030-004,2026-07-09,4,Butter Naan,Bread,1,40,40
+SYN-030-005,2026-07-09,5,Veg Biryani,Main Course,1,170,170
+SYN-030-005,2026-07-09,5,Masala Dosa,Breakfast,2,100,200
+SYN-030-008,2026-07-09,8,Veg Biryani,Main Course,3,170,510
+SYN-030-012,2026-07-09,12,Gulab Jamun,Dessert,4,60,240
+SYN-030-012,2026-07-09,12,Butter Naan,Bread,1,40,40
+SYN-030-016,2026-07-09,16,Idli,Breakfast,3,50,150
+SYN-030-016,2026-07-09,16,Chicken Biryani,Main Course,1,220,220
+SYN-030-016,2026-07-09,16,Masala Dosa,Breakfast,1,100,100
+SYN-030-028,2026-07-09,28,Veg Biryani,Main Course,1,170,170
+SYN-030-028,2026-07-09,28,Paneer Butter Masala,Main Course,4,190,760
+SYN-030-028,2026-07-09,28,Chicken Biryani,Main Course,3,220,660
+SYN-030-047,2026-07-09,47,Chicken Biryani,Main Course,3,220,660
+SYN-030-050,2026-07-09,50,Fresh Lime Juice,Beverages,1,50,50
+SYN-030-050,2026-07-09,50,Idli,Breakfast,2,50,100
+SYN-031-017,2026-07-10,17,Idli,Breakfast,4,50,200
+SYN-031-017,2026-07-10,17,Chicken Biryani,Main Course,3,220,660
+SYN-031-017,2026-07-10,17,Fresh Lime Juice,Beverages,2,50,100
+SYN-031-035,2026-07-10,35,Paneer Butter Masala,Main Course,3,190,570
+SYN-031-038,2026-07-10,38,Gulab Jamun,Dessert,3,60,180
+SYN-031-047,2026-07-10,47,Idli,Breakfast,3,50,150
+SYN-031-047,2026-07-10,47,Butter Naan,Bread,2,40,80
+SYN-031-047,2026-07-10,47,Masala Dosa,Breakfast,1,100,100
+SYN-031-048,2026-07-10,48,Butter Naan,Bread,3,40,120
+SYN-032-002,2026-07-11,2,Veg Biryani,Main Course,4,170,680
+SYN-032-002,2026-07-11,2,Chicken Biryani,Main Course,1,220,220
+SYN-032-002,2026-07-11,2,Butter Naan,Bread,3,40,120
+SYN-032-003,2026-07-11,3,Gulab Jamun,Dessert,2,60,120
+SYN-032-003,2026-07-11,3,Masala Dosa,Breakfast,1,100,100
+SYN-032-003,2026-07-11,3,Butter Naan,Bread,3,40,120
+SYN-032-008,2026-07-11,8,Masala Dosa,Breakfast,2,100,200
+SYN-032-016,2026-07-11,16,Masala Dosa,Breakfast,3,100,300
+SYN-032-016,2026-07-11,16,Paneer Butter Masala,Main Course,2,190,380
+SYN-032-033,2026-07-11,33,Butter Naan,Bread,1,40,40
+SYN-032-033,2026-07-11,33,Paneer Butter Masala,Main Course,3,190,570
+SYN-032-041,2026-07-11,41,Butter Naan,Bread,3,40,120
+SYN-032-041,2026-07-11,41,Masala Dosa,Breakfast,2,100,200
+SYN-032-041,2026-07-11,41,Veg Biryani,Main Course,2,170,340
+SYN-032-042,2026-07-11,42,Veg Biryani,Main Course,3,170,510
+SYN-032-046,2026-07-11,46,Idli,Breakfast,2,50,100
+SYN-032-046,2026-07-11,46,Paneer Butter Masala,Main Course,1,190,190
+SYN-032-047,2026-07-11,47,Chicken Biryani,Main Course,1,220,220
+SYN-032-047,2026-07-11,47,Paneer Butter Masala,Main Course,2,190,380
+SYN-033-024,2026-07-12,24,Fresh Lime Juice,Beverages,3,50,150
+SYN-033-034,2026-07-12,34,Gulab Jamun,Dessert,3,60,180
+SYN-033-034,2026-07-12,34,Fresh Lime Juice,Beverages,1,50,50
+SYN-033-035,2026-07-12,35,Fresh Lime Juice,Beverages,1,50,50
+SYN-033-035,2026-07-12,35,Paneer Butter Masala,Main Course,1,190,190
+SYN-033-035,2026-07-12,35,Idli,Breakfast,3,50,150
+SYN-033-041,2026-07-12,41,Idli,Breakfast,2,50,100
+SYN-033-041,2026-07-12,41,Paneer Butter Masala,Main Course,2,190,380
+SYN-033-041,2026-07-12,41,Butter Naan,Bread,1,40,40
+SYN-034-003,2026-07-13,3,Chicken Biryani,Main Course,1,220,220
+SYN-034-008,2026-07-13,8,Idli,Breakfast,3,50,150
+SYN-034-016,2026-07-13,16,Gulab Jamun,Dessert,4,60,240
+SYN-034-016,2026-07-13,16,Idli,Breakfast,3,50,150
+SYN-034-030,2026-07-13,30,Veg Biryani,Main Course,2,170,340
+SYN-034-030,2026-07-13,30,Chicken Biryani,Main Course,3,220,660
+SYN-034-034,2026-07-13,34,Chicken Biryani,Main Course,1,220,220
+SYN-034-047,2026-07-13,47,Idli,Breakfast,2,50,100
+SYN-034-048,2026-07-13,48,Fresh Lime Juice,Beverages,1,50,50
+SYN-034-048,2026-07-13,48,Paneer Butter Masala,Main Course,2,190,380
+SYN-035-011,2026-07-14,11,Fresh Lime Juice,Beverages,3,50,150
+SYN-035-011,2026-07-14,11,Paneer Butter Masala,Main Course,3,190,570
+SYN-035-015,2026-07-14,15,Chicken Biryani,Main Course,1,220,220
+SYN-035-015,2026-07-14,15,Veg Biryani,Main Course,2,170,340
+SYN-035-019,2026-07-14,19,Paneer Butter Masala,Main Course,1,190,190
+SYN-035-023,2026-07-14,23,Butter Naan,Bread,1,40,40
+SYN-035-023,2026-07-14,23,Fresh Lime Juice,Beverages,3,50,150
+SYN-035-023,2026-07-14,23,Gulab Jamun,Dessert,1,60,60
+SYN-035-034,2026-07-14,34,Veg Biryani,Main Course,1,170,170
+SYN-035-034,2026-07-14,34,Butter Naan,Bread,1,40,40
+SYN-036-019,2026-07-15,19,Fresh Lime Juice,Beverages,1,50,50
+SYN-036-024,2026-07-15,24,Fresh Lime Juice,Beverages,1,50,50
+SYN-036-028,2026-07-15,28,Masala Dosa,Breakfast,3,100,300
+SYN-036-028,2026-07-15,28,Fresh Lime Juice,Beverages,1,50,50
+SYN-036-028,2026-07-15,28,Chicken Biryani,Main Course,2,220,440
+SYN-036-030,2026-07-15,30,Gulab Jamun,Dessert,1,60,60
+SYN-036-049,2026-07-15,49,Chicken Biryani,Main Course,1,220,220
+SYN-036-049,2026-07-15,49,Masala Dosa,Breakfast,2,100,200
+SYN-037-014,2026-07-16,14,Masala Dosa,Breakfast,3,100,300
+SYN-037-014,2026-07-16,14,Chicken Biryani,Main Course,3,220,660
+SYN-037-014,2026-07-16,14,Idli,Breakfast,1,50,50
+SYN-037-021,2026-07-16,21,Chicken Biryani,Main Course,3,220,660
+SYN-037-021,2026-07-16,21,Paneer Butter Masala,Main Course,1,190,190
+SYN-037-021,2026-07-16,21,Masala Dosa,Breakfast,2,100,200
+SYN-037-027,2026-07-16,27,Fresh Lime Juice,Beverages,3,50,150
+SYN-037-037,2026-07-16,37,Gulab Jamun,Dessert,2,60,120
+SYN-037-037,2026-07-16,37,Paneer Butter Masala,Main Course,1,190,190
+SYN-037-042,2026-07-16,42,Butter Naan,Bread,3,40,120
+SYN-037-044,2026-07-16,44,Butter Naan,Bread,3,40,120
+SYN-037-046,2026-07-16,46,Veg Biryani,Main Course,2,170,340
+SYN-037-046,2026-07-16,46,Paneer Butter Masala,Main Course,1,190,190
+SYN-037-046,2026-07-16,46,Butter Naan,Bread,2,40,80
+SYN-038-001,2026-07-17,1,Chicken Biryani,Main Course,1,220,220
+SYN-038-001,2026-07-17,1,Paneer Butter Masala,Main Course,2,190,380
+SYN-038-001,2026-07-17,1,Veg Biryani,Main Course,1,170,170
+SYN-038-016,2026-07-17,16,Idli,Breakfast,3,50,150
+SYN-038-016,2026-07-17,16,Paneer Butter Masala,Main Course,2,190,380
+SYN-038-027,2026-07-17,27,Idli,Breakfast,3,50,150
+SYN-038-027,2026-07-17,27,Butter Naan,Bread,1,40,40
+SYN-039-003,2026-07-18,3,Masala Dosa,Breakfast,2,100,200
+SYN-039-015,2026-07-18,15,Chicken Biryani,Main Course,3,220,660
+SYN-039-015,2026-07-18,15,Veg Biryani,Main Course,4,170,680
+SYN-039-018,2026-07-18,18,Fresh Lime Juice,Beverages,2,50,100
+SYN-039-018,2026-07-18,18,Butter Naan,Bread,2,40,80
+SYN-039-020,2026-07-18,20,Paneer Butter Masala,Main Course,2,190,380
+SYN-039-020,2026-07-18,20,Butter Naan,Bread,2,40,80
+SYN-039-020,2026-07-18,20,Idli,Breakfast,3,50,150
+SYN-039-024,2026-07-18,24,Butter Naan,Bread,1,40,40
+SYN-039-024,2026-07-18,24,Fresh Lime Juice,Beverages,2,50,100
+SYN-039-027,2026-07-18,27,Fresh Lime Juice,Beverages,1,50,50
+SYN-039-027,2026-07-18,27,Idli,Breakfast,3,50,150
+SYN-039-027,2026-07-18,27,Paneer Butter Masala,Main Course,3,190,570
+SYN-039-037,2026-07-18,37,Butter Naan,Bread,1,40,40
+SYN-039-040,2026-07-18,40,Butter Naan,Bread,3,40,120
+SYN-039-040,2026-07-18,40,Veg Biryani,Main Course,4,170,680
+SYN-039-045,2026-07-18,45,Chicken Biryani,Main Course,3,220,660
+SYN-039-049,2026-07-18,49,Paneer Butter Masala,Main Course,3,190,570
+SYN-040-007,2026-07-19,7,Paneer Butter Masala,Main Course,3,190,570
+SYN-040-007,2026-07-19,7,Chicken Biryani,Main Course,3,220,660
+SYN-040-025,2026-07-19,25,Butter Naan,Bread,3,40,120
+SYN-040-025,2026-07-19,25,Chicken Biryani,Main Course,1,220,220
+SYN-040-034,2026-07-19,34,Fresh Lime Juice,Beverages,1,50,50
+SYN-040-044,2026-07-19,44,Paneer Butter Masala,Main Course,4,190,760
+SYN-040-044,2026-07-19,44,Masala Dosa,Breakfast,2,100,200
+SYN-040-048,2026-07-19,48,Idli,Breakfast,3,50,150
+SYN-041-001,2026-07-20,1,Veg Biryani,Main Course,2,170,340
+SYN-041-009,2026-07-20,9,Veg Biryani,Main Course,2,170,340
+SYN-041-009,2026-07-20,9,Chicken Biryani,Main Course,1,220,220
+SYN-041-019,2026-07-20,19,Veg Biryani,Main Course,3,170,510
+SYN-041-019,2026-07-20,19,Fresh Lime Juice,Beverages,3,50,150
+SYN-041-019,2026-07-20,19,Masala Dosa,Breakfast,2,100,200
+SYN-041-024,2026-07-20,24,Chicken Biryani,Main Course,1,220,220
+SYN-041-024,2026-07-20,24,Fresh Lime Juice,Beverages,1,50,50
+SYN-041-024,2026-07-20,24,Butter Naan,Bread,2,40,80
+SYN-041-030,2026-07-20,30,Paneer Butter Masala,Main Course,4,190,760
+SYN-041-030,2026-07-20,30,Chicken Biryani,Main Course,2,220,440
+SYN-042-025,2026-07-21,25,Chicken Biryani,Main Course,3,220,660
+SYN-042-025,2026-07-21,25,Fresh Lime Juice,Beverages,3,50,150
+SYN-042-025,2026-07-21,25,Idli,Breakfast,1,50,50
+SYN-042-035,2026-07-21,35,Paneer Butter Masala,Main Course,3,190,570
+SYN-042-037,2026-07-21,37,Gulab Jamun,Dessert,2,60,120
+SYN-042-046,2026-07-21,46,Fresh Lime Juice,Beverages,3,50,150
+SYN-042-048,2026-07-21,48,Masala Dosa,Breakfast,1,100,100
+SYN-042-048,2026-07-21,48,Butter Naan,Bread,3,40,120
+SYN-042-048,2026-07-21,48,Fresh Lime Juice,Beverages,3,50,150
+SYN-043-008,2026-07-22,8,Masala Dosa,Breakfast,2,100,200
+SYN-043-008,2026-07-22,8,Idli,Breakfast,1,50,50
+SYN-043-008,2026-07-22,8,Fresh Lime Juice,Beverages,3,50,150
+SYN-043-012,2026-07-22,12,Veg Biryani,Main Course,2,170,340
+SYN-043-012,2026-07-22,12,Gulab Jamun,Dessert,2,60,120
+SYN-043-012,2026-07-22,12,Paneer Butter Masala,Main Course,3,190,570
+SYN-043-014,2026-07-22,14,Paneer Butter Masala,Main Course,3,190,570
+SYN-043-019,2026-07-22,19,Fresh Lime Juice,Beverages,2,50,100
+SYN-043-030,2026-07-22,30,Gulab Jamun,Dessert,2,60,120
+SYN-043-030,2026-07-22,30,Idli,Breakfast,3,50,150
+SYN-043-031,2026-07-22,31,Idli,Breakfast,3,50,150
+SYN-043-031,2026-07-22,31,Gulab Jamun,Dessert,3,60,180
+SYN-043-031,2026-07-22,31,Butter Naan,Bread,2,40,80
+SYN-043-040,2026-07-22,40,Fresh Lime Juice,Beverages,2,50,100
+SYN-043-042,2026-07-22,42,Chicken Biryani,Main Course,3,220,660
+SYN-044-007,2026-07-23,7,Paneer Butter Masala,Main Course,1,190,190
+SYN-044-007,2026-07-23,7,Butter Naan,Bread,2,40,80
+SYN-044-013,2026-07-23,13,Masala Dosa,Breakfast,2,100,200
+SYN-044-015,2026-07-23,15,Gulab Jamun,Dessert,2,60,120
+SYN-044-017,2026-07-23,17,Fresh Lime Juice,Beverages,2,50,100
+SYN-044-017,2026-07-23,17,Butter Naan,Bread,3,40,120
+SYN-044-017,2026-07-23,17,Gulab Jamun,Dessert,1,60,60
+SYN-044-018,2026-07-23,18,Fresh Lime Juice,Beverages,3,50,150
+SYN-044-018,2026-07-23,18,Chicken Biryani,Main Course,2,220,440
+SYN-044-018,2026-07-23,18,Masala Dosa,Breakfast,3,100,300
+SYN-044-022,2026-07-23,22,Masala Dosa,Breakfast,1,100,100
+SYN-044-022,2026-07-23,22,Idli,Breakfast,1,50,50
+SYN-044-028,2026-07-23,28,Butter Naan,Bread,2,40,80
+SYN-044-032,2026-07-23,32,Chicken Biryani,Main Course,3,220,660
+SYN-044-032,2026-07-23,32,Paneer Butter Masala,Main Course,1,190,190
+SYN-044-037,2026-07-23,37,Paneer Butter Masala,Main Course,1,190,190
+SYN-044-037,2026-07-23,37,Butter Naan,Bread,2,40,80
+SYN-044-037,2026-07-23,37,Idli,Breakfast,3,50,150
+SYN-045-006,2026-07-24,6,Gulab Jamun,Dessert,2,60,120
+SYN-045-006,2026-07-24,6,Fresh Lime Juice,Beverages,2,50,100
+SYN-045-006,2026-07-24,6,Veg Biryani,Main Course,1,170,170
+SYN-045-014,2026-07-24,14,Fresh Lime Juice,Beverages,3,50,150
+SYN-045-026,2026-07-24,26,Idli,Breakfast,2,50,100
+SYN-045-026,2026-07-24,26,Paneer Butter Masala,Main Course,2,190,380
+SYN-045-026,2026-07-24,26,Veg Biryani,Main Course,2,170,340
+SYN-045-030,2026-07-24,30,Veg Biryani,Main Course,3,170,510
+SYN-045-030,2026-07-24,30,Chicken Biryani,Main Course,2,220,440
+SYN-045-030,2026-07-24,30,Fresh Lime Juice,Beverages,3,50,150
+SYN-045-033,2026-07-24,33,Veg Biryani,Main Course,1,170,170
+SYN-045-037,2026-07-24,37,Fresh Lime Juice,Beverages,2,50,100
+SYN-045-037,2026-07-24,37,Veg Biryani,Main Course,2,170,340
+SYN-045-037,2026-07-24,37,Butter Naan,Bread,2,40,80
+SYN-045-041,2026-07-24,41,Fresh Lime Juice,Beverages,1,50,50
+SYN-045-041,2026-07-24,41,Butter Naan,Bread,2,40,80
+SYN-045-049,2026-07-24,49,Butter Naan,Bread,2,40,80
+SYN-045-049,2026-07-24,49,Veg Biryani,Main Course,3,170,510
+SYN-046-001,2026-07-25,1,Chicken Biryani,Main Course,1,220,220
+SYN-046-001,2026-07-25,1,Butter Naan,Bread,2,40,80
+SYN-046-001,2026-07-25,1,Fresh Lime Juice,Beverages,3,50,150
+SYN-046-002,2026-07-25,2,Gulab Jamun,Dessert,1,60,60
+SYN-046-002,2026-07-25,2,Butter Naan,Bread,2,40,80
+SYN-046-002,2026-07-25,2,Idli,Breakfast,2,50,100
+SYN-046-016,2026-07-25,16,Masala Dosa,Breakfast,3,100,300
+SYN-046-016,2026-07-25,16,Idli,Breakfast,3,50,150
+SYN-046-021,2026-07-25,21,Idli,Breakfast,3,50,150
+SYN-046-021,2026-07-25,21,Butter Naan,Bread,2,40,80
+SYN-046-022,2026-07-25,22,Veg Biryani,Main Course,1,170,170
+SYN-046-022,2026-07-25,22,Masala Dosa,Breakfast,1,100,100
+SYN-046-022,2026-07-25,22,Idli,Breakfast,2,50,100
+SYN-046-029,2026-07-25,29,Fresh Lime Juice,Beverages,3,50,150
+SYN-046-029,2026-07-25,29,Butter Naan,Bread,3,40,120
+SYN-046-036,2026-07-25,36,Paneer Butter Masala,Main Course,1,190,190
+SYN-046-036,2026-07-25,36,Fresh Lime Juice,Beverages,1,50,50
+SYN-046-037,2026-07-25,37,Fresh Lime Juice,Beverages,1,50,50
+SYN-046-043,2026-07-25,43,Idli,Breakfast,2,50,100
+SYN-047-012,2026-07-26,12,Paneer Butter Masala,Main Course,2,190,380
+SYN-047-012,2026-07-26,12,Masala Dosa,Breakfast,1,100,100
+SYN-047-014,2026-07-26,14,Idli,Breakfast,1,50,50
+SYN-047-014,2026-07-26,14,Veg Biryani,Main Course,3,170,510
+SYN-047-022,2026-07-26,22,Veg Biryani,Main Course,2,170,340
+SYN-047-022,2026-07-26,22,Paneer Butter Masala,Main Course,3,190,570
+SYN-047-022,2026-07-26,22,Chicken Biryani,Main Course,2,220,440
+SYN-048-002,2026-07-27,2,Masala Dosa,Breakfast,3,100,300
+SYN-048-002,2026-07-27,2,Butter Naan,Bread,3,40,120
+SYN-048-003,2026-07-27,3,Paneer Butter Masala,Main Course,2,190,380
+SYN-048-008,2026-07-27,8,Fresh Lime Juice,Beverages,3,50,150
+SYN-048-008,2026-07-27,8,Chicken Biryani,Main Course,3,220,660
+SYN-048-013,2026-07-27,13,Paneer Butter Masala,Main Course,1,190,190
+SYN-048-013,2026-07-27,13,Masala Dosa,Breakfast,1,100,100
+SYN-048-030,2026-07-27,30,Butter Naan,Bread,3,40,120
+SYN-048-044,2026-07-27,44,Gulab Jamun,Dessert,3,60,180
+SYN-048-050,2026-07-27,50,Chicken Biryani,Main Course,2,220,440
+SYN-048-050,2026-07-27,50,Gulab Jamun,Dessert,1,60,60
+SYN-049-003,2026-07-28,3,Masala Dosa,Breakfast,2,100,200
+SYN-049-003,2026-07-28,3,Fresh Lime Juice,Beverages,1,50,50
+SYN-049-003,2026-07-28,3,Paneer Butter Masala,Main Course,3,190,570
+SYN-049-009,2026-07-28,9,Veg Biryani,Main Course,3,170,510
+SYN-049-009,2026-07-28,9,Fresh Lime Juice,Beverages,2,50,100
+SYN-049-009,2026-07-28,9,Masala Dosa,Breakfast,2,100,200
+SYN-049-011,2026-07-28,11,Gulab Jamun,Dessert,1,60,60
+SYN-049-011,2026-07-28,11,Butter Naan,Bread,3,40,120
+SYN-049-012,2026-07-28,12,Veg Biryani,Main Course,1,170,170
+SYN-049-012,2026-07-28,12,Butter Naan,Bread,3,40,120
+SYN-049-029,2026-07-28,29,Idli,Breakfast,1,50,50
+SYN-049-041,2026-07-28,41,Veg Biryani,Main Course,2,170,340
+SYN-050-001,2026-07-29,1,Veg Biryani,Main Course,2,170,340
+SYN-050-001,2026-07-29,1,Butter Naan,Bread,2,40,80
+SYN-050-011,2026-07-29,11,Fresh Lime Juice,Beverages,2,50,100
+SYN-050-011,2026-07-29,11,Masala Dosa,Breakfast,3,100,300
+SYN-050-019,2026-07-29,19,Butter Naan,Bread,1,40,40
+SYN-050-037,2026-07-29,37,Gulab Jamun,Dessert,3,60,180
+SYN-050-037,2026-07-29,37,Fresh Lime Juice,Beverages,3,50,150
+SYN-050-037,2026-07-29,37,Veg Biryani,Main Course,2,170,340
+SYN-051-014,2026-07-30,14,Fresh Lime Juice,Beverages,3,50,150
+SYN-051-014,2026-07-30,14,Butter Naan,Bread,2,40,80
+SYN-051-019,2026-07-30,19,Fresh Lime Juice,Beverages,1,50,50
+SYN-051-019,2026-07-30,19,Gulab Jamun,Dessert,1,60,60
+SYN-051-019,2026-07-30,19,Chicken Biryani,Main Course,2,220,440
+SYN-052-018,2026-07-31,18,Paneer Butter Masala,Main Course,3,190,570
+SYN-052-018,2026-07-31,18,Idli,Breakfast,1,50,50
+SYN-052-018,2026-07-31,18,Butter Naan,Bread,1,40,40
+SYN-052-020,2026-07-31,20,Butter Naan,Bread,4,40,160
+SYN-052-031,2026-07-31,31,Butter Naan,Bread,1,40,40
+SYN-052-031,2026-07-31,31,Chicken Biryani,Main Course,2,220,440
+SYN-052-031,2026-07-31,31,Fresh Lime Juice,Beverages,3,50,150
+SYN-052-032,2026-07-31,32,Gulab Jamun,Dessert,1,60,60
+SYN-052-032,2026-07-31,32,Masala Dosa,Breakfast,1,100,100
+SYN-052-032,2026-07-31,32,Paneer Butter Masala,Main Course,2,190,380
+SYN-052-044,2026-07-31,44,Butter Naan,Bread,2,40,80
+SYN-052-044,2026-07-31,44,Masala Dosa,Breakfast,1,100,100
+SYN-052-046,2026-07-31,46,Idli,Breakfast,3,50,150
+SYN-052-049,2026-07-31,49,Chicken Biryani,Main Course,1,220,220
+SYN-052-049,2026-07-31,49,Fresh Lime Juice,Beverages,2,50,100
+SYN-052-049,2026-07-31,49,Paneer Butter Masala,Main Course,2,190,380
+SYN-053-002,2026-08-01,2,Gulab Jamun,Dessert,2,60,120
+SYN-053-002,2026-08-01,2,Paneer Butter Masala,Main Course,3,190,570
+SYN-053-008,2026-08-01,8,Idli,Breakfast,1,50,50
+SYN-053-019,2026-08-01,19,Chicken Biryani,Main Course,2,220,440
+SYN-053-022,2026-08-01,22,Fresh Lime Juice,Beverages,2,50,100
+SYN-053-022,2026-08-01,22,Butter Naan,Bread,1,40,40
+SYN-053-024,2026-08-01,24,Paneer Butter Masala,Main Course,1,190,190
+SYN-053-024,2026-08-01,24,Gulab Jamun,Dessert,3,60,180
+SYN-053-029,2026-08-01,29,Veg Biryani,Main Course,1,170,170
+SYN-053-029,2026-08-01,29,Paneer Butter Masala,Main Course,2,190,380
+SYN-053-033,2026-08-01,33,Fresh Lime Juice,Beverages,2,50,100
+SYN-053-033,2026-08-01,33,Butter Naan,Bread,3,40,120
+SYN-053-033,2026-08-01,33,Idli,Breakfast,3,50,150
+SYN-053-040,2026-08-01,40,Gulab Jamun,Dessert,1,60,60
+SYN-053-041,2026-08-01,41,Veg Biryani,Main Course,1,170,170
+SYN-053-041,2026-08-01,41,Chicken Biryani,Main Course,1,220,220
+SYN-054-001,2026-08-02,1,Idli,Breakfast,1,50,50
+SYN-054-001,2026-08-02,1,Masala Dosa,Breakfast,3,100,300
+SYN-054-020,2026-08-02,20,Masala Dosa,Breakfast,3,100,300
+SYN-054-020,2026-08-02,20,Paneer Butter Masala,Main Course,3,190,570
+SYN-054-027,2026-08-02,27,Chicken Biryani,Main Course,1,220,220
+SYN-054-034,2026-08-02,34,Chicken Biryani,Main Course,1,220,220
+SYN-054-035,2026-08-02,35,Chicken Biryani,Main Course,1,220,220
+SYN-054-043,2026-08-02,43,Butter Naan,Bread,2,40,80
+SYN-054-043,2026-08-02,43,Veg Biryani,Main Course,4,170,680
+SYN-054-049,2026-08-02,49,Fresh Lime Juice,Beverages,3,50,150
+SYN-054-049,2026-08-02,49,Masala Dosa,Breakfast,3,100,300
+SYN-055-024,2026-08-03,24,Idli,Breakfast,3,50,150
+SYN-055-027,2026-08-03,27,Veg Biryani,Main Course,1,170,170
+SYN-055-027,2026-08-03,27,Masala Dosa,Breakfast,1,100,100
+SYN-055-033,2026-08-03,33,Fresh Lime Juice,Beverages,2,50,100
+SYN-055-044,2026-08-03,44,Fresh Lime Juice,Beverages,2,50,100
+SYN-055-045,2026-08-03,45,Idli,Breakfast,3,50,150
+SYN-055-045,2026-08-03,45,Paneer Butter Masala,Main Course,2,190,380
+SYN-056-006,2026-08-04,6,Gulab Jamun,Dessert,2,60,120
+SYN-056-006,2026-08-04,6,Fresh Lime Juice,Beverages,2,50,100
+SYN-056-009,2026-08-04,9,Masala Dosa,Breakfast,3,100,300
+SYN-056-009,2026-08-04,9,Butter Naan,Bread,3,40,120
+SYN-056-009,2026-08-04,9,Gulab Jamun,Dessert,3,60,180
+SYN-056-019,2026-08-04,19,Idli,Breakfast,3,50,150
+SYN-056-019,2026-08-04,19,Butter Naan,Bread,3,40,120
+SYN-056-019,2026-08-04,19,Fresh Lime Juice,Beverages,1,50,50
+SYN-056-023,2026-08-04,23,Masala Dosa,Breakfast,3,100,300
+SYN-056-023,2026-08-04,23,Veg Biryani,Main Course,2,170,340
+SYN-056-023,2026-08-04,23,Paneer Butter Masala,Main Course,3,190,570
+SYN-056-024,2026-08-04,24,Masala Dosa,Breakfast,3,100,300
+SYN-056-024,2026-08-04,24,Idli,Breakfast,3,50,150
+SYN-056-027,2026-08-04,27,Butter Naan,Bread,3,40,120
+SYN-056-027,2026-08-04,27,Gulab Jamun,Dessert,4,60,240
+SYN-056-036,2026-08-04,36,Gulab Jamun,Dessert,1,60,60
+SYN-056-036,2026-08-04,36,Fresh Lime Juice,Beverages,1,50,50
+SYN-056-036,2026-08-04,36,Butter Naan,Bread,1,40,40
+SYN-056-037,2026-08-04,37,Fresh Lime Juice,Beverages,1,50,50
+SYN-056-044,2026-08-04,44,Fresh Lime Juice,Beverages,3,50,150
+SYN-057-009,2026-08-05,9,Idli,Breakfast,3,50,150
+SYN-057-009,2026-08-05,9,Chicken Biryani,Main Course,2,220,440
+SYN-057-009,2026-08-05,9,Gulab Jamun,Dessert,3,60,180
+SYN-057-016,2026-08-05,16,Gulab Jamun,Dessert,3,60,180
+SYN-057-016,2026-08-05,16,Butter Naan,Bread,2,40,80
+SYN-057-016,2026-08-05,16,Veg Biryani,Main Course,3,170,510
+SYN-057-031,2026-08-05,31,Idli,Breakfast,1,50,50
+SYN-057-031,2026-08-05,31,Butter Naan,Bread,2,40,80
+SYN-057-031,2026-08-05,31,Masala Dosa,Breakfast,1,100,100
+SYN-057-034,2026-08-05,34,Paneer Butter Masala,Main Course,2,190,380
+SYN-057-037,2026-08-05,37,Idli,Breakfast,3,50,150
+SYN-057-037,2026-08-05,37,Veg Biryani,Main Course,2,170,340
+SYN-057-037,2026-08-05,37,Chicken Biryani,Main Course,2,220,440
+SYN-057-044,2026-08-05,44,Idli,Breakfast,2,50,100
+SYN-057-047,2026-08-05,47,Veg Biryani,Main Course,3,170,510
+SYN-057-047,2026-08-05,47,Fresh Lime Juice,Beverages,1,50,50
+SYN-057-047,2026-08-05,47,Masala Dosa,Breakfast,2,100,200
+SYN-058-025,2026-08-06,25,Paneer Butter Masala,Main Course,2,190,380
+SYN-058-031,2026-08-06,31,Idli,Breakfast,1,50,50
+SYN-058-031,2026-08-06,31,Butter Naan,Bread,3,40,120
+SYN-059-002,2026-08-07,2,Masala Dosa,Breakfast,2,100,200
+SYN-059-002,2026-08-07,2,Idli,Breakfast,1,50,50
+SYN-059-002,2026-08-07,2,Fresh Lime Juice,Beverages,2,50,100
+SYN-059-022,2026-08-07,22,Butter Naan,Bread,3,40,120
+SYN-059-022,2026-08-07,22,Chicken Biryani,Main Course,4,220,880
+SYN-059-030,2026-08-07,30,Chicken Biryani,Main Course,2,220,440
+SYN-060-003,2026-08-08,3,Chicken Biryani,Main Course,2,220,440
+SYN-060-011,2026-08-08,11,Fresh Lime Juice,Beverages,1,50,50
+SYN-060-018,2026-08-08,18,Chicken Biryani,Main Course,1,220,220
+SYN-060-018,2026-08-08,18,Masala Dosa,Breakfast,2,100,200
+SYN-060-021,2026-08-08,21,Masala Dosa,Breakfast,1,100,100
+SYN-060-035,2026-08-08,35,Gulab Jamun,Dessert,2,60,120
+SYN-060-035,2026-08-08,35,Idli,Breakfast,3,50,150
+SYN-060-035,2026-08-08,35,Paneer Butter Masala,Main Course,2,190,380
+SYN-061-008,2026-08-09,8,Masala Dosa,Breakfast,2,100,200
+SYN-061-015,2026-08-09,15,Masala Dosa,Breakfast,3,100,300
+SYN-061-018,2026-08-09,18,Butter Naan,Bread,2,40,80
+SYN-061-030,2026-08-09,30,Butter Naan,Bread,3,40,120
+SYN-061-030,2026-08-09,30,Veg Biryani,Main Course,3,170,510
+SYN-061-034,2026-08-09,34,Gulab Jamun,Dessert,3,60,180
+SYN-061-036,2026-08-09,36,Paneer Butter Masala,Main Course,2,190,380
+SYN-061-037,2026-08-09,37,Idli,Breakfast,2,50,100
+SYN-061-037,2026-08-09,37,Paneer Butter Masala,Main Course,2,190,380
+SYN-061-037,2026-08-09,37,Veg Biryani,Main Course,4,170,680
+SYN-061-041,2026-08-09,41,Gulab Jamun,Dessert,1,60,60
+SYN-061-041,2026-08-09,41,Butter Naan,Bread,2,40,80
+SYN-062-002,2026-08-10,2,Gulab Jamun,Dessert,1,60,60
+SYN-062-002,2026-08-10,2,Butter Naan,Bread,1,40,40
+SYN-062-016,2026-08-10,16,Fresh Lime Juice,Beverages,3,50,150
+SYN-062-016,2026-08-10,16,Paneer Butter Masala,Main Course,2,190,380
+SYN-062-016,2026-08-10,16,Idli,Breakfast,2,50,100
+SYN-062-029,2026-08-10,29,Idli,Breakfast,2,50,100
+SYN-062-035,2026-08-10,35,Paneer Butter Masala,Main Course,2,190,380
+SYN-062-037,2026-08-10,37,Butter Naan,Bread,1,40,40
+SYN-062-037,2026-08-10,37,Idli,Breakfast,2,50,100
+SYN-062-037,2026-08-10,37,Fresh Lime Juice,Beverages,2,50,100
+SYN-062-041,2026-08-10,41,Masala Dosa,Breakfast,2,100,200
+SYN-062-047,2026-08-10,47,Masala Dosa,Breakfast,3,100,300
+SYN-062-047,2026-08-10,47,Butter Naan,Bread,2,40,80
+SYN-062-047,2026-08-10,47,Chicken Biryani,Main Course,1,220,220
+SYN-063-014,2026-08-11,14,Idli,Breakfast,1,50,50
+SYN-063-014,2026-08-11,14,Chicken Biryani,Main Course,2,220,440
+SYN-063-019,2026-08-11,19,Gulab Jamun,Dessert,3,60,180
+SYN-063-019,2026-08-11,19,Idli,Breakfast,1,50,50
+SYN-063-030,2026-08-11,30,Fresh Lime Juice,Beverages,1,50,50
+SYN-063-030,2026-08-11,30,Paneer Butter Masala,Main Course,2,190,380
+SYN-063-040,2026-08-11,40,Butter Naan,Bread,3,40,120
+SYN-063-040,2026-08-11,40,Gulab Jamun,Dessert,3,60,180
+SYN-063-040,2026-08-11,40,Idli,Breakfast,1,50,50
+SYN-063-044,2026-08-11,44,Paneer Butter Masala,Main Course,2,190,380
+SYN-063-044,2026-08-11,44,Veg Biryani,Main Course,1,170,170
+SYN-063-044,2026-08-11,44,Gulab Jamun,Dessert,3,60,180
+SYN-064-016,2026-08-12,16,Idli,Breakfast,2,50,100
+SYN-064-016,2026-08-12,16,Butter Naan,Bread,2,40,80
+SYN-064-016,2026-08-12,16,Gulab Jamun,Dessert,4,60,240
+SYN-064-019,2026-08-12,19,Gulab Jamun,Dessert,3,60,180
+SYN-064-024,2026-08-12,24,Gulab Jamun,Dessert,1,60,60
+SYN-064-024,2026-08-12,24,Idli,Breakfast,2,50,100
+SYN-064-032,2026-08-12,32,Gulab Jamun,Dessert,3,60,180
+SYN-064-032,2026-08-12,32,Butter Naan,Bread,1,40,40
+SYN-064-032,2026-08-12,32,Idli,Breakfast,3,50,150
+SYN-064-043,2026-08-12,43,Fresh Lime Juice,Beverages,1,50,50
+SYN-065-006,2026-08-13,6,Masala Dosa,Breakfast,1,100,100
+SYN-065-009,2026-08-13,9,Chicken Biryani,Main Course,1,220,220
+SYN-065-022,2026-08-13,22,Masala Dosa,Breakfast,3,100,300
+SYN-065-026,2026-08-13,26,Idli,Breakfast,2,50,100
+SYN-065-026,2026-08-13,26,Chicken Biryani,Main Course,1,220,220
+SYN-065-026,2026-08-13,26,Fresh Lime Juice,Beverages,3,50,150
+SYN-065-029,2026-08-13,29,Fresh Lime Juice,Beverages,3,50,150
+SYN-065-029,2026-08-13,29,Idli,Breakfast,1,50,50
+SYN-065-031,2026-08-13,31,Chicken Biryani,Main Course,1,220,220
+SYN-065-031,2026-08-13,31,Veg Biryani,Main Course,3,170,510
+SYN-065-031,2026-08-13,31,Butter Naan,Bread,3,40,120
+SYN-065-037,2026-08-13,37,Chicken Biryani,Main Course,2,220,440
+SYN-065-037,2026-08-13,37,Veg Biryani,Main Course,3,170,510
+SYN-065-037,2026-08-13,37,Paneer Butter Masala,Main Course,1,190,190
+SYN-065-044,2026-08-13,44,Gulab Jamun,Dessert,3,60,180
+SYN-065-044,2026-08-13,44,Idli,Breakfast,3,50,150
+SYN-066-029,2026-08-14,29,Idli,Breakfast,3,50,150
+SYN-066-029,2026-08-14,29,Butter Naan,Bread,2,40,80
+SYN-066-034,2026-08-14,34,Chicken Biryani,Main Course,2,220,440
+SYN-066-034,2026-08-14,34,Gulab Jamun,Dessert,2,60,120
+SYN-066-034,2026-08-14,34,Idli,Breakfast,3,50,150
+SYN-066-035,2026-08-14,35,Fresh Lime Juice,Beverages,1,50,50
+SYN-066-035,2026-08-14,35,Paneer Butter Masala,Main Course,1,190,190
+SYN-066-035,2026-08-14,35,Veg Biryani,Main Course,3,170,510
+SYN-066-041,2026-08-14,41,Fresh Lime Juice,Beverages,1,50,50
+SYN-066-041,2026-08-14,41,Veg Biryani,Main Course,1,170,170
+SYN-067-003,2026-08-15,3,Butter Naan,Bread,3,40,120
+SYN-067-003,2026-08-15,3,Chicken Biryani,Main Course,3,220,660
+SYN-067-008,2026-08-15,8,Veg Biryani,Main Course,3,170,510
+SYN-067-008,2026-08-15,8,Idli,Breakfast,1,50,50
+SYN-067-017,2026-08-15,17,Idli,Breakfast,2,50,100
+SYN-067-017,2026-08-15,17,Chicken Biryani,Main Course,1,220,220
+SYN-067-020,2026-08-15,20,Masala Dosa,Breakfast,2,100,200
+SYN-067-023,2026-08-15,23,Masala Dosa,Breakfast,2,100,200
+SYN-067-023,2026-08-15,23,Idli,Breakfast,2,50,100
+SYN-067-023,2026-08-15,23,Fresh Lime Juice,Beverages,3,50,150
+SYN-067-028,2026-08-15,28,Masala Dosa,Breakfast,1,100,100
+SYN-067-034,2026-08-15,34,Gulab Jamun,Dessert,1,60,60
+SYN-067-034,2026-08-15,34,Idli,Breakfast,3,50,150
+SYN-067-048,2026-08-15,48,Gulab Jamun,Dessert,1,60,60
+SYN-068-004,2026-08-16,4,Paneer Butter Masala,Main Course,2,190,380
+SYN-068-011,2026-08-16,11,Masala Dosa,Breakfast,3,100,300
+SYN-068-011,2026-08-16,11,Chicken Biryani,Main Course,4,220,880
+SYN-068-044,2026-08-16,44,Butter Naan,Bread,1,40,40
+SYN-068-044,2026-08-16,44,Gulab Jamun,Dessert,2,60,120
+SYN-068-044,2026-08-16,44,Masala Dosa,Breakfast,2,100,200
+SYN-069-001,2026-08-17,1,Fresh Lime Juice,Beverages,2,50,100
+SYN-069-004,2026-08-17,4,Fresh Lime Juice,Beverages,1,50,50
+SYN-069-004,2026-08-17,4,Veg Biryani,Main Course,4,170,680
+SYN-069-027,2026-08-17,27,Chicken Biryani,Main Course,1,220,220
+SYN-069-027,2026-08-17,27,Gulab Jamun,Dessert,2,60,120
+SYN-069-027,2026-08-17,27,Idli,Breakfast,3,50,150
+SYN-069-029,2026-08-17,29,Masala Dosa,Breakfast,2,100,200
+SYN-069-029,2026-08-17,29,Paneer Butter Masala,Main Course,1,190,190
+SYN-069-040,2026-08-17,40,Paneer Butter Masala,Main Course,2,190,380
+SYN-069-046,2026-08-17,46,Masala Dosa,Breakfast,2,100,200
+SYN-069-049,2026-08-17,49,Idli,Breakfast,1,50,50
+SYN-070-003,2026-08-18,3,Chicken Biryani,Main Course,1,220,220
+SYN-070-003,2026-08-18,3,Idli,Breakfast,2,50,100
+SYN-070-003,2026-08-18,3,Masala Dosa,Breakfast,2,100,200
+SYN-070-016,2026-08-18,16,Gulab Jamun,Dessert,4,60,240
+SYN-070-033,2026-08-18,33,Butter Naan,Bread,1,40,40
+SYN-070-033,2026-08-18,33,Masala Dosa,Breakfast,3,100,300
+SYN-070-033,2026-08-18,33,Idli,Breakfast,2,50,100
+SYN-070-041,2026-08-18,41,Butter Naan,Bread,3,40,120
+SYN-070-048,2026-08-18,48,Butter Naan,Bread,2,40,80
+SYN-070-048,2026-08-18,48,Idli,Breakfast,2,50,100
+SYN-070-049,2026-08-18,49,Veg Biryani,Main Course,4,170,680
+SYN-070-049,2026-08-18,49,Idli,Breakfast,2,50,100
+SYN-070-049,2026-08-18,49,Gulab Jamun,Dessert,3,60,180
+SYN-071-019,2026-08-19,19,Chicken Biryani,Main Course,1,220,220
+SYN-071-020,2026-08-19,20,Chicken Biryani,Main Course,1,220,220
+SYN-071-032,2026-08-19,32,Gulab Jamun,Dessert,2,60,120
+SYN-071-032,2026-08-19,32,Veg Biryani,Main Course,3,170,510
+SYN-071-038,2026-08-19,38,Veg Biryani,Main Course,1,170,170
+SYN-071-038,2026-08-19,38,Paneer Butter Masala,Main Course,1,190,190
+SYN-071-047,2026-08-19,47,Paneer Butter Masala,Main Course,2,190,380
+SYN-072-011,2026-08-20,11,Gulab Jamun,Dessert,3,60,180
+SYN-072-011,2026-08-20,11,Masala Dosa,Breakfast,3,100,300
+SYN-072-011,2026-08-20,11,Fresh Lime Juice,Beverages,1,50,50
+SYN-072-022,2026-08-20,22,Paneer Butter Masala,Main Course,1,190,190
+SYN-072-022,2026-08-20,22,Butter Naan,Bread,3,40,120
+SYN-072-022,2026-08-20,22,Idli,Breakfast,2,50,100
+SYN-072-024,2026-08-20,24,Paneer Butter Masala,Main Course,2,190,380
+SYN-072-024,2026-08-20,24,Chicken Biryani,Main Course,1,220,220
+SYN-072-024,2026-08-20,24,Veg Biryani,Main Course,1,170,170
+SYN-072-025,2026-08-20,25,Paneer Butter Masala,Main Course,1,190,190
+SYN-072-025,2026-08-20,25,Gulab Jamun,Dessert,2,60,120
+SYN-072-030,2026-08-20,30,Chicken Biryani,Main Course,3,220,660
+SYN-072-030,2026-08-20,30,Masala Dosa,Breakfast,1,100,100
+SYN-072-030,2026-08-20,30,Veg Biryani,Main Course,1,170,170
+SYN-072-036,2026-08-20,36,Paneer Butter Masala,Main Course,1,190,190
+SYN-072-036,2026-08-20,36,Idli,Breakfast,2,50,100
+SYN-072-044,2026-08-20,44,Idli,Breakfast,3,50,150
+SYN-073-003,2026-08-21,3,Masala Dosa,Breakfast,1,100,100
+SYN-073-014,2026-08-21,14,Veg Biryani,Main Course,1,170,170
+SYN-073-014,2026-08-21,14,Idli,Breakfast,3,50,150
+SYN-073-014,2026-08-21,14,Fresh Lime Juice,Beverages,3,50,150
+SYN-073-021,2026-08-21,21,Gulab Jamun,Dessert,3,60,180
+SYN-073-021,2026-08-21,21,Veg Biryani,Main Course,3,170,510
+SYN-073-021,2026-08-21,21,Fresh Lime Juice,Beverages,1,50,50
+SYN-073-030,2026-08-21,30,Fresh Lime Juice,Beverages,2,50,100
+SYN-073-030,2026-08-21,30,Paneer Butter Masala,Main Course,3,190,570
+SYN-073-030,2026-08-21,30,Butter Naan,Bread,3,40,120
+SYN-073-037,2026-08-21,37,Fresh Lime Juice,Beverages,3,50,150
+SYN-073-037,2026-08-21,37,Paneer Butter Masala,Main Course,1,190,190
+SYN-073-040,2026-08-21,40,Masala Dosa,Breakfast,2,100,200
+SYN-074-002,2026-08-22,2,Fresh Lime Juice,Beverages,1,50,50
+SYN-074-007,2026-08-22,7,Gulab Jamun,Dessert,2,60,120
+SYN-074-008,2026-08-22,8,Veg Biryani,Main Course,2,170,340
+SYN-074-031,2026-08-22,31,Veg Biryani,Main Course,2,170,340
+SYN-074-031,2026-08-22,31,Chicken Biryani,Main Course,3,220,660
+SYN-074-036,2026-08-22,36,Chicken Biryani,Main Course,2,220,440
+SYN-074-036,2026-08-22,36,Paneer Butter Masala,Main Course,3,190,570
+SYN-074-037,2026-08-22,37,Fresh Lime Juice,Beverages,2,50,100
+SYN-074-037,2026-08-22,37,Butter Naan,Bread,2,40,80
+SYN-074-041,2026-08-22,41,Paneer Butter Masala,Main Course,2,190,380
+SYN-074-041,2026-08-22,41,Masala Dosa,Breakfast,3,100,300
+SYN-074-041,2026-08-22,41,Butter Naan,Bread,3,40,120
+SYN-074-049,2026-08-22,49,Chicken Biryani,Main Course,2,220,440
+SYN-074-049,2026-08-22,49,Idli,Breakfast,2,50,100
+SYN-075-001,2026-08-23,1,Veg Biryani,Main Course,2,170,340
+SYN-075-001,2026-08-23,1,Paneer Butter Masala,Main Course,2,190,380
+SYN-075-008,2026-08-23,8,Chicken Biryani,Main Course,1,220,220
+SYN-075-008,2026-08-23,8,Fresh Lime Juice,Beverages,1,50,50
+SYN-075-011,2026-08-23,11,Gulab Jamun,Dessert,2,60,120
+SYN-075-011,2026-08-23,11,Veg Biryani,Main Course,1,170,170
+SYN-075-011,2026-08-23,11,Masala Dosa,Breakfast,3,100,300
+SYN-075-038,2026-08-23,38,Masala Dosa,Breakfast,1,100,100
+SYN-075-038,2026-08-23,38,Veg Biryani,Main Course,1,170,170
+SYN-075-041,2026-08-23,41,Fresh Lime Juice,Beverages,3,50,150
+SYN-075-045,2026-08-23,45,Chicken Biryani,Main Course,1,220,220
+SYN-075-048,2026-08-23,48,Masala Dosa,Breakfast,3,100,300
+SYN-075-048,2026-08-23,48,Chicken Biryani,Main Course,1,220,220
+SYN-075-048,2026-08-23,48,Veg Biryani,Main Course,3,170,510
+SYN-076-027,2026-08-24,27,Idli,Breakfast,2,50,100
+SYN-076-027,2026-08-24,27,Paneer Butter Masala,Main Course,1,190,190
+SYN-076-027,2026-08-24,27,Veg Biryani,Main Course,1,170,170
+SYN-076-028,2026-08-24,28,Butter Naan,Bread,3,40,120
+SYN-076-028,2026-08-24,28,Fresh Lime Juice,Beverages,2,50,100
+SYN-076-031,2026-08-24,31,Veg Biryani,Main Course,4,170,680
+SYN-076-031,2026-08-24,31,Masala Dosa,Breakfast,2,100,200
+SYN-076-038,2026-08-24,38,Chicken Biryani,Main Course,2,220,440
+SYN-076-041,2026-08-24,41,Chicken Biryani,Main Course,1,220,220
+SYN-076-041,2026-08-24,41,Fresh Lime Juice,Beverages,2,50,100
+SYN-076-041,2026-08-24,41,Butter Naan,Bread,3,40,120
+SYN-077-005,2026-08-25,5,Chicken Biryani,Main Course,2,220,440
+SYN-077-005,2026-08-25,5,Paneer Butter Masala,Main Course,1,190,190
+SYN-077-005,2026-08-25,5,Fresh Lime Juice,Beverages,2,50,100
+SYN-077-022,2026-08-25,22,Butter Naan,Bread,2,40,80
+SYN-077-038,2026-08-25,38,Fresh Lime Juice,Beverages,1,50,50
+SYN-077-038,2026-08-25,38,Paneer Butter Masala,Main Course,3,190,570
+SYN-077-038,2026-08-25,38,Gulab Jamun,Dessert,1,60,60
+SYN-077-042,2026-08-25,42,Gulab Jamun,Dessert,2,60,120
+SYN-077-042,2026-08-25,42,Veg Biryani,Main Course,2,170,340
+SYN-077-047,2026-08-25,47,Masala Dosa,Breakfast,1,100,100
+SYN-077-048,2026-08-25,48,Gulab Jamun,Dessert,2,60,120
+SYN-078-011,2026-08-26,11,Veg Biryani,Main Course,3,170,510
+SYN-078-011,2026-08-26,11,Fresh Lime Juice,Beverages,1,50,50
+SYN-078-014,2026-08-26,14,Masala Dosa,Breakfast,1,100,100
+SYN-078-016,2026-08-26,16,Idli,Breakfast,2,50,100
+SYN-078-016,2026-08-26,16,Butter Naan,Bread,3,40,120
+SYN-078-027,2026-08-26,27,Gulab Jamun,Dessert,4,60,240
+SYN-078-027,2026-08-26,27,Paneer Butter Masala,Main Course,1,190,190
+SYN-078-027,2026-08-26,27,Veg Biryani,Main Course,1,170,170
+SYN-078-040,2026-08-26,40,Fresh Lime Juice,Beverages,3,50,150
+SYN-078-044,2026-08-26,44,Chicken Biryani,Main Course,1,220,220
+SYN-078-044,2026-08-26,44,Butter Naan,Bread,1,40,40
+SYN-079-004,2026-08-27,4,Chicken Biryani,Main Course,2,220,440
+SYN-079-028,2026-08-27,28,Paneer Butter Masala,Main Course,4,190,760
+SYN-079-028,2026-08-27,28,Butter Naan,Bread,1,40,40
+SYN-079-044,2026-08-27,44,Veg Biryani,Main Course,3,170,510
+SYN-079-047,2026-08-27,47,Masala Dosa,Breakfast,2,100,200
+SYN-080-003,2026-08-28,3,Butter Naan,Bread,3,40,120
+SYN-080-003,2026-08-28,3,Veg Biryani,Main Course,4,170,680
+SYN-080-003,2026-08-28,3,Masala Dosa,Breakfast,3,100,300
+SYN-080-016,2026-08-28,16,Idli,Breakfast,3,50,150
+SYN-080-019,2026-08-28,19,Paneer Butter Masala,Main Course,3,190,570
+SYN-080-019,2026-08-28,19,Fresh Lime Juice,Beverages,3,50,150
+SYN-080-019,2026-08-28,19,Idli,Breakfast,2,50,100
+SYN-080-030,2026-08-28,30,Paneer Butter Masala,Main Course,2,190,380
+SYN-080-031,2026-08-28,31,Fresh Lime Juice,Beverages,3,50,150
+SYN-080-031,2026-08-28,31,Paneer Butter Masala,Main Course,1,190,190
+SYN-080-031,2026-08-28,31,Veg Biryani,Main Course,2,170,340
+SYN-080-034,2026-08-28,34,Masala Dosa,Breakfast,4,100,400
+SYN-080-034,2026-08-28,34,Chicken Biryani,Main Course,1,220,220
+SYN-080-034,2026-08-28,34,Gulab Jamun,Dessert,2,60,120
+SYN-080-048,2026-08-28,48,Fresh Lime Juice,Beverages,1,50,50
+SYN-081-002,2026-08-29,2,Gulab Jamun,Dessert,1,60,60
+SYN-081-002,2026-08-29,2,Fresh Lime Juice,Beverages,3,50,150
+SYN-081-004,2026-08-29,4,Chicken Biryani,Main Course,3,220,660
+SYN-081-005,2026-08-29,5,Masala Dosa,Breakfast,3,100,300
+SYN-081-005,2026-08-29,5,Butter Naan,Bread,2,40,80
+SYN-081-010,2026-08-29,10,Veg Biryani,Main Course,2,170,340
+SYN-081-010,2026-08-29,10,Masala Dosa,Breakfast,3,100,300
+SYN-081-010,2026-08-29,10,Butter Naan,Bread,1,40,40
+SYN-081-028,2026-08-29,28,Gulab Jamun,Dessert,3,60,180
+SYN-081-029,2026-08-29,29,Chicken Biryani,Main Course,3,220,660
+SYN-081-029,2026-08-29,29,Butter Naan,Bread,3,40,120
+SYN-081-031,2026-08-29,31,Idli,Breakfast,2,50,100
+SYN-081-037,2026-08-29,37,Butter Naan,Bread,1,40,40
+SYN-081-037,2026-08-29,37,Gulab Jamun,Dessert,1,60,60
+SYN-081-037,2026-08-29,37,Chicken Biryani,Main Course,1,220,220
+SYN-082-003,2026-08-30,3,Butter Naan,Bread,2,40,80
+SYN-082-008,2026-08-30,8,Chicken Biryani,Main Course,2,220,440
+SYN-082-008,2026-08-30,8,Paneer Butter Masala,Main Course,3,190,570
+SYN-082-024,2026-08-30,24,Masala Dosa,Breakfast,3,100,300
+SYN-082-024,2026-08-30,24,Gulab Jamun,Dessert,2,60,120
+SYN-082-039,2026-08-30,39,Idli,Breakfast,2,50,100
+SYN-083-008,2026-08-31,8,Idli,Breakfast,3,50,150
+SYN-083-016,2026-08-31,16,Chicken Biryani,Main Course,1,220,220
+SYN-083-021,2026-08-31,21,Paneer Butter Masala,Main Course,1,190,190
+SYN-083-021,2026-08-31,21,Butter Naan,Bread,2,40,80
+SYN-083-021,2026-08-31,21,Idli,Breakfast,1,50,50
+SYN-083-034,2026-08-31,34,Veg Biryani,Main Course,2,170,340
+SYN-083-034,2026-08-31,34,Paneer Butter Masala,Main Course,3,190,570
+SYN-083-034,2026-08-31,34,Idli,Breakfast,1,50,50
+SYN-083-041,2026-08-31,41,Paneer Butter Masala,Main Course,2,190,380
+SYN-083-041,2026-08-31,41,Masala Dosa,Breakfast,4,100,400
+SYN-084-006,2026-09-01,6,Fresh Lime Juice,Beverages,3,50,150
+SYN-084-006,2026-09-01,6,Butter Naan,Bread,2,40,80
+SYN-084-017,2026-09-01,17,Gulab Jamun,Dessert,2,60,120
+SYN-084-017,2026-09-01,17,Paneer Butter Masala,Main Course,2,190,380
+SYN-084-017,2026-09-01,17,Fresh Lime Juice,Beverages,1,50,50
+SYN-084-018,2026-09-01,18,Butter Naan,Bread,2,40,80
+SYN-084-018,2026-09-01,18,Fresh Lime Juice,Beverages,3,50,150
+SYN-084-018,2026-09-01,18,Masala Dosa,Breakfast,4,100,400
+SYN-084-037,2026-09-01,37,Masala Dosa,Breakfast,3,100,300
+SYN-084-040,2026-09-01,40,Idli,Breakfast,2,50,100
+SYN-084-044,2026-09-01,44,Idli,Breakfast,3,50,150
+SYN-084-044,2026-09-01,44,Veg Biryani,Main Course,3,170,510
+SYN-084-044,2026-09-01,44,Masala Dosa,Breakfast,1,100,100
+SYN-085-001,2026-09-02,1,Butter Naan,Bread,1,40,40
+SYN-085-001,2026-09-02,1,Chicken Biryani,Main Course,2,220,440
+SYN-085-001,2026-09-02,1,Fresh Lime Juice,Beverages,3,50,150
+SYN-085-038,2026-09-02,38,Idli,Breakfast,3,50,150
+SYN-085-044,2026-09-02,44,Veg Biryani,Main Course,3,170,510
+SYN-086-002,2026-09-03,2,Gulab Jamun,Dessert,3,60,180
+SYN-086-002,2026-09-03,2,Chicken Biryani,Main Course,3,220,660
+SYN-086-002,2026-09-03,2,Fresh Lime Juice,Beverages,3,50,150
+SYN-086-003,2026-09-03,3,Gulab Jamun,Dessert,2,60,120
+SYN-086-003,2026-09-03,3,Veg Biryani,Main Course,3,170,510
+SYN-086-003,2026-09-03,3,Masala Dosa,Breakfast,2,100,200
+SYN-086-004,2026-09-03,4,Fresh Lime Juice,Beverages,1,50,50
+SYN-086-004,2026-09-03,4,Veg Biryani,Main Course,3,170,510
+SYN-086-020,2026-09-03,20,Fresh Lime Juice,Beverages,3,50,150
+SYN-086-020,2026-09-03,20,Masala Dosa,Breakfast,3,100,300
+SYN-086-040,2026-09-03,40,Gulab Jamun,Dessert,2,60,120
+SYN-087-006,2026-09-04,6,Fresh Lime Juice,Beverages,1,50,50
+SYN-087-006,2026-09-04,6,Masala Dosa,Breakfast,2,100,200
+SYN-087-006,2026-09-04,6,Veg Biryani,Main Course,3,170,510
+SYN-087-016,2026-09-04,16,Gulab Jamun,Dessert,4,60,240
+SYN-087-016,2026-09-04,16,Paneer Butter Masala,Main Course,3,190,570
+SYN-087-016,2026-09-04,16,Masala Dosa,Breakfast,2,100,200
+SYN-087-019,2026-09-04,19,Butter Naan,Bread,1,40,40
+SYN-087-022,2026-09-04,22,Paneer Butter Masala,Main Course,3,190,570
+SYN-087-034,2026-09-04,34,Idli,Breakfast,1,50,50
+SYN-087-034,2026-09-04,34,Veg Biryani,Main Course,2,170,340
+SYN-087-044,2026-09-04,44,Chicken Biryani,Main Course,2,220,440
+SYN-087-044,2026-09-04,44,Idli,Breakfast,3,50,150
+SYN-087-045,2026-09-04,45,Masala Dosa,Breakfast,1,100,100
+SYN-087-045,2026-09-04,45,Paneer Butter Masala,Main Course,4,190,760
+SYN-087-045,2026-09-04,45,Idli,Breakfast,1,50,50
+SYN-087-050,2026-09-04,50,Paneer Butter Masala,Main Course,3,190,570
+SYN-088-003,2026-09-05,3,Chicken Biryani,Main Course,3,220,660
+SYN-088-003,2026-09-05,3,Paneer Butter Masala,Main Course,2,190,380
+SYN-088-003,2026-09-05,3,Fresh Lime Juice,Beverages,1,50,50
+SYN-088-011,2026-09-05,11,Paneer Butter Masala,Main Course,1,190,190
+SYN-088-011,2026-09-05,11,Idli,Breakfast,1,50,50
+SYN-088-011,2026-09-05,11,Fresh Lime Juice,Beverages,2,50,100
+SYN-088-016,2026-09-05,16,Veg Biryani,Main Course,2,170,340
+SYN-088-016,2026-09-05,16,Masala Dosa,Breakfast,1,100,100
+SYN-088-017,2026-09-05,17,Veg Biryani,Main Course,3,170,510
+SYN-088-017,2026-09-05,17,Fresh Lime Juice,Beverages,3,50,150
+SYN-088-017,2026-09-05,17,Paneer Butter Masala,Main Course,1,190,190
+SYN-088-024,2026-09-05,24,Masala Dosa,Breakfast,1,100,100
+SYN-088-024,2026-09-05,24,Veg Biryani,Main Course,3,170,510
+SYN-088-024,2026-09-05,24,Paneer Butter Masala,Main Course,2,190,380
+SYN-088-028,2026-09-05,28,Idli,Breakfast,3,50,150
+SYN-088-028,2026-09-05,28,Paneer Butter Masala,Main Course,4,190,760
+SYN-088-030,2026-09-05,30,Gulab Jamun,Dessert,3,60,180
+SYN-088-030,2026-09-05,30,Veg Biryani,Main Course,1,170,170
+SYN-088-030,2026-09-05,30,Masala Dosa,Breakfast,3,100,300
+SYN-089-014,2026-09-06,14,Masala Dosa,Breakfast,1,100,100
+SYN-089-016,2026-09-06,16,Butter Naan,Bread,1,40,40
+SYN-089-017,2026-09-06,17,Butter Naan,Bread,2,40,80
+SYN-089-030,2026-09-06,30,Chicken Biryani,Main Course,3,220,660
+SYN-089-030,2026-09-06,30,Veg Biryani,Main Course,1,170,170
+SYN-089-035,2026-09-06,35,Masala Dosa,Breakfast,3,100,300
+SYN-089-037,2026-09-06,37,Gulab Jamun,Dessert,2,60,120
+SYN-089-037,2026-09-06,37,Idli,Breakfast,1,50,50
+SYN-089-040,2026-09-06,40,Idli,Breakfast,3,50,150
+SYN-089-048,2026-09-06,48,Idli,Breakfast,3,50,150
+SYN-089-048,2026-09-06,48,Gulab Jamun,Dessert,3,60,180
+SYN-090-016,2026-09-07,16,Gulab Jamun,Dessert,2,60,120
+SYN-090-016,2026-09-07,16,Veg Biryani,Main Course,3,170,510
+SYN-090-016,2026-09-07,16,Fresh Lime Juice,Beverages,1,50,50
+SYN-090-031,2026-09-07,31,Veg Biryani,Main Course,2,170,340
+SYN-090-031,2026-09-07,31,Gulab Jamun,Dessert,3,60,180
+SYN-090-041,2026-09-07,41,Paneer Butter Masala,Main Course,2,190,380
+SYN-090-041,2026-09-07,41,Fresh Lime Juice,Beverages,2,50,100
+SYN-090-049,2026-09-07,49,Idli,Breakfast,2,50,100
+SYN-090-049,2026-09-07,49,Paneer Butter Masala,Main Course,1,190,190
+SYN-091-016,2026-09-08,16,Butter Naan,Bread,1,40,40
+SYN-092-003,2026-09-09,3,Idli,Breakfast,1,50,50
+SYN-092-003,2026-09-09,3,Gulab Jamun,Dessert,2,60,120
+SYN-092-003,2026-09-09,3,Veg Biryani,Main Course,4,170,680
+SYN-092-004,2026-09-09,4,Gulab Jamun,Dessert,3,60,180
+SYN-092-016,2026-09-09,16,Veg Biryani,Main Course,1,170,170
+SYN-092-016,2026-09-09,16,Idli,Breakfast,2,50,100
+SYN-092-019,2026-09-09,19,Veg Biryani,Main Course,3,170,510
+SYN-092-019,2026-09-09,19,Butter Naan,Bread,1,40,40
+SYN-092-019,2026-09-09,19,Idli,Breakfast,2,50,100
+SYN-092-024,2026-09-09,24,Idli,Breakfast,3,50,150
+SYN-092-024,2026-09-09,24,Fresh Lime Juice,Beverages,2,50,100
+SYN-093-003,2026-09-10,3,Veg Biryani,Main Course,3,170,510
+SYN-093-003,2026-09-10,3,Gulab Jamun,Dessert,3,60,180
+SYN-093-003,2026-09-10,3,Chicken Biryani,Main Course,3,220,660
+SYN-093-012,2026-09-10,12,Butter Naan,Bread,3,40,120
+SYN-093-033,2026-09-10,33,Fresh Lime Juice,Beverages,1,50,50
+SYN-093-033,2026-09-10,33,Butter Naan,Bread,1,40,40
+SYN-093-033,2026-09-10,33,Veg Biryani,Main Course,2,170,340
+SYN-093-034,2026-09-10,34,Idli,Breakfast,3,50,150
+SYN-093-034,2026-09-10,34,Fresh Lime Juice,Beverages,3,50,150
+SYN-094-009,2026-09-11,9,Gulab Jamun,Dessert,3,60,180
+SYN-094-009,2026-09-11,9,Paneer Butter Masala,Main Course,3,190,570
+SYN-094-012,2026-09-11,12,Idli,Breakfast,3,50,150
+SYN-094-041,2026-09-11,41,Chicken Biryani,Main Course,1,220,220
+SYN-094-041,2026-09-11,41,Masala Dosa,Breakfast,4,100,400
+SYN-094-041,2026-09-11,41,Paneer Butter Masala,Main Course,2,190,380
+SYN-094-047,2026-09-11,47,Veg Biryani,Main Course,3,170,510
+SYN-095-003,2026-09-12,3,Idli,Breakfast,3,50,150
+SYN-095-003,2026-09-12,3,Butter Naan,Bread,3,40,120
+SYN-095-003,2026-09-12,3,Masala Dosa,Breakfast,2,100,200
+SYN-095-006,2026-09-12,6,Gulab Jamun,Dessert,3,60,180
+SYN-095-006,2026-09-12,6,Veg Biryani,Main Course,1,170,170
+SYN-095-012,2026-09-12,12,Paneer Butter Masala,Main Course,1,190,190
+SYN-095-012,2026-09-12,12,Chicken Biryani,Main Course,3,220,660
+SYN-095-020,2026-09-12,20,Veg Biryani,Main Course,2,170,340
+SYN-095-020,2026-09-12,20,Gulab Jamun,Dessert,1,60,60
+SYN-095-027,2026-09-12,27,Veg Biryani,Main Course,2,170,340
+SYN-095-030,2026-09-12,30,Idli,Breakfast,3,50,150
+SYN-095-030,2026-09-12,30,Butter Naan,Bread,1,40,40
+SYN-095-030,2026-09-12,30,Paneer Butter Masala,Main Course,3,190,570
+SYN-095-034,2026-09-12,34,Masala Dosa,Breakfast,2,100,200
+SYN-095-034,2026-09-12,34,Veg Biryani,Main Course,3,170,510
+SYN-095-034,2026-09-12,34,Idli,Breakfast,3,50,150
+SYN-095-039,2026-09-12,39,Paneer Butter Masala,Main Course,2,190,380
+SYN-095-039,2026-09-12,39,Veg Biryani,Main Course,1,170,170
+SYN-095-039,2026-09-12,39,Idli,Breakfast,1,50,50
+SYN-095-044,2026-09-12,44,Paneer Butter Masala,Main Course,2,190,380
+SYN-095-044,2026-09-12,44,Fresh Lime Juice,Beverages,1,50,50
+SYN-095-044,2026-09-12,44,Chicken Biryani,Main Course,2,220,440
+SYN-095-047,2026-09-12,47,Idli,Breakfast,1,50,50
+SYN-095-048,2026-09-12,48,Gulab Jamun,Dessert,1,60,60
+SYN-096-030,2026-09-13,30,Fresh Lime Juice,Beverages,2,50,100
+SYN-096-030,2026-09-13,30,Gulab Jamun,Dessert,1,60,60
+SYN-096-034,2026-09-13,34,Idli,Breakfast,1,50,50
+SYN-096-034,2026-09-13,34,Paneer Butter Masala,Main Course,2,190,380
+SYN-097-003,2026-09-14,3,Idli,Breakfast,3,50,150
+SYN-097-003,2026-09-14,3,Masala Dosa,Breakfast,3,100,300
+SYN-097-003,2026-09-14,3,Veg Biryani,Main Course,2,170,340
+SYN-097-004,2026-09-14,4,Butter Naan,Bread,3,40,120
+SYN-097-015,2026-09-14,15,Paneer Butter Masala,Main Course,2,190,380
+SYN-097-015,2026-09-14,15,Veg Biryani,Main Course,2,170,340
+SYN-097-020,2026-09-14,20,Paneer Butter Masala,Main Course,1,190,190
+SYN-097-020,2026-09-14,20,Butter Naan,Bread,4,40,160
+SYN-097-029,2026-09-14,29,Idli,Breakfast,2,50,100
+SYN-097-029,2026-09-14,29,Paneer Butter Masala,Main Course,2,190,380
+SYN-097-029,2026-09-14,29,Chicken Biryani,Main Course,2,220,440
+SYN-097-038,2026-09-14,38,Masala Dosa,Breakfast,3,100,300
+SYN-097-042,2026-09-14,42,Fresh Lime Juice,Beverages,2,50,100
+SYN-097-042,2026-09-14,42,Veg Biryani,Main Course,2,170,340
+SYN-097-042,2026-09-14,42,Masala Dosa,Breakfast,3,100,300
+SYN-097-048,2026-09-14,48,Veg Biryani,Main Course,1,170,170
+SYN-097-048,2026-09-14,48,Masala Dosa,Breakfast,1,100,100
+SYN-097-048,2026-09-14,48,Chicken Biryani,Main Course,2,220,440
+SYN-098-001,2026-09-15,1,Fresh Lime Juice,Beverages,3,50,150
+SYN-098-001,2026-09-15,1,Gulab Jamun,Dessert,3,60,180
+SYN-098-001,2026-09-15,1,Butter Naan,Bread,1,40,40
+SYN-098-004,2026-09-15,4,Paneer Butter Masala,Main Course,2,190,380
+SYN-098-004,2026-09-15,4,Chicken Biryani,Main Course,1,220,220
+SYN-098-004,2026-09-15,4,Idli,Breakfast,2,50,100
+SYN-098-027,2026-09-15,27,Masala Dosa,Breakfast,3,100,300
+SYN-098-027,2026-09-15,27,Fresh Lime Juice,Beverages,3,50,150
+SYN-098-027,2026-09-15,27,Idli,Breakfast,2,50,100
+SYN-098-030,2026-09-15,30,Gulab Jamun,Dessert,1,60,60
+SYN-098-030,2026-09-15,30,Fresh Lime Juice,Beverages,3,50,150
+SYN-098-030,2026-09-15,30,Paneer Butter Masala,Main Course,3,190,570
+SYN-098-035,2026-09-15,35,Fresh Lime Juice,Beverages,1,50,50
+SYN-098-037,2026-09-15,37,Butter Naan,Bread,1,40,40
+SYN-099-001,2026-09-16,1,Paneer Butter Masala,Main Course,1,190,190
+SYN-099-001,2026-09-16,1,Fresh Lime Juice,Beverages,3,50,150
+SYN-099-001,2026-09-16,1,Idli,Breakfast,3,50,150
+SYN-099-009,2026-09-16,9,Fresh Lime Juice,Beverages,2,50,100
+SYN-099-009,2026-09-16,9,Butter Naan,Bread,1,40,40
+SYN-099-009,2026-09-16,9,Masala Dosa,Breakfast,1,100,100
+SYN-099-027,2026-09-16,27,Gulab Jamun,Dessert,4,60,240
+SYN-099-044,2026-09-16,44,Chicken Biryani,Main Course,1,220,220
+SYN-099-044,2026-09-16,44,Idli,Breakfast,1,50,50
+SYN-099-044,2026-09-16,44,Paneer Butter Masala,Main Course,2,190,380
+SYN-100-007,2026-09-17,7,Veg Biryani,Main Course,2,170,340
+SYN-100-007,2026-09-17,7,Gulab Jamun,Dessert,1,60,60
+SYN-100-007,2026-09-17,7,Paneer Butter Masala,Main Course,2,190,380
+SYN-100-018,2026-09-17,18,Veg Biryani,Main Course,3,170,510
+SYN-100-018,2026-09-17,18,Gulab Jamun,Dessert,1,60,60
+SYN-100-026,2026-09-17,26,Idli,Breakfast,3,50,150
+SYN-100-031,2026-09-17,31,Paneer Butter Masala,Main Course,3,190,570
+SYN-100-031,2026-09-17,31,Idli,Breakfast,1,50,50
+SYN-100-031,2026-09-17,31,Fresh Lime Juice,Beverages,3,50,150
+SYN-100-044,2026-09-17,44,Chicken Biryani,Main Course,3,220,660
+SYN-100-044,2026-09-17,44,Veg Biryani,Main Course,2,170,340
+SYN-100-047,2026-09-17,47,Butter Naan,Bread,4,40,160
+SYN-101-027,2026-09-18,27,Butter Naan,Bread,3,40,120
+SYN-101-027,2026-09-18,27,Gulab Jamun,Dessert,3,60,180
+SYN-101-027,2026-09-18,27,Veg Biryani,Main Course,1,170,170
+SYN-101-033,2026-09-18,33,Butter Naan,Bread,2,40,80
+SYN-101-035,2026-09-18,35,Masala Dosa,Breakfast,4,100,400
+SYN-101-037,2026-09-18,37,Gulab Jamun,Dessert,3,60,180
+SYN-102-008,2026-09-19,8,Paneer Butter Masala,Main Course,2,190,380
+SYN-102-008,2026-09-19,8,Chicken Biryani,Main Course,2,220,440
+SYN-102-037,2026-09-19,37,Idli,Breakfast,3,50,150
+SYN-102-037,2026-09-19,37,Masala Dosa,Breakfast,3,100,300
+SYN-102-040,2026-09-19,40,Idli,Breakfast,1,50,50
+SYN-102-047,2026-09-19,47,Paneer Butter Masala,Main Course,2,190,380
+SYN-102-047,2026-09-19,47,Veg Biryani,Main Course,1,170,170
+SYN-102-047,2026-09-19,47,Gulab Jamun,Dessert,3,60,180
+SYN-103-003,2026-09-20,3,Paneer Butter Masala,Main Course,2,190,380
+SYN-103-008,2026-09-20,8,Idli,Breakfast,1,50,50
+SYN-103-008,2026-09-20,8,Paneer Butter Masala,Main Course,2,190,380
+SYN-103-016,2026-09-20,16,Gulab Jamun,Dessert,3,60,180
+SYN-103-016,2026-09-20,16,Veg Biryani,Main Course,1,170,170
+SYN-103-016,2026-09-20,16,Paneer Butter Masala,Main Course,3,190,570
+SYN-103-019,2026-09-20,19,Masala Dosa,Breakfast,2,100,200
+SYN-103-043,2026-09-20,43,Veg Biryani,Main Course,4,170,680
+SYN-103-043,2026-09-20,43,Fresh Lime Juice,Beverages,3,50,150
+SYN-103-047,2026-09-20,47,Veg Biryani,Main Course,3,170,510
+SYN-103-047,2026-09-20,47,Fresh Lime Juice,Beverages,1,50,50
+SYN-103-047,2026-09-20,47,Chicken Biryani,Main Course,1,220,220
+SYN-104-006,2026-09-21,6,Masala Dosa,Breakfast,1,100,100
+SYN-104-008,2026-09-21,8,Butter Naan,Bread,1,40,40
+SYN-104-017,2026-09-21,17,Idli,Breakfast,2,50,100
+SYN-104-017,2026-09-21,17,Fresh Lime Juice,Beverages,3,50,150
+SYN-105-001,2026-09-22,1,Fresh Lime Juice,Beverages,2,50,100
+SYN-105-001,2026-09-22,1,Masala Dosa,Breakfast,2,100,200
+SYN-105-023,2026-09-22,23,Veg Biryani,Main Course,3,170,510
+SYN-105-023,2026-09-22,23,Butter Naan,Bread,2,40,80
+SYN-105-023,2026-09-22,23,Fresh Lime Juice,Beverages,1,50,50
+SYN-105-038,2026-09-22,38,Masala Dosa,Breakfast,1,100,100
+SYN-105-040,2026-09-22,40,Butter Naan,Bread,2,40,80
+SYN-105-040,2026-09-22,40,Veg Biryani,Main Course,2,170,340
+SYN-105-050,2026-09-22,50,Fresh Lime Juice,Beverages,1,50,50
+SYN-105-050,2026-09-22,50,Paneer Butter Masala,Main Course,2,190,380
+SYN-106-006,2026-09-23,6,Chicken Biryani,Main Course,3,220,660
+SYN-106-006,2026-09-23,6,Idli,Breakfast,1,50,50
+SYN-106-006,2026-09-23,6,Gulab Jamun,Dessert,3,60,180
+SYN-106-007,2026-09-23,7,Veg Biryani,Main Course,3,170,510
+SYN-106-011,2026-09-23,11,Chicken Biryani,Main Course,3,220,660
+SYN-106-011,2026-09-23,11,Masala Dosa,Breakfast,3,100,300
+SYN-106-016,2026-09-23,16,Chicken Biryani,Main Course,3,220,660
+SYN-106-016,2026-09-23,16,Fresh Lime Juice,Beverages,1,50,50
+SYN-106-016,2026-09-23,16,Idli,Breakfast,2,50,100
+SYN-106-021,2026-09-23,21,Fresh Lime Juice,Beverages,3,50,150
+SYN-106-021,2026-09-23,21,Chicken Biryani,Main Course,3,220,660
+SYN-106-034,2026-09-23,34,Fresh Lime Juice,Beverages,2,50,100
+SYN-106-034,2026-09-23,34,Chicken Biryani,Main Course,3,220,660
+SYN-106-046,2026-09-23,46,Idli,Breakfast,1,50,50
+SYN-107-003,2026-09-24,3,Chicken Biryani,Main Course,3,220,660
+SYN-107-004,2026-09-24,4,Chicken Biryani,Main Course,2,220,440
+SYN-107-004,2026-09-24,4,Paneer Butter Masala,Main Course,2,190,380
+SYN-107-010,2026-09-24,10,Masala Dosa,Breakfast,1,100,100
+SYN-107-016,2026-09-24,16,Butter Naan,Bread,2,40,80
+SYN-107-025,2026-09-24,25,Masala Dosa,Breakfast,2,100,200
+SYN-107-025,2026-09-24,25,Idli,Breakfast,1,50,50
+SYN-107-026,2026-09-24,26,Butter Naan,Bread,3,40,120
+SYN-107-026,2026-09-24,26,Veg Biryani,Main Course,2,170,340
+SYN-108-018,2026-09-25,18,Veg Biryani,Main Course,1,170,170
+SYN-108-018,2026-09-25,18,Butter Naan,Bread,3,40,120
+SYN-108-018,2026-09-25,18,Fresh Lime Juice,Beverages,2,50,100
+SYN-108-022,2026-09-25,22,Butter Naan,Bread,1,40,40
+SYN-108-026,2026-09-25,26,Masala Dosa,Breakfast,3,100,300
+SYN-108-026,2026-09-25,26,Paneer Butter Masala,Main Course,1,190,190
+SYN-108-026,2026-09-25,26,Butter Naan,Bread,2,40,80
+SYN-108-036,2026-09-25,36,Fresh Lime Juice,Beverages,1,50,50
+SYN-109-010,2026-09-26,10,Butter Naan,Bread,2,40,80
+SYN-109-016,2026-09-26,16,Idli,Breakfast,3,50,150
+SYN-109-016,2026-09-26,16,Gulab Jamun,Dessert,3,60,180
+SYN-109-021,2026-09-26,21,Idli,Breakfast,2,50,100
+SYN-109-021,2026-09-26,21,Butter Naan,Bread,4,40,160
+SYN-109-027,2026-09-26,27,Paneer Butter Masala,Main Course,1,190,190
+SYN-109-027,2026-09-26,27,Masala Dosa,Breakfast,3,100,300
+SYN-109-027,2026-09-26,27,Butter Naan,Bread,1,40,40
+SYN-109-030,2026-09-26,30,Veg Biryani,Main Course,3,170,510
+SYN-109-036,2026-09-26,36,Veg Biryani,Main Course,3,170,510
+SYN-109-036,2026-09-26,36,Fresh Lime Juice,Beverages,1,50,50
+SYN-109-037,2026-09-26,37,Fresh Lime Juice,Beverages,3,50,150
+SYN-109-038,2026-09-26,38,Butter Naan,Bread,4,40,160
+SYN-109-041,2026-09-26,41,Chicken Biryani,Main Course,2,220,440
+SYN-109-041,2026-09-26,41,Gulab Jamun,Dessert,2,60,120
+SYN-110-001,2026-09-27,1,Paneer Butter Masala,Main Course,3,190,570
+SYN-110-011,2026-09-27,11,Veg Biryani,Main Course,2,170,340
+SYN-110-011,2026-09-27,11,Idli,Breakfast,2,50,100
+SYN-110-027,2026-09-27,27,Masala Dosa,Breakfast,1,100,100
+SYN-110-027,2026-09-27,27,Idli,Breakfast,3,50,150
+SYN-110-027,2026-09-27,27,Veg Biryani,Main Course,3,170,510
+SYN-110-035,2026-09-27,35,Masala Dosa,Breakfast,3,100,300
+SYN-110-049,2026-09-27,49,Masala Dosa,Breakfast,2,100,200
+SYN-110-049,2026-09-27,49,Paneer Butter Masala,Main Course,1,190,190
+SYN-111-033,2026-09-28,33,Butter Naan,Bread,1,40,40
+SYN-111-033,2026-09-28,33,Idli,Breakfast,2,50,100
+SYN-111-033,2026-09-28,33,Gulab Jamun,Dessert,3,60,180
+SYN-111-037,2026-09-28,37,Idli,Breakfast,2,50,100
+SYN-111-037,2026-09-28,37,Veg Biryani,Main Course,3,170,510
+SYN-111-047,2026-09-28,47,Gulab Jamun,Dessert,2,60,120
+SYN-112-023,2026-09-29,23,Paneer Butter Masala,Main Course,2,190,380
+SYN-112-023,2026-09-29,23,Chicken Biryani,Main Course,2,220,440
+SYN-112-033,2026-09-29,33,Masala Dosa,Breakfast,3,100,300
+SYN-112-033,2026-09-29,33,Chicken Biryani,Main Course,3,220,660
+SYN-112-047,2026-09-29,47,Chicken Biryani,Main Course,2,220,440
+SYN-112-047,2026-09-29,47,Paneer Butter Masala,Main Course,2,190,380
+SYN-113-004,2026-09-30,4,Paneer Butter Masala,Main Course,3,190,570
+SYN-113-007,2026-09-30,7,Idli,Breakfast,3,50,150
+SYN-113-007,2026-09-30,7,Gulab Jamun,Dessert,2,60,120
+SYN-113-021,2026-09-30,21,Butter Naan,Bread,3,40,120
+SYN-113-025,2026-09-30,25,Paneer Butter Masala,Main Course,1,190,190
+SYN-113-029,2026-09-30,29,Idli,Breakfast,3,50,150
+SYN-113-029,2026-09-30,29,Masala Dosa,Breakfast,2,100,200
+SYN-113-041,2026-09-30,41,Masala Dosa,Breakfast,2,100,200
+SYN-113-041,2026-09-30,41,Gulab Jamun,Dessert,1,60,60
+SYN-113-041,2026-09-30,41,Paneer Butter Masala,Main Course,3,190,570
+SYN-114-016,2026-10-01,16,Paneer Butter Masala,Main Course,1,190,190
+SYN-114-016,2026-10-01,16,Chicken Biryani,Main Course,2,220,440
+SYN-114-021,2026-10-01,21,Veg Biryani,Main Course,1,170,170
+SYN-114-021,2026-10-01,21,Chicken Biryani,Main Course,1,220,220
+SYN-114-021,2026-10-01,21,Masala Dosa,Breakfast,1,100,100
+SYN-114-039,2026-10-01,39,Paneer Butter Masala,Main Course,1,190,190
+SYN-115-012,2026-10-02,12,Fresh Lime Juice,Beverages,3,50,150
+SYN-115-012,2026-10-02,12,Paneer Butter Masala,Main Course,1,190,190
+SYN-115-012,2026-10-02,12,Veg Biryani,Main Course,2,170,340
+SYN-115-013,2026-10-02,13,Idli,Breakfast,4,50,200
+SYN-115-013,2026-10-02,13,Gulab Jamun,Dessert,2,60,120
+SYN-115-014,2026-10-02,14,Butter Naan,Bread,2,40,80
+SYN-115-014,2026-10-02,14,Veg Biryani,Main Course,3,170,510
+SYN-115-014,2026-10-02,14,Gulab Jamun,Dessert,3,60,180
+SYN-115-023,2026-10-02,23,Veg Biryani,Main Course,2,170,340
+SYN-115-023,2026-10-02,23,Butter Naan,Bread,3,40,120
+SYN-115-023,2026-10-02,23,Gulab Jamun,Dessert,3,60,180
+SYN-115-038,2026-10-02,38,Butter Naan,Bread,4,40,160
+SYN-115-038,2026-10-02,38,Masala Dosa,Breakfast,2,100,200
+SYN-115-038,2026-10-02,38,Idli,Breakfast,1,50,50
+SYN-115-044,2026-10-02,44,Masala Dosa,Breakfast,2,100,200
+SYN-115-044,2026-10-02,44,Veg Biryani,Main Course,3,170,510
+SYN-115-044,2026-10-02,44,Idli,Breakfast,2,50,100
+SYN-115-049,2026-10-02,49,Veg Biryani,Main Course,2,170,340
+SYN-116-008,2026-10-03,8,Masala Dosa,Breakfast,3,100,300
+SYN-116-011,2026-10-03,11,Idli,Breakfast,1,50,50
+SYN-116-016,2026-10-03,16,Gulab Jamun,Dessert,2,60,120
+SYN-116-016,2026-10-03,16,Veg Biryani,Main Course,3,170,510
+SYN-116-016,2026-10-03,16,Fresh Lime Juice,Beverages,3,50,150
+SYN-116-023,2026-10-03,23,Chicken Biryani,Main Course,3,220,660
+SYN-116-030,2026-10-03,30,Idli,Breakfast,3,50,150
+SYN-116-030,2026-10-03,30,Chicken Biryani,Main Course,1,220,220
+SYN-116-033,2026-10-03,33,Chicken Biryani,Main Course,3,220,660
+SYN-116-040,2026-10-03,40,Idli,Breakfast,3,50,150
+SYN-116-040,2026-10-03,40,Veg Biryani,Main Course,2,170,340
+SYN-117-004,2026-10-04,4,Veg Biryani,Main Course,3,170,510
+SYN-117-004,2026-10-04,4,Idli,Breakfast,2,50,100
+SYN-117-030,2026-10-04,30,Butter Naan,Bread,3,40,120
+SYN-117-030,2026-10-04,30,Idli,Breakfast,1,50,50
+SYN-117-030,2026-10-04,30,Paneer Butter Masala,Main Course,4,190,760
+SYN-117-033,2026-10-04,33,Chicken Biryani,Main Course,4,220,880
+SYN-117-036,2026-10-04,36,Veg Biryani,Main Course,3,170,510
+SYN-117-037,2026-10-04,37,Fresh Lime Juice,Beverages,1,50,50
+SYN-117-047,2026-10-04,47,Paneer Butter Masala,Main Course,1,190,190
+SYN-117-047,2026-10-04,47,Chicken Biryani,Main Course,3,220,660
+SYN-118-001,2026-10-05,1,Veg Biryani,Main Course,2,170,340
+SYN-118-001,2026-10-05,1,Masala Dosa,Breakfast,3,100,300
+SYN-118-001,2026-10-05,1,Butter Naan,Bread,3,40,120
+SYN-118-011,2026-10-05,11,Masala Dosa,Breakfast,1,100,100
+SYN-118-011,2026-10-05,11,Idli,Breakfast,1,50,50
+SYN-118-011,2026-10-05,11,Butter Naan,Bread,3,40,120
+SYN-118-018,2026-10-05,18,Idli,Breakfast,3,50,150
+SYN-118-028,2026-10-05,28,Idli,Breakfast,1,50,50
+SYN-118-028,2026-10-05,28,Butter Naan,Bread,3,40,120
+SYN-118-030,2026-10-05,30,Veg Biryani,Main Course,3,170,510
+SYN-118-037,2026-10-05,37,Chicken Biryani,Main Course,2,220,440
+SYN-118-037,2026-10-05,37,Masala Dosa,Breakfast,1,100,100
+SYN-118-041,2026-10-05,41,Butter Naan,Bread,2,40,80
+SYN-118-041,2026-10-05,41,Chicken Biryani,Main Course,3,220,660
+SYN-118-048,2026-10-05,48,Idli,Breakfast,4,50,200
+SYN-118-048,2026-10-05,48,Paneer Butter Masala,Main Course,3,190,570
+SYN-118-048,2026-10-05,48,Butter Naan,Bread,1,40,40
+SYN-118-049,2026-10-05,49,Chicken Biryani,Main Course,1,220,220
+SYN-118-049,2026-10-05,49,Idli,Breakfast,1,50,50
+SYN-118-049,2026-10-05,49,Paneer Butter Masala,Main Course,1,190,190
+SYN-118-050,2026-10-05,50,Butter Naan,Bread,1,40,40
+SYN-119-003,2026-10-06,3,Butter Naan,Bread,2,40,80
+SYN-119-003,2026-10-06,3,Paneer Butter Masala,Main Course,3,190,570
+SYN-119-003,2026-10-06,3,Idli,Breakfast,2,50,100
+SYN-119-004,2026-10-06,4,Fresh Lime Juice,Beverages,2,50,100
+SYN-119-022,2026-10-06,22,Masala Dosa,Breakfast,3,100,300
+SYN-119-022,2026-10-06,22,Butter Naan,Bread,2,40,80
+SYN-119-031,2026-10-06,31,Veg Biryani,Main Course,2,170,340
+SYN-119-035,2026-10-06,35,Butter Naan,Bread,1,40,40
+SYN-119-035,2026-10-06,35,Veg Biryani,Main Course,3,170,510
+SYN-119-037,2026-10-06,37,Veg Biryani,Main Course,3,170,510
+SYN-119-037,2026-10-06,37,Idli,Breakfast,1,50,50
+SYN-119-037,2026-10-06,37,Paneer Butter Masala,Main Course,3,190,570
+SYN-119-044,2026-10-06,44,Butter Naan,Bread,2,40,80
+SYN-119-044,2026-10-06,44,Fresh Lime Juice,Beverages,3,50,150
+SYN-119-044,2026-10-06,44,Chicken Biryani,Main Course,3,220,660
+SYN-120-032,2026-10-07,32,Masala Dosa,Breakfast,1,100,100
+SYN-120-032,2026-10-07,32,Gulab Jamun,Dessert,3,60,180
+SYN-120-032,2026-10-07,32,Idli,Breakfast,2,50,100
+SYN-120-037,2026-10-07,37,Gulab Jamun,Dessert,2,60,120
+SYN-120-037,2026-10-07,37,Masala Dosa,Breakfast,3,100,300
+SYN-120-037,2026-10-07,37,Idli,Breakfast,1,50,50
+SYN-120-040,2026-10-07,40,Paneer Butter Masala,Main Course,3,190,570
+SYN-120-040,2026-10-07,40,Fresh Lime Juice,Beverages,3,50,150
+SYN-121-007,2026-10-08,7,Veg Biryani,Main Course,2,170,340
+SYN-121-024,2026-10-08,24,Butter Naan,Bread,3,40,120
+SYN-121-029,2026-10-08,29,Fresh Lime Juice,Beverages,2,50,100
+SYN-121-033,2026-10-08,33,Butter Naan,Bread,1,40,40
+SYN-121-034,2026-10-08,34,Idli,Breakfast,2,50,100
+SYN-121-035,2026-10-08,35,Chicken Biryani,Main Course,2,220,440
+SYN-121-035,2026-10-08,35,Veg Biryani,Main Course,2,170,340
+SYN-121-035,2026-10-08,35,Idli,Breakfast,2,50,100
+SYN-121-048,2026-10-08,48,Gulab Jamun,Dessert,1,60,60
+SYN-122-001,2026-10-09,1,Masala Dosa,Breakfast,3,100,300
+SYN-122-001,2026-10-09,1,Paneer Butter Masala,Main Course,2,190,380
+SYN-122-014,2026-10-09,14,Idli,Breakfast,2,50,100
+SYN-122-021,2026-10-09,21,Paneer Butter Masala,Main Course,3,190,570
+SYN-122-021,2026-10-09,21,Butter Naan,Bread,2,40,80
+SYN-122-035,2026-10-09,35,Fresh Lime Juice,Beverages,3,50,150
+SYN-122-035,2026-10-09,35,Idli,Breakfast,1,50,50
+SYN-122-036,2026-10-09,36,Veg Biryani,Main Course,2,170,340
+SYN-122-036,2026-10-09,36,Gulab Jamun,Dessert,2,60,120
+SYN-123-024,2026-10-10,24,Gulab Jamun,Dessert,1,60,60
+SYN-123-024,2026-10-10,24,Idli,Breakfast,2,50,100
+SYN-123-026,2026-10-10,26,Gulab Jamun,Dessert,3,60,180
+SYN-123-037,2026-10-10,37,Masala Dosa,Breakfast,2,100,200
+SYN-123-041,2026-10-10,41,Fresh Lime Juice,Beverages,1,50,50
+SYN-123-047,2026-10-10,47,Idli,Breakfast,1,50,50
+SYN-123-048,2026-10-10,48,Chicken Biryani,Main Course,2,220,440
+SYN-123-048,2026-10-10,48,Masala Dosa,Breakfast,1,100,100
+SYN-123-048,2026-10-10,48,Idli,Breakfast,3,50,150
+SYN-123-049,2026-10-10,49,Idli,Breakfast,2,50,100
+SYN-123-049,2026-10-10,49,Chicken Biryani,Main Course,1,220,220
+SYN-123-049,2026-10-10,49,Butter Naan,Bread,3,40,120
+SYN-124-002,2026-10-11,2,Butter Naan,Bread,2,40,80
+SYN-124-002,2026-10-11,2,Idli,Breakfast,2,50,100
+SYN-124-014,2026-10-11,14,Chicken Biryani,Main Course,4,220,880
+SYN-124-014,2026-10-11,14,Butter Naan,Bread,3,40,120
+SYN-124-015,2026-10-11,15,Butter Naan,Bread,1,40,40
+SYN-124-016,2026-10-11,16,Idli,Breakfast,2,50,100
+SYN-124-020,2026-10-11,20,Veg Biryani,Main Course,1,170,170
+SYN-124-021,2026-10-11,21,Butter Naan,Bread,3,40,120
+SYN-124-028,2026-10-11,28,Idli,Breakfast,1,50,50
+SYN-124-035,2026-10-11,35,Fresh Lime Juice,Beverages,3,50,150
+SYN-124-035,2026-10-11,35,Idli,Breakfast,1,50,50
+SYN-125-010,2026-10-12,10,Paneer Butter Masala,Main Course,1,190,190
+SYN-125-010,2026-10-12,10,Chicken Biryani,Main Course,1,220,220
+SYN-125-010,2026-10-12,10,Idli,Breakfast,2,50,100
+SYN-125-017,2026-10-12,17,Paneer Butter Masala,Main Course,1,190,190
+SYN-125-017,2026-10-12,17,Chicken Biryani,Main Course,2,220,440
+SYN-125-017,2026-10-12,17,Masala Dosa,Breakfast,3,100,300
+SYN-125-019,2026-10-12,19,Masala Dosa,Breakfast,3,100,300
+SYN-125-019,2026-10-12,19,Veg Biryani,Main Course,4,170,680
+SYN-125-019,2026-10-12,19,Butter Naan,Bread,3,40,120
+SYN-125-022,2026-10-12,22,Chicken Biryani,Main Course,4,220,880
+SYN-125-022,2026-10-12,22,Masala Dosa,Breakfast,3,100,300
+SYN-125-029,2026-10-12,29,Masala Dosa,Breakfast,2,100,200
+SYN-125-037,2026-10-12,37,Fresh Lime Juice,Beverages,1,50,50
+SYN-125-037,2026-10-12,37,Paneer Butter Masala,Main Course,3,190,570
+SYN-125-037,2026-10-12,37,Butter Naan,Bread,1,40,40
+SYN-126-037,2026-10-13,37,Veg Biryani,Main Course,4,170,680
+SYN-126-037,2026-10-13,37,Idli,Breakfast,3,50,150
+SYN-126-044,2026-10-13,44,Fresh Lime Juice,Beverages,2,50,100
+SYN-126-044,2026-10-13,44,Chicken Biryani,Main Course,2,220,440
+SYN-127-030,2026-10-14,30,Gulab Jamun,Dessert,1,60,60
+SYN-127-030,2026-10-14,30,Paneer Butter Masala,Main Course,2,190,380
+SYN-127-030,2026-10-14,30,Chicken Biryani,Main Course,1,220,220
+SYN-127-037,2026-10-14,37,Idli,Breakfast,2,50,100
+SYN-128-027,2026-10-15,27,Paneer Butter Masala,Main Course,3,190,570
+SYN-128-029,2026-10-15,29,Butter Naan,Bread,3,40,120
+SYN-128-029,2026-10-15,29,Veg Biryani,Main Course,3,170,510
+SYN-128-029,2026-10-15,29,Fresh Lime Juice,Beverages,1,50,50
+SYN-129-006,2026-10-16,6,Idli,Breakfast,1,50,50
+SYN-129-013,2026-10-16,13,Veg Biryani,Main Course,2,170,340
+SYN-129-013,2026-10-16,13,Fresh Lime Juice,Beverages,3,50,150
+SYN-129-013,2026-10-16,13,Paneer Butter Masala,Main Course,3,190,570
+SYN-129-024,2026-10-16,24,Butter Naan,Bread,1,40,40
+SYN-129-032,2026-10-16,32,Paneer Butter Masala,Main Course,3,190,570
+SYN-129-034,2026-10-16,34,Fresh Lime Juice,Beverages,2,50,100
+SYN-129-037,2026-10-16,37,Fresh Lime Juice,Beverages,1,50,50
+SYN-129-037,2026-10-16,37,Chicken Biryani,Main Course,3,220,660
+SYN-129-038,2026-10-16,38,Paneer Butter Masala,Main Course,2,190,380
+SYN-130-003,2026-10-17,3,Butter Naan,Bread,2,40,80
+SYN-130-003,2026-10-17,3,Fresh Lime Juice,Beverages,1,50,50
+SYN-130-003,2026-10-17,3,Gulab Jamun,Dessert,3,60,180
+SYN-130-008,2026-10-17,8,Gulab Jamun,Dessert,4,60,240
+SYN-130-011,2026-10-17,11,Masala Dosa,Breakfast,1,100,100
+SYN-130-011,2026-10-17,11,Butter Naan,Bread,3,40,120
+SYN-130-011,2026-10-17,11,Veg Biryani,Main Course,1,170,170
+SYN-130-014,2026-10-17,14,Chicken Biryani,Main Course,4,220,880
+SYN-130-014,2026-10-17,14,Gulab Jamun,Dessert,3,60,180
+SYN-130-014,2026-10-17,14,Veg Biryani,Main Course,3,170,510
+SYN-130-017,2026-10-17,17,Veg Biryani,Main Course,2,170,340
+SYN-130-017,2026-10-17,17,Fresh Lime Juice,Beverages,1,50,50
+SYN-130-021,2026-10-17,21,Paneer Butter Masala,Main Course,1,190,190
+SYN-130-036,2026-10-17,36,Veg Biryani,Main Course,1,170,170
+SYN-130-041,2026-10-17,41,Idli,Breakfast,2,50,100
+SYN-130-041,2026-10-17,41,Paneer Butter Masala,Main Course,2,190,380
+SYN-130-045,2026-10-17,45,Chicken Biryani,Main Course,1,220,220
+SYN-130-047,2026-10-17,47,Gulab Jamun,Dessert,1,60,60
+SYN-130-047,2026-10-17,47,Masala Dosa,Breakfast,2,100,200
+SYN-130-047,2026-10-17,47,Veg Biryani,Main Course,2,170,340
+SYN-130-050,2026-10-17,50,Idli,Breakfast,2,50,100
+SYN-131-003,2026-10-18,3,Butter Naan,Bread,3,40,120
+SYN-131-006,2026-10-18,6,Masala Dosa,Breakfast,2,100,200
+SYN-131-010,2026-10-18,10,Paneer Butter Masala,Main Course,3,190,570
+SYN-131-010,2026-10-18,10,Fresh Lime Juice,Beverages,3,50,150
+SYN-131-021,2026-10-18,21,Paneer Butter Masala,Main Course,3,190,570
+SYN-131-022,2026-10-18,22,Masala Dosa,Breakfast,2,100,200
+SYN-131-025,2026-10-18,25,Chicken Biryani,Main Course,2,220,440
+SYN-131-030,2026-10-18,30,Masala Dosa,Breakfast,2,100,200
+SYN-131-030,2026-10-18,30,Fresh Lime Juice,Beverages,1,50,50
+SYN-131-030,2026-10-18,30,Chicken Biryani,Main Course,3,220,660
+SYN-131-031,2026-10-18,31,Chicken Biryani,Main Course,2,220,440
+SYN-132-001,2026-10-19,1,Masala Dosa,Breakfast,4,100,400
+SYN-132-001,2026-10-19,1,Veg Biryani,Main Course,1,170,170
+SYN-132-001,2026-10-19,1,Butter Naan,Bread,1,40,40
+SYN-132-002,2026-10-19,2,Paneer Butter Masala,Main Course,1,190,190
+SYN-132-002,2026-10-19,2,Chicken Biryani,Main Course,2,220,440
+SYN-132-004,2026-10-19,4,Masala Dosa,Breakfast,1,100,100
+SYN-132-004,2026-10-19,4,Chicken Biryani,Main Course,1,220,220
+SYN-132-004,2026-10-19,4,Fresh Lime Juice,Beverages,2,50,100
+SYN-132-016,2026-10-19,16,Fresh Lime Juice,Beverages,2,50,100
+SYN-132-021,2026-10-19,21,Chicken Biryani,Main Course,2,220,440
+SYN-132-021,2026-10-19,21,Butter Naan,Bread,3,40,120
+SYN-132-021,2026-10-19,21,Gulab Jamun,Dessert,3,60,180
+SYN-132-034,2026-10-19,34,Butter Naan,Bread,1,40,40
+SYN-132-034,2026-10-19,34,Idli,Breakfast,2,50,100
+SYN-133-016,2026-10-20,16,Veg Biryani,Main Course,2,170,340
+SYN-133-043,2026-10-20,43,Fresh Lime Juice,Beverages,3,50,150
+SYN-133-043,2026-10-20,43,Gulab Jamun,Dessert,1,60,60
+SYN-133-044,2026-10-20,44,Gulab Jamun,Dessert,1,60,60
+SYN-133-044,2026-10-20,44,Masala Dosa,Breakfast,1,100,100
+SYN-134-008,2026-10-21,8,Fresh Lime Juice,Beverages,3,50,150
+SYN-134-008,2026-10-21,8,Paneer Butter Masala,Main Course,2,190,380
+SYN-134-008,2026-10-21,8,Veg Biryani,Main Course,3,170,510
+SYN-134-018,2026-10-21,18,Masala Dosa,Breakfast,2,100,200
+SYN-134-020,2026-10-21,20,Gulab Jamun,Dessert,2,60,120
+SYN-134-020,2026-10-21,20,Idli,Breakfast,3,50,150
+SYN-134-037,2026-10-21,37,Idli,Breakfast,2,50,100
+SYN-134-037,2026-10-21,37,Masala Dosa,Breakfast,1,100,100
+SYN-134-037,2026-10-21,37,Gulab Jamun,Dessert,1,60,60
+SYN-134-044,2026-10-21,44,Veg Biryani,Main Course,1,170,170
+SYN-134-044,2026-10-21,44,Butter Naan,Bread,1,40,40
+SYN-134-050,2026-10-21,50,Chicken Biryani,Main Course,4,220,880
+SYN-134-050,2026-10-21,50,Fresh Lime Juice,Beverages,3,50,150
+SYN-134-050,2026-10-21,50,Butter Naan,Bread,2,40,80
+SYN-135-024,2026-10-22,24,Masala Dosa,Breakfast,3,100,300
+SYN-135-024,2026-10-22,24,Paneer Butter Masala,Main Course,2,190,380
+SYN-135-027,2026-10-22,27,Butter Naan,Bread,1,40,40
+SYN-136-001,2026-10-23,1,Veg Biryani,Main Course,3,170,510
+SYN-136-001,2026-10-23,1,Masala Dosa,Breakfast,3,100,300
+SYN-136-001,2026-10-23,1,Chicken Biryani,Main Course,2,220,440
+SYN-136-009,2026-10-23,9,Butter Naan,Bread,3,40,120
+SYN-136-009,2026-10-23,9,Fresh Lime Juice,Beverages,1,50,50
+SYN-136-009,2026-10-23,9,Idli,Breakfast,2,50,100
+SYN-136-033,2026-10-23,33,Fresh Lime Juice,Beverages,1,50,50
+SYN-136-033,2026-10-23,33,Chicken Biryani,Main Course,4,220,880
+SYN-136-033,2026-10-23,33,Butter Naan,Bread,1,40,40
+SYN-136-035,2026-10-23,35,Butter Naan,Bread,1,40,40
+SYN-136-035,2026-10-23,35,Veg Biryani,Main Course,1,170,170
+SYN-136-035,2026-10-23,35,Gulab Jamun,Dessert,1,60,60
+SYN-136-037,2026-10-23,37,Gulab Jamun,Dessert,2,60,120
+SYN-136-037,2026-10-23,37,Butter Naan,Bread,1,40,40
+SYN-136-037,2026-10-23,37,Fresh Lime Juice,Beverages,1,50,50
+SYN-137-006,2026-10-24,6,Paneer Butter Masala,Main Course,2,190,380
+SYN-137-006,2026-10-24,6,Chicken Biryani,Main Course,2,220,440
+SYN-137-009,2026-10-24,9,Chicken Biryani,Main Course,3,220,660
+SYN-137-009,2026-10-24,9,Butter Naan,Bread,2,40,80
+SYN-137-009,2026-10-24,9,Gulab Jamun,Dessert,2,60,120
+SYN-137-015,2026-10-24,15,Idli,Breakfast,2,50,100
+SYN-137-015,2026-10-24,15,Chicken Biryani,Main Course,3,220,660
+SYN-137-035,2026-10-24,35,Paneer Butter Masala,Main Course,2,190,380
+SYN-137-041,2026-10-24,41,Idli,Breakfast,2,50,100
+SYN-137-041,2026-10-24,41,Veg Biryani,Main Course,2,170,340
+SYN-137-041,2026-10-24,41,Chicken Biryani,Main Course,2,220,440
+SYN-137-044,2026-10-24,44,Paneer Butter Masala,Main Course,3,190,570
+SYN-137-044,2026-10-24,44,Butter Naan,Bread,3,40,120
+SYN-137-044,2026-10-24,44,Fresh Lime Juice,Beverages,1,50,50
+SYN-138-013,2026-10-25,13,Chicken Biryani,Main Course,2,220,440
+SYN-138-013,2026-10-25,13,Fresh Lime Juice,Beverages,1,50,50
+SYN-138-013,2026-10-25,13,Idli,Breakfast,4,50,200
+SYN-138-016,2026-10-25,16,Paneer Butter Masala,Main Course,1,190,190
+SYN-138-016,2026-10-25,16,Masala Dosa,Breakfast,3,100,300
+SYN-138-026,2026-10-25,26,Chicken Biryani,Main Course,2,220,440
+SYN-138-028,2026-10-25,28,Idli,Breakfast,1,50,50
+SYN-138-031,2026-10-25,31,Gulab Jamun,Dessert,1,60,60
+SYN-138-032,2026-10-25,32,Butter Naan,Bread,2,40,80
+SYN-138-032,2026-10-25,32,Gulab Jamun,Dessert,1,60,60
+SYN-138-036,2026-10-25,36,Masala Dosa,Breakfast,4,100,400
+SYN-138-036,2026-10-25,36,Idli,Breakfast,1,50,50
+SYN-139-011,2026-10-26,11,Gulab Jamun,Dessert,3,60,180
+SYN-139-011,2026-10-26,11,Chicken Biryani,Main Course,3,220,660
+SYN-139-027,2026-10-26,27,Idli,Breakfast,2,50,100
+SYN-139-037,2026-10-26,37,Paneer Butter Masala,Main Course,1,190,190
+SYN-139-037,2026-10-26,37,Veg Biryani,Main Course,3,170,510
+SYN-139-037,2026-10-26,37,Idli,Breakfast,3,50,150
+SYN-140-008,2026-10-27,8,Idli,Breakfast,1,50,50
+SYN-140-008,2026-10-27,8,Fresh Lime Juice,Beverages,1,50,50
+SYN-140-026,2026-10-27,26,Veg Biryani,Main Course,1,170,170
+SYN-140-026,2026-10-27,26,Chicken Biryani,Main Course,2,220,440
+SYN-140-040,2026-10-27,40,Fresh Lime Juice,Beverages,1,50,50
+SYN-140-040,2026-10-27,40,Butter Naan,Bread,2,40,80
+SYN-140-047,2026-10-27,47,Paneer Butter Masala,Main Course,1,190,190
+SYN-140-050,2026-10-27,50,Gulab Jamun,Dessert,3,60,180
+SYN-141-004,2026-10-28,4,Veg Biryani,Main Course,3,170,510
+SYN-141-015,2026-10-28,15,Gulab Jamun,Dessert,3,60,180
+SYN-141-031,2026-10-28,31,Veg Biryani,Main Course,2,170,340
+SYN-141-031,2026-10-28,31,Butter Naan,Bread,1,40,40
+SYN-141-037,2026-10-28,37,Chicken Biryani,Main Course,2,220,440
+SYN-141-037,2026-10-28,37,Idli,Breakfast,1,50,50
+SYN-141-037,2026-10-28,37,Fresh Lime Juice,Beverages,2,50,100
+SYN-142-009,2026-10-29,9,Chicken Biryani,Main Course,1,220,220
+SYN-142-019,2026-10-29,19,Gulab Jamun,Dessert,1,60,60
+SYN-142-019,2026-10-29,19,Veg Biryani,Main Course,4,170,680
+SYN-142-040,2026-10-29,40,Idli,Breakfast,2,50,100
+SYN-142-040,2026-10-29,40,Gulab Jamun,Dessert,2,60,120
+SYN-143-002,2026-10-30,2,Gulab Jamun,Dessert,1,60,60
+SYN-143-002,2026-10-30,2,Veg Biryani,Main Course,2,170,340
+SYN-143-002,2026-10-30,2,Butter Naan,Bread,1,40,40
+SYN-143-027,2026-10-30,27,Butter Naan,Bread,3,40,120
+SYN-143-027,2026-10-30,27,Chicken Biryani,Main Course,2,220,440
+SYN-143-027,2026-10-30,27,Gulab Jamun,Dessert,4,60,240
+SYN-143-044,2026-10-30,44,Masala Dosa,Breakfast,1,100,100
+SYN-143-044,2026-10-30,44,Paneer Butter Masala,Main Course,4,190,760
+SYN-143-045,2026-10-30,45,Masala Dosa,Breakfast,1,100,100
+SYN-143-045,2026-10-30,45,Fresh Lime Juice,Beverages,2,50,100
+SYN-144-014,2026-10-31,14,Chicken Biryani,Main Course,4,220,880
+SYN-144-014,2026-10-31,14,Fresh Lime Juice,Beverages,3,50,150
+SYN-144-014,2026-10-31,14,Masala Dosa,Breakfast,3,100,300
+SYN-144-029,2026-10-31,29,Gulab Jamun,Dessert,3,60,180
+SYN-144-029,2026-10-31,29,Fresh Lime Juice,Beverages,1,50,50
+SYN-144-029,2026-10-31,29,Paneer Butter Masala,Main Course,1,190,190
+SYN-144-033,2026-10-31,33,Chicken Biryani,Main Course,2,220,440
+SYN-144-033,2026-10-31,33,Idli,Breakfast,3,50,150
+SYN-144-038,2026-10-31,38,Paneer Butter Masala,Main Course,2,190,380
+SYN-144-047,2026-10-31,47,Chicken Biryani,Main Course,1,220,220
+SYN-145-001,2026-11-01,1,Paneer Butter Masala,Main Course,3,190,570
+SYN-145-001,2026-11-01,1,Masala Dosa,Breakfast,3,100,300
+SYN-145-001,2026-11-01,1,Idli,Breakfast,1,50,50
+SYN-145-016,2026-11-01,16,Fresh Lime Juice,Beverages,1,50,50
+SYN-145-021,2026-11-01,21,Paneer Butter Masala,Main Course,2,190,380
+SYN-146-015,2026-11-02,15,Masala Dosa,Breakfast,1,100,100
+SYN-146-015,2026-11-02,15,Fresh Lime Juice,Beverages,1,50,50
+SYN-146-026,2026-11-02,26,Chicken Biryani,Main Course,2,220,440
+SYN-146-031,2026-11-02,31,Butter Naan,Bread,3,40,120
+SYN-146-048,2026-11-02,48,Gulab Jamun,Dessert,2,60,120
+SYN-146-049,2026-11-02,49,Idli,Breakfast,1,50,50
+SYN-146-049,2026-11-02,49,Veg Biryani,Main Course,2,170,340
+SYN-146-049,2026-11-02,49,Gulab Jamun,Dessert,1,60,60
+SYN-147-001,2026-11-03,1,Fresh Lime Juice,Beverages,2,50,100
+SYN-147-001,2026-11-03,1,Gulab Jamun,Dessert,2,60,120
+SYN-147-014,2026-11-03,14,Butter Naan,Bread,2,40,80
+SYN-147-014,2026-11-03,14,Paneer Butter Masala,Main Course,3,190,570
+SYN-147-022,2026-11-03,22,Fresh Lime Juice,Beverages,1,50,50
+SYN-147-022,2026-11-03,22,Idli,Breakfast,1,50,50
+SYN-147-037,2026-11-03,37,Butter Naan,Bread,1,40,40
+SYN-147-037,2026-11-03,37,Gulab Jamun,Dessert,3,60,180
+SYN-147-037,2026-11-03,37,Masala Dosa,Breakfast,2,100,200
+SYN-147-043,2026-11-03,43,Gulab Jamun,Dessert,3,60,180
+SYN-147-043,2026-11-03,43,Veg Biryani,Main Course,4,170,680
+SYN-147-049,2026-11-03,49,Fresh Lime Juice,Beverages,3,50,150
+SYN-147-049,2026-11-03,49,Veg Biryani,Main Course,2,170,340
+SYN-147-049,2026-11-03,49,Chicken Biryani,Main Course,1,220,220
+SYN-148-006,2026-11-04,6,Chicken Biryani,Main Course,2,220,440
+SYN-148-033,2026-11-04,33,Fresh Lime Juice,Beverages,3,50,150
+SYN-148-037,2026-11-04,37,Idli,Breakfast,1,50,50
+SYN-148-037,2026-11-04,37,Fresh Lime Juice,Beverages,3,50,150
+SYN-148-037,2026-11-04,37,Gulab Jamun,Dessert,2,60,120
+SYN-148-043,2026-11-04,43,Idli,Breakfast,1,50,50
+SYN-149-003,2026-11-05,3,Paneer Butter Masala,Main Course,2,190,380
+SYN-149-016,2026-11-05,16,Butter Naan,Bread,3,40,120
+SYN-149-035,2026-11-05,35,Paneer Butter Masala,Main Course,2,190,380
+SYN-149-035,2026-11-05,35,Fresh Lime Juice,Beverages,2,50,100
+SYN-149-035,2026-11-05,35,Chicken Biryani,Main Course,3,220,660
+SYN-149-050,2026-11-05,50,Fresh Lime Juice,Beverages,1,50,50
+SYN-149-050,2026-11-05,50,Masala Dosa,Breakfast,3,100,300
+SYN-149-050,2026-11-05,50,Chicken Biryani,Main Course,3,220,660
+SYN-150-023,2026-11-06,23,Butter Naan,Bread,2,40,80
+SYN-150-023,2026-11-06,23,Veg Biryani,Main Course,2,170,340
+SYN-150-023,2026-11-06,23,Paneer Butter Masala,Main Course,2,190,380
+SYN-150-027,2026-11-06,27,Chicken Biryani,Main Course,1,220,220
+SYN-150-027,2026-11-06,27,Gulab Jamun,Dessert,2,60,120
+SYN-151-015,2026-11-07,15,Veg Biryani,Main Course,2,170,340
+SYN-151-024,2026-11-07,24,Masala Dosa,Breakfast,1,100,100
+SYN-151-024,2026-11-07,24,Gulab Jamun,Dessert,3,60,180
+SYN-151-034,2026-11-07,34,Paneer Butter Masala,Main Course,3,190,570
+SYN-151-034,2026-11-07,34,Chicken Biryani,Main Course,1,220,220
+SYN-151-036,2026-11-07,36,Chicken Biryani,Main Course,2,220,440
+SYN-151-037,2026-11-07,37,Masala Dosa,Breakfast,3,100,300
+SYN-152-014,2026-11-08,14,Gulab Jamun,Dessert,2,60,120
+SYN-152-014,2026-11-08,14,Veg Biryani,Main Course,2,170,340
+SYN-152-038,2026-11-08,38,Fresh Lime Juice,Beverages,1,50,50
+SYN-152-038,2026-11-08,38,Butter Naan,Bread,4,40,160
+SYN-152-044,2026-11-08,44,Fresh Lime Juice,Beverages,3,50,150
+SYN-153-015,2026-11-09,15,Fresh Lime Juice,Beverages,3,50,150
+SYN-153-015,2026-11-09,15,Veg Biryani,Main Course,3,170,510
+SYN-153-019,2026-11-09,19,Fresh Lime Juice,Beverages,3,50,150
+SYN-153-019,2026-11-09,19,Paneer Butter Masala,Main Course,2,190,380
+SYN-153-019,2026-11-09,19,Idli,Breakfast,2,50,100
+SYN-153-034,2026-11-09,34,Veg Biryani,Main Course,1,170,170
+SYN-153-035,2026-11-09,35,Chicken Biryani,Main Course,2,220,440
+SYN-153-035,2026-11-09,35,Butter Naan,Bread,2,40,80
+SYN-154-001,2026-11-10,1,Idli,Breakfast,3,50,150
+SYN-154-011,2026-11-10,11,Chicken Biryani,Main Course,2,220,440
+SYN-154-011,2026-11-10,11,Idli,Breakfast,3,50,150
+SYN-154-019,2026-11-10,19,Masala Dosa,Breakfast,2,100,200
+SYN-154-019,2026-11-10,19,Idli,Breakfast,2,50,100
+SYN-154-022,2026-11-10,22,Paneer Butter Masala,Main Course,1,190,190
+SYN-154-038,2026-11-10,38,Masala Dosa,Breakfast,2,100,200
+SYN-154-041,2026-11-10,41,Butter Naan,Bread,3,40,120
+SYN-154-041,2026-11-10,41,Fresh Lime Juice,Beverages,1,50,50
+SYN-154-041,2026-11-10,41,Veg Biryani,Main Course,1,170,170
+SYN-155-006,2026-11-11,6,Chicken Biryani,Main Course,3,220,660
+SYN-155-006,2026-11-11,6,Masala Dosa,Breakfast,1,100,100
+SYN-155-020,2026-11-11,20,Veg Biryani,Main Course,3,170,510
+SYN-155-025,2026-11-11,25,Paneer Butter Masala,Main Course,3,190,570
+SYN-155-025,2026-11-11,25,Gulab Jamun,Dessert,1,60,60
+SYN-155-030,2026-11-11,30,Masala Dosa,Breakfast,3,100,300
+SYN-155-030,2026-11-11,30,Butter Naan,Bread,1,40,40
+SYN-155-030,2026-11-11,30,Paneer Butter Masala,Main Course,3,190,570
+SYN-156-016,2026-11-12,16,Veg Biryani,Main Course,2,170,340
+SYN-156-032,2026-11-12,32,Idli,Breakfast,3,50,150
+SYN-156-032,2026-11-12,32,Gulab Jamun,Dessert,1,60,60
+SYN-156-032,2026-11-12,32,Butter Naan,Bread,1,40,40
+SYN-156-036,2026-11-12,36,Paneer Butter Masala,Main Course,1,190,190
+SYN-156-047,2026-11-12,47,Veg Biryani,Main Course,1,170,170
+SYN-156-047,2026-11-12,47,Chicken Biryani,Main Course,3,220,660
+SYN-156-047,2026-11-12,47,Masala Dosa,Breakfast,1,100,100
+SYN-157-003,2026-11-13,3,Idli,Breakfast,1,50,50
+SYN-157-003,2026-11-13,3,Gulab Jamun,Dessert,3,60,180
+SYN-157-003,2026-11-13,3,Masala Dosa,Breakfast,3,100,300
+SYN-157-015,2026-11-13,15,Idli,Breakfast,2,50,100
+SYN-157-015,2026-11-13,15,Gulab Jamun,Dessert,1,60,60
+SYN-157-029,2026-11-13,29,Masala Dosa,Breakfast,1,100,100
+SYN-157-031,2026-11-13,31,Gulab Jamun,Dessert,1,60,60
+SYN-157-031,2026-11-13,31,Chicken Biryani,Main Course,3,220,660
+SYN-157-031,2026-11-13,31,Fresh Lime Juice,Beverages,3,50,150
+SYN-157-037,2026-11-13,37,Chicken Biryani,Main Course,1,220,220
+SYN-157-037,2026-11-13,37,Veg Biryani,Main Course,2,170,340
+SYN-157-037,2026-11-13,37,Butter Naan,Bread,2,40,80
+SYN-158-015,2026-11-14,15,Butter Naan,Bread,3,40,120
+SYN-158-015,2026-11-14,15,Masala Dosa,Breakfast,3,100,300
+SYN-158-021,2026-11-14,21,Veg Biryani,Main Course,3,170,510
+SYN-158-021,2026-11-14,21,Fresh Lime Juice,Beverages,1,50,50
+SYN-158-028,2026-11-14,28,Veg Biryani,Main Course,1,170,170
+SYN-158-028,2026-11-14,28,Idli,Breakfast,1,50,50
+SYN-158-031,2026-11-14,31,Veg Biryani,Main Course,2,170,340
+SYN-158-031,2026-11-14,31,Chicken Biryani,Main Course,3,220,660
+SYN-158-038,2026-11-14,38,Paneer Butter Masala,Main Course,3,190,570
+SYN-158-038,2026-11-14,38,Veg Biryani,Main Course,2,170,340
+SYN-158-038,2026-11-14,38,Fresh Lime Juice,Beverages,1,50,50
+SYN-158-048,2026-11-14,48,Chicken Biryani,Main Course,2,220,440
+SYN-158-048,2026-11-14,48,Fresh Lime Juice,Beverages,2,50,100
+SYN-158-048,2026-11-14,48,Veg Biryani,Main Course,3,170,510
+SYN-159-009,2026-11-15,9,Fresh Lime Juice,Beverages,2,50,100
+SYN-159-009,2026-11-15,9,Masala Dosa,Breakfast,1,100,100
+SYN-159-012,2026-11-15,12,Butter Naan,Bread,2,40,80
+SYN-159-012,2026-11-15,12,Masala Dosa,Breakfast,1,100,100
+SYN-159-019,2026-11-15,19,Idli,Breakfast,3,50,150
+SYN-159-019,2026-11-15,19,Gulab Jamun,Dessert,2,60,120
+SYN-159-025,2026-11-15,25,Butter Naan,Bread,2,40,80
+SYN-159-037,2026-11-15,37,Idli,Breakfast,1,50,50
+SYN-159-037,2026-11-15,37,Paneer Butter Masala,Main Course,1,190,190
+SYN-159-037,2026-11-15,37,Chicken Biryani,Main Course,2,220,440
+SYN-159-044,2026-11-15,44,Veg Biryani,Main Course,2,170,340
+SYN-160-010,2026-11-16,10,Paneer Butter Masala,Main Course,2,190,380
+SYN-160-010,2026-11-16,10,Chicken Biryani,Main Course,2,220,440
+SYN-160-024,2026-11-16,24,Butter Naan,Bread,3,40,120
+SYN-160-029,2026-11-16,29,Gulab Jamun,Dessert,3,60,180
+SYN-160-029,2026-11-16,29,Veg Biryani,Main Course,3,170,510
+SYN-160-029,2026-11-16,29,Paneer Butter Masala,Main Course,2,190,380
+SYN-160-031,2026-11-16,31,Veg Biryani,Main Course,2,170,340
+SYN-160-031,2026-11-16,31,Chicken Biryani,Main Course,2,220,440
+SYN-160-031,2026-11-16,31,Paneer Butter Masala,Main Course,1,190,190
+SYN-160-046,2026-11-16,46,Masala Dosa,Breakfast,1,100,100
+SYN-160-046,2026-11-16,46,Idli,Breakfast,2,50,100
+SYN-160-046,2026-11-16,46,Veg Biryani,Main Course,1,170,170
+SYN-161-016,2026-11-17,16,Veg Biryani,Main Course,3,170,510
+SYN-161-030,2026-11-17,30,Paneer Butter Masala,Main Course,3,190,570
+SYN-161-030,2026-11-17,30,Masala Dosa,Breakfast,1,100,100
+SYN-161-030,2026-11-17,30,Idli,Breakfast,3,50,150
+SYN-161-041,2026-11-17,41,Paneer Butter Masala,Main Course,3,190,570
+SYN-161-041,2026-11-17,41,Veg Biryani,Main Course,3,170,510
+SYN-161-041,2026-11-17,41,Gulab Jamun,Dessert,3,60,180
+SYN-162-006,2026-11-18,6,Butter Naan,Bread,2,40,80
+SYN-162-006,2026-11-18,6,Idli,Breakfast,2,50,100
+SYN-162-011,2026-11-18,11,Paneer Butter Masala,Main Course,3,190,570
+SYN-162-011,2026-11-18,11,Gulab Jamun,Dessert,1,60,60
+SYN-162-011,2026-11-18,11,Butter Naan,Bread,2,40,80
+SYN-162-012,2026-11-18,12,Gulab Jamun,Dessert,3,60,180
+SYN-162-012,2026-11-18,12,Idli,Breakfast,2,50,100
+SYN-162-015,2026-11-18,15,Fresh Lime Juice,Beverages,2,50,100
+SYN-162-015,2026-11-18,15,Butter Naan,Bread,3,40,120
+SYN-162-015,2026-11-18,15,Masala Dosa,Breakfast,2,100,200
+SYN-162-019,2026-11-18,19,Veg Biryani,Main Course,4,170,680
+SYN-162-019,2026-11-18,19,Gulab Jamun,Dessert,2,60,120
+SYN-162-046,2026-11-18,46,Veg Biryani,Main Course,1,170,170
+SYN-162-047,2026-11-18,47,Masala Dosa,Breakfast,3,100,300
+SYN-162-047,2026-11-18,47,Veg Biryani,Main Course,3,170,510
+SYN-163-002,2026-11-19,2,Fresh Lime Juice,Beverages,1,50,50
+SYN-163-026,2026-11-19,26,Veg Biryani,Main Course,1,170,170
+SYN-163-044,2026-11-19,44,Veg Biryani,Main Course,1,170,170
+SYN-163-044,2026-11-19,44,Chicken Biryani,Main Course,2,220,440
+SYN-163-048,2026-11-19,48,Masala Dosa,Breakfast,1,100,100
+SYN-163-048,2026-11-19,48,Idli,Breakfast,2,50,100
+SYN-163-048,2026-11-19,48,Paneer Butter Masala,Main Course,1,190,190
+SYN-164-001,2026-11-20,1,Gulab Jamun,Dessert,2,60,120
+SYN-164-001,2026-11-20,1,Masala Dosa,Breakfast,3,100,300
+SYN-164-012,2026-11-20,12,Butter Naan,Bread,1,40,40
+SYN-164-021,2026-11-20,21,Gulab Jamun,Dessert,3,60,180
+SYN-164-032,2026-11-20,32,Veg Biryani,Main Course,2,170,340
+SYN-164-049,2026-11-20,49,Masala Dosa,Breakfast,3,100,300
+SYN-164-049,2026-11-20,49,Butter Naan,Bread,2,40,80
+SYN-165-011,2026-11-21,11,Masala Dosa,Breakfast,1,100,100
+SYN-165-011,2026-11-21,11,Gulab Jamun,Dessert,2,60,120
+SYN-165-019,2026-11-21,19,Gulab Jamun,Dessert,1,60,60
+SYN-165-019,2026-11-21,19,Paneer Butter Masala,Main Course,1,190,190
+SYN-165-029,2026-11-21,29,Chicken Biryani,Main Course,4,220,880
+SYN-165-029,2026-11-21,29,Gulab Jamun,Dessert,3,60,180
+SYN-165-029,2026-11-21,29,Paneer Butter Masala,Main Course,2,190,380
+SYN-166-004,2026-11-22,4,Idli,Breakfast,2,50,100
+SYN-166-004,2026-11-22,4,Fresh Lime Juice,Beverages,2,50,100
+SYN-166-011,2026-11-22,11,Gulab Jamun,Dessert,3,60,180
+SYN-166-016,2026-11-22,16,Paneer Butter Masala,Main Course,2,190,380
+SYN-166-016,2026-11-22,16,Idli,Breakfast,2,50,100
+SYN-166-018,2026-11-22,18,Fresh Lime Juice,Beverages,2,50,100
+SYN-166-044,2026-11-22,44,Gulab Jamun,Dessert,2,60,120
+SYN-166-044,2026-11-22,44,Chicken Biryani,Main Course,3,220,660
+SYN-166-044,2026-11-22,44,Veg Biryani,Main Course,2,170,340
+SYN-167-001,2026-11-23,1,Gulab Jamun,Dessert,2,60,120
+SYN-167-001,2026-11-23,1,Paneer Butter Masala,Main Course,3,190,570
+SYN-167-001,2026-11-23,1,Chicken Biryani,Main Course,2,220,440
+SYN-167-003,2026-11-23,3,Chicken Biryani,Main Course,3,220,660
+SYN-167-011,2026-11-23,11,Paneer Butter Masala,Main Course,1,190,190
+SYN-167-013,2026-11-23,13,Butter Naan,Bread,2,40,80
+SYN-167-020,2026-11-23,20,Masala Dosa,Breakfast,1,100,100
+SYN-167-020,2026-11-23,20,Idli,Breakfast,3,50,150
+SYN-168-001,2026-11-24,1,Chicken Biryani,Main Course,3,220,660
+SYN-168-003,2026-11-24,3,Paneer Butter Masala,Main Course,3,190,570
+SYN-168-003,2026-11-24,3,Idli,Breakfast,2,50,100
+SYN-168-003,2026-11-24,3,Gulab Jamun,Dessert,2,60,120
+SYN-168-030,2026-11-24,30,Fresh Lime Juice,Beverages,3,50,150
+SYN-168-030,2026-11-24,30,Idli,Breakfast,3,50,150
+SYN-168-047,2026-11-24,47,Paneer Butter Masala,Main Course,2,190,380
+SYN-169-003,2026-11-25,3,Paneer Butter Masala,Main Course,1,190,190
+SYN-169-006,2026-11-25,6,Gulab Jamun,Dessert,4,60,240
+SYN-169-006,2026-11-25,6,Butter Naan,Bread,2,40,80
+SYN-169-006,2026-11-25,6,Veg Biryani,Main Course,1,170,170
+SYN-169-011,2026-11-25,11,Chicken Biryani,Main Course,4,220,880
+SYN-169-011,2026-11-25,11,Fresh Lime Juice,Beverages,1,50,50
+SYN-169-012,2026-11-25,12,Butter Naan,Bread,1,40,40
+SYN-169-017,2026-11-25,17,Gulab Jamun,Dessert,1,60,60
+SYN-169-019,2026-11-25,19,Masala Dosa,Breakfast,1,100,100
+SYN-169-019,2026-11-25,19,Butter Naan,Bread,3,40,120
+SYN-169-024,2026-11-25,24,Idli,Breakfast,2,50,100
+SYN-169-024,2026-11-25,24,Veg Biryani,Main Course,1,170,170
+SYN-169-024,2026-11-25,24,Butter Naan,Bread,2,40,80
+SYN-169-027,2026-11-25,27,Gulab Jamun,Dessert,2,60,120
+SYN-169-038,2026-11-25,38,Butter Naan,Bread,4,40,160
+SYN-169-038,2026-11-25,38,Gulab Jamun,Dessert,2,60,120
+SYN-169-038,2026-11-25,38,Paneer Butter Masala,Main Course,1,190,190
+SYN-170-039,2026-11-26,39,Fresh Lime Juice,Beverages,1,50,50
+SYN-170-039,2026-11-26,39,Idli,Breakfast,3,50,150
+SYN-170-040,2026-11-26,40,Masala Dosa,Breakfast,3,100,300
+SYN-170-040,2026-11-26,40,Paneer Butter Masala,Main Course,2,190,380
+SYN-170-040,2026-11-26,40,Chicken Biryani,Main Course,3,220,660
+SYN-171-006,2026-11-27,6,Fresh Lime Juice,Beverages,3,50,150
+SYN-171-006,2026-11-27,6,Masala Dosa,Breakfast,2,100,200
+SYN-171-006,2026-11-27,6,Idli,Breakfast,2,50,100
+SYN-171-025,2026-11-27,25,Gulab Jamun,Dessert,1,60,60
+SYN-171-027,2026-11-27,27,Paneer Butter Masala,Main Course,3,190,570
+SYN-171-035,2026-11-27,35,Masala Dosa,Breakfast,3,100,300
+SYN-171-035,2026-11-27,35,Fresh Lime Juice,Beverages,1,50,50
+SYN-171-045,2026-11-27,45,Paneer Butter Masala,Main Course,4,190,760
+SYN-171-045,2026-11-27,45,Chicken Biryani,Main Course,2,220,440
+SYN-172-016,2026-11-28,16,Butter Naan,Bread,2,40,80
+SYN-172-030,2026-11-28,30,Idli,Breakfast,3,50,150
+SYN-172-033,2026-11-28,33,Veg Biryani,Main Course,2,170,340
+SYN-172-033,2026-11-28,33,Idli,Breakfast,1,50,50
+SYN-172-033,2026-11-28,33,Masala Dosa,Breakfast,1,100,100
+SYN-172-037,2026-11-28,37,Paneer Butter Masala,Main Course,2,190,380
+SYN-172-047,2026-11-28,47,Butter Naan,Bread,4,40,160
+SYN-172-047,2026-11-28,47,Fresh Lime Juice,Beverages,1,50,50
+SYN-172-050,2026-11-28,50,Masala Dosa,Breakfast,2,100,200
+SYN-172-050,2026-11-28,50,Fresh Lime Juice,Beverages,3,50,150
+SYN-172-050,2026-11-28,50,Butter Naan,Bread,1,40,40
+SYN-173-002,2026-11-29,2,Butter Naan,Bread,2,40,80
+SYN-173-002,2026-11-29,2,Fresh Lime Juice,Beverages,1,50,50
+SYN-173-009,2026-11-29,9,Gulab Jamun,Dessert,3,60,180
+SYN-173-017,2026-11-29,17,Fresh Lime Juice,Beverages,3,50,150
+SYN-173-017,2026-11-29,17,Masala Dosa,Breakfast,3,100,300
+SYN-173-026,2026-11-29,26,Gulab Jamun,Dessert,2,60,120
+SYN-173-026,2026-11-29,26,Chicken Biryani,Main Course,3,220,660
+SYN-173-040,2026-11-29,40,Butter Naan,Bread,2,40,80
+SYN-173-040,2026-11-29,40,Chicken Biryani,Main Course,1,220,220
+SYN-173-044,2026-11-29,44,Masala Dosa,Breakfast,2,100,200
+SYN-173-048,2026-11-29,48,Butter Naan,Bread,1,40,40
+SYN-173-048,2026-11-29,48,Gulab Jamun,Dessert,2,60,120
+SYN-174-020,2026-11-30,20,Gulab Jamun,Dessert,1,60,60
+SYN-174-020,2026-11-30,20,Masala Dosa,Breakfast,1,100,100
+SYN-174-032,2026-11-30,32,Fresh Lime Juice,Beverages,4,50,200
+SYN-174-034,2026-11-30,34,Fresh Lime Juice,Beverages,3,50,150
+SYN-174-034,2026-11-30,34,Veg Biryani,Main Course,1,170,170
+SYN-174-041,2026-11-30,41,Fresh Lime Juice,Beverages,1,50,50
+SYN-174-042,2026-11-30,42,Paneer Butter Masala,Main Course,2,190,380
+SYN-174-042,2026-11-30,42,Gulab Jamun,Dessert,2,60,120
+SYN-174-044,2026-11-30,44,Fresh Lime Juice,Beverages,1,50,50
+SYN-174-044,2026-11-30,44,Butter Naan,Bread,2,40,80
+SYN-174-047,2026-11-30,47,Fresh Lime Juice,Beverages,2,50,100
+SYN-175-017,2026-12-01,17,Butter Naan,Bread,1,40,40
+SYN-176-009,2026-12-02,9,Paneer Butter Masala,Main Course,1,190,190
+SYN-176-009,2026-12-02,9,Veg Biryani,Main Course,2,170,340
+SYN-176-019,2026-12-02,19,Idli,Breakfast,3,50,150
+SYN-176-019,2026-12-02,19,Fresh Lime Juice,Beverages,2,50,100
+SYN-176-019,2026-12-02,19,Veg Biryani,Main Course,3,170,510
+SYN-176-024,2026-12-02,24,Chicken Biryani,Main Course,1,220,220
+SYN-176-026,2026-12-02,26,Fresh Lime Juice,Beverages,3,50,150
+SYN-176-026,2026-12-02,26,Gulab Jamun,Dessert,2,60,120
+SYN-176-028,2026-12-02,28,Gulab Jamun,Dessert,1,60,60
+SYN-176-030,2026-12-02,30,Paneer Butter Masala,Main Course,4,190,760
+SYN-176-034,2026-12-02,34,Chicken Biryani,Main Course,3,220,660
+SYN-176-044,2026-12-02,44,Gulab Jamun,Dessert,2,60,120
+SYN-176-044,2026-12-02,44,Chicken Biryani,Main Course,2,220,440
+SYN-176-044,2026-12-02,44,Veg Biryani,Main Course,2,170,340
+SYN-177-001,2026-12-03,1,Chicken Biryani,Main Course,1,220,220
+SYN-177-001,2026-12-03,1,Idli,Breakfast,3,50,150
+SYN-177-001,2026-12-03,1,Masala Dosa,Breakfast,4,100,400
+SYN-177-010,2026-12-03,10,Veg Biryani,Main Course,2,170,340
+SYN-177-010,2026-12-03,10,Gulab Jamun,Dessert,1,60,60
+SYN-177-016,2026-12-03,16,Idli,Breakfast,2,50,100
+SYN-177-016,2026-12-03,16,Chicken Biryani,Main Course,1,220,220
+SYN-177-016,2026-12-03,16,Gulab Jamun,Dessert,4,60,240
+SYN-177-022,2026-12-03,22,Masala Dosa,Breakfast,1,100,100
+SYN-177-022,2026-12-03,22,Chicken Biryani,Main Course,2,220,440
+SYN-177-024,2026-12-03,24,Masala Dosa,Breakfast,3,100,300
+SYN-177-024,2026-12-03,24,Idli,Breakfast,3,50,150
+SYN-178-015,2026-12-04,15,Chicken Biryani,Main Course,3,220,660
+SYN-178-015,2026-12-04,15,Fresh Lime Juice,Beverages,1,50,50
+SYN-178-015,2026-12-04,15,Butter Naan,Bread,1,40,40
+SYN-178-027,2026-12-04,27,Butter Naan,Bread,1,40,40
+SYN-178-027,2026-12-04,27,Chicken Biryani,Main Course,3,220,660
+SYN-178-027,2026-12-04,27,Gulab Jamun,Dessert,3,60,180
+SYN-178-046,2026-12-04,46,Masala Dosa,Breakfast,3,100,300
+SYN-178-046,2026-12-04,46,Chicken Biryani,Main Course,3,220,660
+SYN-179-008,2026-12-05,8,Fresh Lime Juice,Beverages,3,50,150
+SYN-179-008,2026-12-05,8,Paneer Butter Masala,Main Course,2,190,380
+SYN-179-008,2026-12-05,8,Gulab Jamun,Dessert,4,60,240
+SYN-179-016,2026-12-05,16,Idli,Breakfast,1,50,50
+SYN-179-016,2026-12-05,16,Gulab Jamun,Dessert,3,60,180
+SYN-179-016,2026-12-05,16,Paneer Butter Masala,Main Course,3,190,570
+SYN-179-022,2026-12-05,22,Veg Biryani,Main Course,3,170,510
+SYN-179-026,2026-12-05,26,Fresh Lime Juice,Beverages,3,50,150
+SYN-179-026,2026-12-05,26,Butter Naan,Bread,1,40,40
+SYN-179-026,2026-12-05,26,Idli,Breakfast,1,50,50
+SYN-179-033,2026-12-05,33,Paneer Butter Masala,Main Course,2,190,380
+SYN-179-033,2026-12-05,33,Veg Biryani,Main Course,3,170,510
+SYN-179-033,2026-12-05,33,Gulab Jamun,Dessert,3,60,180
+SYN-180-001,2026-12-06,1,Chicken Biryani,Main Course,2,220,440
+SYN-180-001,2026-12-06,1,Masala Dosa,Breakfast,2,100,200
+SYN-180-001,2026-12-06,1,Veg Biryani,Main Course,2,170,340
+SYN-180-002,2026-12-06,2,Idli,Breakfast,2,50,100
+SYN-180-002,2026-12-06,2,Paneer Butter Masala,Main Course,3,190,570
+SYN-180-010,2026-12-06,10,Fresh Lime Juice,Beverages,3,50,150
+SYN-180-010,2026-12-06,10,Paneer Butter Masala,Main Course,2,190,380
+SYN-180-012,2026-12-06,12,Gulab Jamun,Dessert,3,60,180
+SYN-180-025,2026-12-06,25,Masala Dosa,Breakfast,1,100,100
+SYN-180-025,2026-12-06,25,Gulab Jamun,Dessert,1,60,60
+SYN-180-025,2026-12-06,25,Paneer Butter Masala,Main Course,3,190,570
+SYN-180-031,2026-12-06,31,Chicken Biryani,Main Course,2,220,440
+SYN-180-031,2026-12-06,31,Masala Dosa,Breakfast,3,100,300
+SYN-180-037,2026-12-06,37,Gulab Jamun,Dessert,2,60,120
+SYN-180-037,2026-12-06,37,Masala Dosa,Breakfast,3,100,300
+SYN-180-045,2026-12-06,45,Chicken Biryani,Main Course,3,220,660
+SYN-180-045,2026-12-06,45,Veg Biryani,Main Course,2,170,340
+SYN-180-047,2026-12-06,47,Butter Naan,Bread,2,40,80

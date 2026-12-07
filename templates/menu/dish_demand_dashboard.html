@@ -1,0 +1,300 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dish Demand Prediction | VIYYALAVARI VINDHU</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f5f0e5;
+    color: #18372b;
+}
+
+header {
+    background: linear-gradient(110deg,#061d16,#10402e);
+    color: #f2dfa4;
+    padding: 25px 6%;
+    border-bottom: 2px solid #d8b765;
+}
+
+header h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 32px;
+}
+
+header p {
+    margin-top: 8px;
+    color: #e5d9b8;
+    font-size: 13px;
+}
+
+.container {
+    max-width: 1150px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.back-link {
+    display: inline-block;
+    background: #10402e;
+    color: #f2dfa4;
+    padding: 11px 18px;
+    border-radius: 7px;
+    text-decoration: none;
+    margin-bottom: 22px;
+    font-size: 13px;
+}
+
+.card {
+    background: #fffdf7;
+    border: 1px solid #d8c99d;
+    border-radius: 13px;
+    padding: 23px;
+    margin-bottom: 22px;
+    box-shadow: 0 4px 15px rgba(24,55,43,.06);
+}
+
+.card h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    margin-bottom: 12px;
+}
+
+.muted {
+    color: #777;
+    font-size: 12px;
+}
+
+.success {
+    background: #e8f3e9;
+    border: 1px solid #a5c8a7;
+    padding: 17px;
+    border-radius: 9px;
+    margin-bottom: 20px;
+}
+
+.warning {
+    background: #fff4d9;
+    border: 1px solid #d8bd72;
+    padding: 18px;
+    border-radius: 9px;
+    margin-bottom: 20px;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.stat {
+    background: #f7f1df;
+    border: 1px solid #d8c99d;
+    border-radius: 10px;
+    padding: 18px;
+}
+
+.stat p {
+    font-size: 12px;
+    color: #777;
+}
+
+.stat strong {
+    display: block;
+    color: #10402e;
+    font-size: 25px;
+    margin-top: 8px;
+}
+
+.table-wrap {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 500px;
+}
+
+th {
+    background: #f3eddd;
+    color: #18372b;
+    text-align: left;
+}
+
+th, td {
+    padding: 13px;
+    border-bottom: 1px solid #e5ddc8;
+    font-size: 13px;
+}
+
+.quantity {
+    color: #14613d;
+    font-weight: 700;
+}
+
+.total {
+    color: #987323;
+    font-weight: 700;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #888;
+    font-size: 11px;
+}
+
+@media(max-width:650px) {
+    .stats {
+        grid-template-columns: 1fr;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    .container {
+        padding: 0 12px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>VIYYALAVARI VINDHU</h1>
+    <p>AI-Powered Restaurant Management Ecosystem</p>
+</header>
+
+<div class="container">
+
+    <a href="{% url 'manager_dashboard' %}" class="back-link">
+        ← Back to Manager Dashboard
+    </a>
+
+    <div class="card">
+        <h2>🍽️ Dish Demand Prediction</h2>
+        <p class="muted">
+            Random Forest Machine Learning Model |
+            Next 7 Days Dish-wise Demand Forecast
+        </p>
+    </div>
+
+    {% if demand_success %}
+
+        <div class="success">
+            <h3>✓ Prediction Generated Successfully</h3>
+            <p>{{ demand_message }}</p>
+            <p>Data Source: {{ demand_source|title }}</p>
+        </div>
+
+        <div class="stats">
+            <div class="stat">
+                <p>Training Examples</p>
+                <strong>{{ demand_training_examples }}</strong>
+            </div>
+
+            <div class="stat">
+                <p>Active Sales Days</p>
+                <strong>{{ demand_active_days }}</strong>
+            </div>
+
+            <div class="stat">
+                <p>Calendar Days</p>
+                <strong>{{ demand_calendar_days }}</strong>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>7-Day Dish Demand Forecast</h2>
+            <p class="muted">
+                Estimated quantities for each available dish.
+            </p>
+
+            {% if demand_forecasts %}
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Dish Name</th>
+                            <th>Forecast Date</th>
+                            <th>Predicted Quantity</th>
+                            <th>7-Day Total</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                    {% for dish in demand_forecasts %}
+                        {% for day in dish.forecast %}
+                        <tr>
+                            {% if forloop.first %}
+                            <td rowspan="7">
+                                <strong>{{ dish.dish_name }}</strong>
+                            </td>
+                            {% endif %}
+
+                            <td>{{ day.date|date:"d M Y" }}</td>
+
+                            <td class="quantity">
+                                {{ day.predicted_quantity }}
+                            </td>
+
+                            {% if forloop.first %}
+                            <td rowspan="7" class="total">
+                                {{ dish.total_predicted_quantity }}
+                            </td>
+                            {% endif %}
+                        </tr>
+                        {% endfor %}
+                    {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+            {% else %}
+                <p>No dish predictions available.</p>
+            {% endif %}
+        </div>
+
+    {% else %}
+
+        <div class="warning">
+            <h3>⚠️ Prediction Not Available Yet</h3>
+            <p>{{ demand_message }}</p>
+            <br>
+            <p>
+                Complete more real restaurant orders to build
+                sufficient training history.
+            </p>
+            <p>
+                No artificial sales or orders are added to your database.
+            </p>
+        </div>
+
+    {% endif %}
+
+</div>
+
+<footer>
+    VIYYALAVARI VINDHU | Intelligent Restaurant Management
+</footer>
+
+</body>
+</html>

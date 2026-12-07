@@ -1,0 +1,316 @@
+
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secure Checkout | VIYYALAVARI VINDHU</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Georgia, serif;
+            background: linear-gradient(135deg, #071d18, #102f27, #17251f);
+            color: #f8f1df;
+            min-height: 100vh;
+            padding: 35px 15px;
+        }
+
+        .container {
+            max-width: 1050px;
+            margin: auto;
+        }
+
+        .heading {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .heading h1 {
+            color: #e5bd65;
+            font-size: 34px;
+            letter-spacing: 2px;
+        }
+
+        .heading p {
+            color: #d5c9a9;
+            margin-top: 10px;
+        }
+
+        .checkout-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+        }
+
+        .card {
+            background: rgba(255,255,255,0.06);
+            border: 1px solid rgba(229,189,101,0.35);
+            border-radius: 18px;
+            padding: 28px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+        }
+
+        h2 {
+            color: #e5bd65;
+            margin-bottom: 20px;
+        }
+
+        .item {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 13px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.12);
+        }
+
+        .item small {
+            color: #cfc5aa;
+            display: block;
+            margin-top: 5px;
+        }
+
+        .amount-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 12px 0;
+        }
+
+        .discount {
+            color: #80e0a3;
+        }
+
+        .total {
+            border-top: 1px solid #b89b58;
+            margin-top: 12px;
+            padding-top: 18px;
+            color: #f2cc76;
+            font-size: 23px;
+            font-weight: bold;
+        }
+
+        .qr-section {
+            text-align: center;
+        }
+
+        .qr-image {
+            width: 230px;
+            height: 230px;
+            object-fit: contain;
+            background: white;
+            border-radius: 12px;
+            padding: 10px;
+            margin: 15px auto;
+        }
+
+        .upi {
+            color: #f1cf7c;
+            font-weight: bold;
+            margin: 10px 0 20px;
+            word-break: break-word;
+        }
+
+        .instructions {
+            background: rgba(229,189,101,0.10);
+            border-radius: 12px;
+            padding: 15px;
+            margin: 18px 0;
+            text-align: left;
+            line-height: 1.8;
+            color: #e8dfc9;
+        }
+
+        label {
+            display: block;
+            margin: 18px 0 9px;
+            color: #f1cf7c;
+        }
+
+        input {
+            width: 100%;
+            padding: 14px;
+            border-radius: 9px;
+            border: 1px solid #b89b58;
+            background: #f8f4e9;
+            color: #17251f;
+            font-size: 15px;
+        }
+
+        button {
+            width: 100%;
+            margin-top: 20px;
+            padding: 15px;
+            background: linear-gradient(90deg, #c69b45, #f0d18a);
+            color: #14251e;
+            border: none;
+            border-radius: 9px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(229,189,101,0.25);
+        }
+
+        .back {
+            display: inline-block;
+            margin-top: 25px;
+            color: #f1cf7c;
+            text-decoration: none;
+        }
+
+        .message {
+            padding: 12px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            background: rgba(255,255,255,0.10);
+        }
+
+        @media(max-width: 750px) {
+            .checkout-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .heading h1 {
+                font-size: 26px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="heading">
+        <h1>VIYYALAVARI VINDHU</h1>
+        <p>Royal Taste · Secure Payment · Memorable Experience</p>
+    </div>
+
+    {% if messages %}
+        {% for message in messages %}
+            <div class="message">{{ message }}</div>
+        {% endfor %}
+    {% endif %}
+
+    <div class="checkout-grid">
+
+        <!-- ORDER SUMMARY -->
+        <div class="card">
+
+            <h2>Order Summary</h2>
+
+            {% for item in cart_items %}
+                <div class="item">
+                    <div>
+                        <strong>{{ item.dish.name }}</strong>
+                        <small>Quantity: {{ item.quantity }}</small>
+                    </div>
+
+                    <strong>₹{{ item.subtotal|floatformat:2 }}</strong>
+                </div>
+            {% endfor %}
+
+            <div class="amount-row">
+                <span>Subtotal</span>
+                <span>₹{{ subtotal_amount|floatformat:2 }}</span>
+            </div>
+
+            {% if discount_eligible %}
+                <div class="amount-row discount">
+                    <span>Repeat Customer Discount (20%)</span>
+                    <span>- ₹{{ discount_amount|floatformat:2 }}</span>
+                </div>
+            {% else %}
+                <div class="amount-row">
+                    <span>Discount</span>
+                    <span>₹0.00</span>
+                </div>
+            {% endif %}
+
+            <div class="amount-row total">
+                <span>Total Amount</span>
+                <span>₹{{ total|floatformat:2 }}</span>
+            </div>
+
+            <div class="instructions">
+                <strong>Customer Rewards</strong><br>
+                Your completed visits this month: {{ visit_count }}<br>
+                More than 10 visits qualify for a 20% discount.
+            </div>
+
+        </div>
+
+        <!-- PHONEPE PAYMENT -->
+        <div class="card qr-section">
+
+            <h2>Pay Using PhonePe</h2>
+
+            <p>Scan the QR code below to pay your bill.</p>
+
+            <img
+                src="{% static 'images/ima.jpeg' %}"
+                alt="VIYYALAVARI VINDHU PhonePe QR Code"
+                class="qr-image"
+            >
+
+            <p>UPI ID</p>
+            <div class="upi">8919554943@ybl</div>
+
+            <div class="instructions">
+                <strong>Payment Instructions</strong><br>
+                1. Open PhonePe on your mobile.<br>
+                2. Scan the QR code.<br>
+                3. Pay the exact total amount shown.<br>
+                4. Copy your transaction ID.<br>
+                5. Enter it below and submit your order.
+            </div>
+
+            <form method="POST">
+                {% csrf_token %}
+
+                <label for="transaction_id">
+                    PhonePe Transaction ID
+                </label>
+
+                <input
+                    type="text"
+                    id="transaction_id"
+                    name="transaction_id"
+                    placeholder="Enter your transaction ID"
+                    maxlength="100"
+                    required
+                >
+
+                <button type="submit">
+                    Submit Payment & Place Order
+                </button>
+            </form>
+
+            <p style="margin-top:15px;color:#d5c9a9;font-size:13px;">
+                Your order will be sent to the kitchen after manager payment verification.
+            </p>
+
+        </div>
+
+    </div>
+
+    <div style="text-align:center;">
+        <a href="{% url 'cart' %}" class="back">
+            ← Back to Cart
+        </a>
+    </div>
+
+</div>
+
+</body>
+</html>

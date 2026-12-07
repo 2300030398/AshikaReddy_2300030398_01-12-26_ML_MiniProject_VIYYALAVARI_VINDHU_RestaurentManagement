@@ -1,0 +1,157 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Recipe Management | VIYYALAVARI VINDHU</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Poppins,sans-serif;background:#f5f0e5;color:#18372b}
+header{background:linear-gradient(110deg,#061d16,#10402e);color:#f2dfa4;padding:22px 6%;display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap;border-bottom:2px solid #d8b765}
+header h2{font-family:'Cormorant Garamond',serif;letter-spacing:2px}
+header a{color:#f2dfa4;text-decoration:none;border:1px solid #d8b765;padding:9px 17px;border-radius:25px;font-size:12px}
+.container{max-width:1150px;margin:auto;padding:35px 20px}
+.heading{text-align:center;margin-bottom:28px}
+.heading h1{font-family:'Cormorant Garamond',serif;font-size:43px;color:#092b20}
+.heading p{font-size:13px;color:#777}
+.panel{background:#fffdf8;padding:25px;border:1px solid #e5d8b6;border-radius:17px;margin:22px 0;box-shadow:0 7px 20px #0000000c}
+.panel h2{font-family:'Cormorant Garamond',serif;font-size:27px;color:#174832;margin-bottom:18px}
+.form-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:17px}
+label{display:block;font-size:12px;font-weight:600;margin-bottom:7px}
+select,input{width:100%;padding:12px;border:1px solid #d9cfb8;border-radius:9px;background:#fff;font:13px Poppins;color:#18372b}
+button{border:0;background:#174832;color:#f2dfa4;padding:12px 22px;border-radius:9px;font-weight:600;cursor:pointer;font-family:Poppins}
+button:hover{background:#0b2d20}
+.submit{margin-top:18px}
+table{width:100%;border-collapse:collapse;min-width:650px}
+th{background:#174832;color:#f2dfa4;text-align:left;padding:13px;font-size:11px}
+td{padding:13px;border-bottom:1px solid #eee6d4;font-size:12px}
+tr:hover td{background:#f8f3e6}
+.table-wrap{overflow-x:auto}
+.action{display:inline-block;text-decoration:none;padding:7px 11px;border-radius:7px;font-size:11px;font-weight:600}
+.edit{background:#e5f1e8;color:#17613a}
+.delete{background:#fce8e5;color:#a52b20;border:0;cursor:pointer;font-size:11px}
+.messages{margin:12px 0}
+.message{padding:11px 14px;background:#e4f2e7;border-radius:8px;margin-bottom:8px;font-size:12px}
+.empty{text-align:center;padding:25px;color:#888}
+.note{font-size:12px;color:#786b50;background:#f8f1df;padding:13px;border-radius:9px;margin-top:17px}
+footer{text-align:center;padding:25px;color:#8a8068;font-size:11px}
+@media(max-width:600px){.heading h1{font-size:34px}.panel{padding:17px}.container{padding:25px 13px}}
+</style>
+</head>
+<body>
+
+<header>
+    <h2>♛ VIYYALAVARI VINDHU</h2>
+    <a href="{% url 'manager_dashboard' %}">← Manager Dashboard</a>
+</header>
+
+<div class="container">
+    <div class="heading">
+        <h1>Recipe Management</h1>
+        <p>Manage dish ingredients and serving-wise quantities</p>
+    </div>
+
+    {% if messages %}
+    <div class="messages">
+        {% for message in messages %}
+        <div class="message">{{ message }}</div>
+        {% endfor %}
+    </div>
+    {% endif %}
+
+    <section class="panel">
+        <h2>＋ Add Recipe Ingredient</h2>
+
+        <form method="POST">
+            {% csrf_token %}
+
+            <div class="form-grid">
+                <div>
+                    <label>Food Item</label>
+                    <select name="menu_item" required>
+                        <option value="">Select food item</option>
+                        {% for item in menu_items %}
+                        <option value="{{ item.id }}">{{ item.name }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+
+                <div>
+                    <label>Inventory Ingredient</label>
+                    <select name="inventory_item" required>
+                        <option value="">Select ingredient</option>
+                        {% for item in inventory_items %}
+                        <option value="{{ item.id }}">{{ item.name }} ({{ item.unit }})</option>
+                        {% endfor %}
+                    </select>
+                </div>
+
+                <div>
+                    <label>Quantity Per Serving</label>
+                    <input type="number" name="quantity_per_serving"
+                           step="0.001" min="0.001"
+                           placeholder="Example: 0.150" required>
+                </div>
+            </div>
+
+            <button class="submit" type="submit">Save Ingredient</button>
+        </form>
+
+        <div class="note">
+            Enter the actual ingredient quantity required to prepare one serving.
+            Use the same unit configured in Inventory Management.
+        </div>
+    </section>
+
+    <section class="panel">
+        <h2>Saved Recipe Ingredients ({{ total_recipes }})</h2>
+
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>FOOD ITEM</th>
+                        <th>INGREDIENT</th>
+                        <th>QUANTITY / SERVING</th>
+                        <th>UNIT</th>
+                        <th>ACTIONS</th>
+                    </tr>
+                </thead>
+                <tbody>
+                {% for recipe in recipes %}
+                    <tr>
+                        <td>{{ recipe.menu_item.name }}</td>
+                        <td>{{ recipe.inventory_item.name }}</td>
+                        <td>{{ recipe.quantity_per_serving }}</td>
+                        <td>{{ recipe.inventory_item.unit }}</td>
+                        <td>
+                            <a class="action edit"
+                               href="{% url 'recipe_edit' recipe.id %}">Edit</a>
+
+                            <form method="POST"
+                                  action="{% url 'recipe_delete' recipe.id %}"
+                                  style="display:inline"
+                                  onsubmit="return confirm('Delete this recipe ingredient?')">
+                                {% csrf_token %}
+                                <button class="delete" type="submit">Delete</button>
+                            </form>
+                        </td>
+                    </tr>
+                {% empty %}
+                    <tr>
+                        <td colspan="5" class="empty">
+                            No recipe ingredients added yet.
+                        </td>
+                    </tr>
+                {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </section>
+</div>
+
+<footer>♛ VIYYALAVARI VINDHU · A Royal Restaurant Experience ♛</footer>
+</body>
+</html>
