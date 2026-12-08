@@ -1,4 +1,4 @@
-Django
+﻿Django==5.2.20
 djangorestframework
 django-cors-headers
 gunicorn
@@ -6,4 +6,8 @@ whitenoise
 python-decouple
 dj-database-url
 psycopg2-binary
-joblib
+numpy==2.4.6
+scipy==1.17.1
+scikit-learn==1.9.1
+pandas==3.1.2
+joblib==1.6.0
