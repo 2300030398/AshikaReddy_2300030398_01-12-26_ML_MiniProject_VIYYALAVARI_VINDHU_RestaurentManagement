@@ -10,7 +10,6 @@ from django.db.models import Q
 from django.http import JsonResponse
 from django.views.decorators.http import require_POST
 
-from google import genai
 
 from .models import MenuItem
 
@@ -87,6 +86,10 @@ Provide a helpful answer:
 """
 
     try:
+        # Import Gemini only when the assistant is actually called.
+        # This keeps Django startup working when the optional SDK is absent.
+        from google import genai
+
         client = genai.Client(api_key=api_key)
 
         response = client.models.generate_content(
@@ -97,6 +100,12 @@ Provide a helpful answer:
         reply = (response.text or "").strip()
 
         return reply if reply else None
+
+    except ImportError:
+        logger.warning(
+            "google-genai is not installed. Using the built-in assistant fallback."
+        )
+        return None
 
     except Exception:
         logger.exception("Gemini API request failed.")
