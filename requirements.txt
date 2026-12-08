@@ -1,4 +1,5 @@
 Django
+djangorestframework
 gunicorn
 whitenoise
 python-decouple
